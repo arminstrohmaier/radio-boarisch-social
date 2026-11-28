@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760218,
+  "telegram_offset": 972760219,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -1032,7 +1032,7 @@
       }
     },
     "2026-11-28-potz-blitz-hof": {
-      "status": "gesendet",
+      "status": "freigegeben",
       "key": "4cc1ae2a43",
       "hash": "2ff6b599a8ea394c14f6c2aca59c31bfea42a4e2",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-11-28-potz-blitz-hof.json",
@@ -1050,7 +1050,8 @@
       "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · kultur · oberfranken · Aufbau mittel",
       "gesendet": "2026-11-28T09:38:51+00:00",
       "tg_foto": 230,
-      "tg_msg": 231
+      "tg_msg": 231,
+      "entschieden": "2026-11-28T15:10:24+00:00"
     }
   },
   "themen": {
