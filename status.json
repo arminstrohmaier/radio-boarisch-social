@@ -1032,7 +1032,7 @@
       }
     },
     "2026-11-28-potz-blitz-hof": {
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "key": "4cc1ae2a43",
       "hash": "2ff6b599a8ea394c14f6c2aca59c31bfea42a4e2",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-11-28-potz-blitz-hof.json",
