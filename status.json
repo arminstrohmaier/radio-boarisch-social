@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760219,
+  "telegram_offset": 972760220,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -2583,7 +2583,7 @@
       "entwurf": "2026-11-28-potz-blitz-hof"
     },
     "2026-11-29-themen": {
-      "status": "gesendet",
+      "status": "gewaehlt",
       "key": "57de9de4ac",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-11-29-themen.json",
       "importiert": "2026-11-29T09:16:49+00:00",
@@ -2646,7 +2646,9 @@
       ],
       "fehler": [],
       "gesendet": "2026-11-29T09:16:51+00:00",
-      "tg_msg": 234
+      "tg_msg": 234,
+      "gewaehlt": 3,
+      "entschieden": "2026-11-29T09:20:50+00:00"
     }
   },
   "befehle_gesetzt": true,
