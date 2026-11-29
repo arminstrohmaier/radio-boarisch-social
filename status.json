@@ -1068,6 +1068,24 @@
           "zeit": "2026-11-28T15:10:54+00:00"
         }
       }
+    },
+    "2026-11-29-schuelerzeitung-alzenau": {
+      "status": "neu",
+      "key": "12ff660251",
+      "hash": "8b37a61b030956da094fee88c00b2938889e2735",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-11-29-schuelerzeitung-alzenau.json",
+      "importiert": "2026-11-29T09:38:51+00:00",
+      "bild": "12_text-oben.jpg",
+      "thema": "Schülerzeitung „KASA – Was läuft?“ der Karl-Amberg-Mittelschule Alzenau gewinnt den Schülerzeitungspreis „Die Raute“",
+      "hinweise": [
+        "bild_ki: Gegenstand bringt oft Schrift mit",
+        "Stadt Alzenau: kein belegtes Konto – erscheint nur als Name"
+      ],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "detail",
+        "farbwelt": "Paper white, chalkboard green, light birch wood, sandstone red"
+      }
     }
   },
   "themen": {
@@ -2583,7 +2601,7 @@
       "entwurf": "2026-11-28-potz-blitz-hof"
     },
     "2026-11-29-themen": {
-      "status": "gewaehlt",
+      "status": "erledigt",
       "key": "57de9de4ac",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-11-29-themen.json",
       "importiert": "2026-11-29T09:16:49+00:00",
@@ -2648,7 +2666,8 @@
       "gesendet": "2026-11-29T09:16:51+00:00",
       "tg_msg": 234,
       "gewaehlt": 3,
-      "entschieden": "2026-11-29T09:20:50+00:00"
+      "entschieden": "2026-11-29T09:20:50+00:00",
+      "entwurf": "2026-11-29-schuelerzeitung-alzenau"
     }
   },
   "befehle_gesetzt": true,
