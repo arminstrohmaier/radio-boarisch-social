@@ -1,0 +1,60 @@
+{
+  "id": "2026-11-29-themen",
+  "themen": [
+    {
+      "titel": "„Ísland abstrakt“: Fotoausstellung über Island im Hersbrucker Stadthaus",
+      "worum": "Der in Unterachtel geborene Naturfotograf Richard Nürnberger zeigt ab Montag, 30. November, bis 12. März abstrakte Islandbilder – als Hommage an den isländischen Dichter Þórbergur Þórðarson.",
+      "quelle": {
+        "name": "Stadt Hersbruck",
+        "url": "https://www.hersbruck.de/nachrichten/artikel/island-abstrakt-eine-hommage"
+      },
+      "ernst": false,
+      "region": "mittelfranken",
+      "ort": "Hersbruck"
+    },
+    {
+      "titel": "Weißenburger Römermuseum: Schauspielführung mit „Dr. Schliekohl“",
+      "worum": "Bei der etwas anderen Museumsführung führt eine eigenwillige Theaterfigur, ein angeblicher Archäologe, amüsant durchs Römermuseum; nächster Termin am 13. Dezember um 11 Uhr.",
+      "quelle": {
+        "name": "Stadt Weißenburg i. Bay.",
+        "url": "https://www.weissenburg.de/aktuelles/schliekohl_die_etwas_andere_mu-1667/"
+      },
+      "ernst": false,
+      "region": "mittelfranken",
+      "ort": "Weißenburg in Bayern"
+    },
+    {
+      "titel": "Alzenauer Schülerzeitung „KASA – Was läuft?“ bundesweit ausgezeichnet",
+      "worum": "Die Schülerzeitung der Karl-Amberg-Mittelschule hat für ein Interview den Schülerzeitungspreis „Die Raute“ gewonnen – als eine von 16 Schülerzeitungen in ganz Deutschland.",
+      "quelle": {
+        "name": "Stadt Alzenau",
+        "url": "https://www.alzenau.de/Quicknavigation/Startseite/Sch%C3%BClerzeitung-der-Karl-Amberg-Mittelschule-erh%C3%A4lt-Preis.php?object=tx,2413.4&ModID=7&FID=2413.7946.1&NavID=2413.44"
+      },
+      "ernst": false,
+      "region": "unterfranken",
+      "ort": "Alzenau"
+    },
+    {
+      "titel": "Vohenstraußer Heimatmuseum zeigt Ortsgeschichte von der NS-Zeit bis zum Neubeginn",
+      "worum": "Der Heimatkundliche Arbeitskreis erzählt mit Fotos, Dokumenten und Berichten von Zeitzeugen, wie die Menschen in der Nordoberpfalz Kriegsende, Flüchtlingsaufnahme und Wiederaufbau erlebt haben.",
+      "quelle": {
+        "name": "Stadt Vohenstrauß",
+        "url": "https://www.vohenstrauss.de/stadt-amp-buerger/stadt/aktuelles/aktuelles/unsere-geschichte-von-der-diktatur-zur-demokratie-ausstellung-im-heimatmuseum-eroeffnet"
+      },
+      "ernst": true,
+      "region": "oberpfalz",
+      "ort": "Vohenstrauß"
+    },
+    {
+      "titel": "Krumbacher Wunschbaum am Marktplatz erfüllt Weihnachtswünsche",
+      "worum": "Wer sich kein Geschenk leisten kann, gibt bis 9. Dezember einen Wunschstern im Bürgerhaus ab; die Sterne hängen anonym am Baum auf dem Marktplatz, Passanten erfüllen die Wünsche bis 18. Dezember.",
+      "quelle": {
+        "name": "Stadt Krumbach (Schwaben)",
+        "url": "https://www.krumbach.de/unsere-stadt/aktuelles/wunschbaum-aktion-von-quartiersmanagement-jugendpflege-und-familienstuetzpunkt-startet-im-dezember"
+      },
+      "ernst": false,
+      "region": "schwaben",
+      "ort": "Krumbach (Schwaben)"
+    }
+  ]
+}
