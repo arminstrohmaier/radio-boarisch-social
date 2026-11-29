@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760220,
+  "telegram_offset": 972760221,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -1070,7 +1070,7 @@
       }
     },
     "2026-11-29-schuelerzeitung-alzenau": {
-      "status": "gesendet",
+      "status": "freigegeben",
       "key": "12ff660251",
       "hash": "8b37a61b030956da094fee88c00b2938889e2735",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-11-29-schuelerzeitung-alzenau.json",
@@ -1089,7 +1089,8 @@
       "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · kultur · unterfranken · Aufbau detail",
       "gesendet": "2026-11-29T09:39:11+00:00",
       "tg_foto": 236,
-      "tg_msg": 237
+      "tg_msg": 237,
+      "entschieden": "2026-11-29T09:41:20+00:00"
     }
   },
   "themen": {
