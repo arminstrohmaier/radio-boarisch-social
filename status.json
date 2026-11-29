@@ -1070,7 +1070,7 @@
       }
     },
     "2026-11-29-schuelerzeitung-alzenau": {
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "key": "12ff660251",
       "hash": "8b37a61b030956da094fee88c00b2938889e2735",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-11-29-schuelerzeitung-alzenau.json",
