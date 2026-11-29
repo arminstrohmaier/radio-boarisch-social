@@ -1090,7 +1090,13 @@
       "gesendet": "2026-11-29T09:39:11+00:00",
       "tg_foto": 236,
       "tg_msg": 237,
-      "entschieden": "2026-11-29T09:41:20+00:00"
+      "entschieden": "2026-11-29T09:41:20+00:00",
+      "kanaele": {
+        "instagram": {
+          "status": "laeuft",
+          "versuche": 1
+        }
+      }
     }
   },
   "themen": {
