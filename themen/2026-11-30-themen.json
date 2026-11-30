@@ -1,0 +1,60 @@
+{
+  "id": "2026-11-30-themen",
+  "themen": [
+    {
+      "titel": "„Mein Münch“: Mainburg zeigt 100 Werke zum 100. Geburtstag des Hallertauer Künstlers Helmut Münch",
+      "worum": "Die Stadt Mainburg hat bei den Menschen in der Hallertau Werke von Helmut Münch gesammelt, die in privaten Wohnzimmern hängen. Zu sehen sind sie vom 11. bis 20. Dezember in der Stadthalle, unter dem Titel „100 Jahre, 100 Werke, 100 Geschichten“.",
+      "quelle": {
+        "name": "Stadt Mainburg",
+        "url": "https://www.mainburg.de/news/1/1299249/nachrichten/einzigartige-jubilaeums-ausstellung-mein-muench.html"
+      },
+      "ernst": false,
+      "region": "niederbayern",
+      "ort": "Mainburg"
+    },
+    {
+      "titel": "„Zieberla“ ist das Oberfränkische Wort des Jahres",
+      "worum": "Der Bezirk Oberfranken hat das alte Mundartwort für ein frisch geschlüpftes Küken gekürt. Es kommt vom Lockruf „zieb“ und der fränkischen Verkleinerung „-la“. Knapp dahinter landete das „Mogsdmichdiechla“.",
+      "quelle": {
+        "name": "Bezirk Oberfranken",
+        "url": "https://www.bezirk-oberfranken.de/details/oberfraenkisches-wort-des-jahres-zieberla"
+      },
+      "ernst": false,
+      "region": "oberfranken",
+      "ort": "Oberfranken"
+    },
+    {
+      "titel": "Murnau holt Max Beckmanns „Großer Steinbruch in Oberbayern“ an den Ort zurück, wo es entstanden ist",
+      "worum": "Das Schloßmuseum Murnau hat Beckmanns Gemälde von 1934 gemeinsam mit zwei Stiftungen erworben. Es zeigt den Langen Köchel im Murnauer Moos und hängt seit dem 25. November in der Dauerausstellung.",
+      "quelle": {
+        "name": "Markt Murnau am Staffelsee",
+        "url": "https://murnau.de/news/max-beckmanns-grosser-steinbruch-in-oberbayern-im-schlossmuseum/"
+      },
+      "ernst": false,
+      "region": "oberbayern",
+      "ort": "Murnau am Staffelsee"
+    },
+    {
+      "titel": "Nach 18 Jahren: Kitzinger Lesung „Frech-Fromm-Fränkisch“ verabschiedet sich",
+      "worum": "Am 5. Dezember liest das Ensemble zum letzten Mal fränkische Mundartgeschichten und Gedichte in der Rathaushalle Kitzingen. Fast alle Mitwirkenden der vergangenen 18 Jahre stehen dann noch einmal auf der Bühne.",
+      "quelle": {
+        "name": "Stadt Kitzingen",
+        "url": "https://www.stadt-kitzingen.de/aktuelles/pressemitteilungen/2026/november/frech-fromm-fraenkisch/"
+      },
+      "ernst": false,
+      "region": "unterfranken",
+      "ort": "Kitzingen"
+    },
+    {
+      "titel": "„Zuhause“: Memminger Kunsthalle zeigt Fotos junger Leute",
+      "worum": "Rund 150 Jugendliche zwischen 14 und 20 Jahren haben beim Wettbewerb „Forum Junge Fotografie“ gezeigt, was „Zuhause“ für sie heißt. Knapp 50 Bilder sind bis 31. Januar bei freiem Eintritt in der MEWO Kunsthalle zu sehen.",
+      "quelle": {
+        "name": "Stadt Memmingen",
+        "url": "https://www.memmingen.de/aktuelles/singlenews-aktuelles/news/detail/News/ausstellung-zum-fotowettbewerb-mit-dem-thema-zuhause.html"
+      },
+      "ernst": false,
+      "region": "schwaben",
+      "ort": "Memmingen"
+    }
+  ]
+}
