@@ -153,7 +153,8 @@ Der Automat läuft seit 11.11.2026 als Kette von Dauerläufen: Jeder Lauf lausch
 seinen Nachfolger. Ein externer Taktgeber (cron-job.org) wird nicht gebraucht.
 
 Kontrolle: **Actions** → **Automat** – dort sollte immer ein Lauf „in progress“ sein.
-Reißt die Kette ab (z. B. nach einem Fehler), startet die stündliche Claude-Runde sie neu.
+Reißt die Kette ab (z. B. nach einem Fehler), startet sie der GitHub-Workflow **Waechter** neu: Er prüft alle 30 Minuten (zur Minute :11 und :41, GitHub startet geplante Läufe oft ein paar Minuten später), ob ein Automat-Lauf läuft oder wartet. Kostenlos, ohne Claude (seit 30.11.2026; vorher erledigte das die stündliche Claude-Runde).
+Hinweis: GitHub pausiert geplante Workflows nach 60 Tagen ohne Aktivität im Repo – dann unter **Actions** → **Waechter** → **Enable workflow**.
 Von Hand: **Run workflow** → bei **dauer** `340` eintragen → **Run workflow**.
 
 ---

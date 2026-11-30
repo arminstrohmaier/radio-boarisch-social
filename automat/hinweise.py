@@ -48,8 +48,9 @@ def aufnehmen(st, tg, chat_id: str, text: str, msg_id: int | None = None,
     st.daten.setdefault("anforderungen", []).append(eintrag)
     zusatz = (" Dein Foto schau ich mir dabei an und nehm es für den Post, wenn es passt."
               if bild is not None else "")
-    tg.text(chat_id, "📝 Notiert. Ich recherchiere dazu in der nächsten stündlichen Runde "
-            "(zur Minute :37, zwischen 6 und 22 Uhr)." + zusatz + " Finde ich eine Primärquelle, "
+    from .themen import naechste_runde
+    tg.text(chat_id, f"📝 Notiert. Ich recherchiere dazu in der nächsten Runde ({naechste_runde()})."
+            + zusatz + " Finde ich eine Primärquelle, "
             "kommt direkt der fertige Entwurf zum Freigeben – sonst sag ich dir kurz, warum nicht.",
             [[{"text": "❌ Doch nicht", "callback_data": f"h:{hid}"}]], antwort_auf=msg_id)
 

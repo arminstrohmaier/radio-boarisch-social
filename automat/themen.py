@@ -54,6 +54,31 @@ def naechster_themenlauf(jetzt_: datetime | None = None) -> str:
 
 ZEITPLAN = "täglich um 10:00 Uhr"
 
+# Claude-Runde (Entwuerfe, /themen, Hinweise) seit 30.11.2026 nur noch zu diesen Zeiten
+# statt stuendlich; muss zum Zeitplan der Routine passen. Den Automaten haelt seither der
+# GitHub-Workflow "Waechter" am Leben.
+RUNDEN = [(10, 37), (11, 37), (12, 37), (14, 37), (17, 37), (20, 37)]
+RUNDEN_TEXT = "10:37, 11:37, 12:37, 14:37, 17:37 oder 20:37 Uhr"
+
+
+def _naechster(termine, tage_ok, jetzt_: datetime | None) -> str:
+    jetzt_ = (jetzt_ or datetime.now(BERLIN)).astimezone(BERLIN)
+    for tage in range(8):
+        tag = (jetzt_ + timedelta(days=tage)).date()
+        if tag.weekday() not in tage_ok:
+            continue
+        for h, m in termine:
+            t = datetime(tag.year, tag.month, tag.day, h, m, tzinfo=BERLIN)
+            if t > jetzt_:
+                wann = "heute" if tage == 0 else "morgen" if tage == 1 else WOCHENTAG[tag.weekday()]
+                return f"{wann} {h}:{m:02d} Uhr"
+    return "demnächst"
+
+
+def naechste_runde(jetzt_: datetime | None = None) -> str:
+    """Wann Claude das naechste Mal Entwuerfe, /themen und Hinweise bearbeitet."""
+    return _naechster(RUNDEN, range(0, 7), jetzt_)
+
 
 # Streuung (Betreiberentscheidung 18.11.2026): Themen aus ganz Bayern, nicht nur aus den
 # grossen Staedten. region = Regierungsbezirk des Themas, "bayern" fuer landesweite Themen.
@@ -125,11 +150,11 @@ def anfordern(st) -> str:
     offen = [a for a in st.daten.setdefault("anforderungen", [])
              if a.get("status") == "offen" and a.get("art") == "themenlauf"]
     if offen:
-        return ("⏳ Ist schon angefordert – die Vorschläge kommen mit der nächsten stündlichen Runde "
-                "(zur Minute :37, zwischen 6 und 22 Uhr).")
+        return (f"⏳ Ist schon angefordert – die Vorschläge kommen mit der nächsten Runde "
+                f"({naechste_runde()}).")
     st.daten["anforderungen"].append({"art": "themenlauf", "zeit": jetzt(), "status": "offen"})
-    return ("👍 Angefordert. Zusätzliche Themenvorschläge kommen mit der nächsten stündlichen "
-            "Runde (zur Minute :37, zwischen 6 und 22 Uhr), meist innerhalb einer guten Stunde.\n"
+    return (f"👍 Angefordert. Zusätzliche Themenvorschläge kommen mit der nächsten Runde "
+            f"({naechste_runde()}).\n"
             f"Die regulären Vorschläge kommen {ZEITPLAN}, der nächste {naechster_themenlauf()}.")
 
 
@@ -237,7 +262,8 @@ def knopf(st, tg, chat_id, cq, key_nr: str) -> int:
     t.update(status="gewaehlt", gewaehlt=n, entschieden=jetzt())
     tg.callback_antwort(cq["id"], f"Thema {n} gewählt.")
     tg.text(chat_id, f"👍 Thema {n} gewählt: {t['themen'][n - 1]['titel']}\n"
-            "Der fertige Entwurf kommt in etwa einer Stunde zum Freigeben.", antwort_auf=msg_id)
+            f"Den Entwurf schreib ich in der nächsten Runde ({naechste_runde()}), "
+            "kurz danach kommt er zum Freigeben.", antwort_auf=msg_id)
     return 1
 
 

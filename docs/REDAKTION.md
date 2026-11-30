@@ -1,6 +1,6 @@
 # Redaktionsauftrag für Claude (R9, Instagram/Facebook)
 
-Diese Anweisung lesen die geplanten Claude-Läufe: Themenlauf täglich um 10:00 Uhr, dazu die stündliche Runde.
+Diese Anweisung lesen die geplanten Claude-Läufe: Themenlauf täglich um 10:00 Uhr, dazu die Runde um 10:37, 11:37, 12:37, 14:37, 17:37 und 20:37 Uhr.
 
 ## Verbindliche Regeln
 
@@ -93,7 +93,7 @@ Gemeinsam für beide Stufen:
 4. Committen („Themen: <Datum>“) und pushen. Der Automat schickt die Themen per Telegram mit den
    Knöpfen 1 bis 5 / Keins.
 
-### Stündliche Runde (6:37–22:37 Uhr)
+### Runde (täglich 10:37, 11:37, 12:37, 14:37, 17:37, 20:37 Uhr; bis 30.11.2026 stündlich)
 
 `python -m automat.offen --status /tmp/redaktion` ausführen. Ausgabe `[]`: **nichts zu tun,
 sofort beenden** (keine Recherche, kein Commit, keine lange Antwort). Sonst je Eintrag:
