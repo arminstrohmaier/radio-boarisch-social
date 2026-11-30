@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760221,
+  "telegram_offset": 972760222,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -2691,7 +2691,7 @@
       "entwurf": "2026-11-29-schuelerzeitung-alzenau"
     },
     "2026-11-30-themen": {
-      "status": "gesendet",
+      "status": "gewaehlt",
       "key": "60e1543bfd",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-11-30-themen.json",
       "importiert": "2026-11-30T09:21:21+00:00",
@@ -2754,7 +2754,9 @@
       ],
       "fehler": [],
       "gesendet": "2026-11-30T09:21:23+00:00",
-      "tg_msg": 240
+      "tg_msg": 240,
+      "gewaehlt": 5,
+      "entschieden": "2026-11-30T09:49:56+00:00"
     }
   },
   "befehle_gesetzt": true,
