@@ -853,3 +853,11 @@ def test_fuenf_themenvorschlaege(tmp_path):
     tg.klick(1, f"t:{st.themen[fuenf['id']]['key']}:5")
     lauf.antworten(st, tg, "42")
     assert st.themen[fuenf["id"]]["gewaehlt"] == 5
+
+
+def test_naechste_runde():
+    from datetime import datetime
+    from automat.themen import BERLIN, naechste_runde as n
+    assert n(datetime(2026, 11, 30, 9, 0, tzinfo=BERLIN)) == "heute 10:37 Uhr"
+    assert n(datetime(2026, 11, 30, 12, 40, tzinfo=BERLIN)) == "heute 14:37 Uhr"
+    assert n(datetime(2026, 11, 30, 21, 0, tzinfo=BERLIN)) == "morgen 10:37 Uhr"

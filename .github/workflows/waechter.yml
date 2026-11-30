@@ -1,0 +1,40 @@
+name: Waechter
+
+# Haelt die Automat-Kette am Leben (Betreiberentscheidung 30.11.2026). Bisher erledigte das
+# die stuendliche Claude-Runde; das kostete Nutzungsvolumen. Jetzt prueft GitHub selbst alle
+# 30 Minuten, ob ein Automat-Lauf laeuft oder wartet, und startet sonst einen neuen Dauerlauf.
+# Eigene concurrency-Gruppe: Der Waechter verdraengt nie einen wartenden Automat-Lauf
+# (Problem vom 11.11.2026), er startet ihn nur, wenn keiner da ist.
+on:
+  schedule:
+    - cron: "11,41 * * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+concurrency:
+  group: waechter
+  cancel-in-progress: true
+
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Automat-Kette pruefen und ggf. neu starten
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          aktiv=0
+          for s in in_progress queued waiting pending requested; do
+            n=$(gh run list --repo "$REPO" --workflow automat.yml --status "$s" --limit 5 --json databaseId --jq 'length')
+            aktiv=$((aktiv + n))
+          done
+          if [ "$aktiv" -gt 0 ]; then
+            echo "Automat laeuft oder wartet ($aktiv) – nichts zu tun."
+          else
+            echo "::warning::Kein Automat-Lauf aktiv – starte Dauerlauf neu."
+            gh workflow run automat.yml --repo "$REPO" --ref main -f dauer=340
+          fi
