@@ -1107,6 +1107,23 @@
           "zeit": "2026-11-29T09:41:45+00:00"
         }
       }
+    },
+    "2026-11-30-zuhause-memmingen": {
+      "status": "neu",
+      "key": "d0255d7048",
+      "hash": "ed97dd19b5c4d91db4e4e7004bd5da8dd18fc6a8",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-11-30-zuhause-memmingen.json",
+      "importiert": "2026-11-30T10:38:30+00:00",
+      "bild": "09_text-oben.jpg",
+      "thema": "Ausstellung „Zuhause“ des Forum Junge Fotografie in der MEWO Kunsthalle Memmingen",
+      "hinweise": [
+        "MEWO Kunsthalle: kein belegtes Konto – erscheint nur als Name"
+      ],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "rahmen",
+        "farbwelt": "Gallery white, warm oak brown, soft charcoal grey, a touch of muted red"
+      }
     }
   },
   "themen": {
@@ -2691,7 +2708,7 @@
       "entwurf": "2026-11-29-schuelerzeitung-alzenau"
     },
     "2026-11-30-themen": {
-      "status": "gewaehlt",
+      "status": "erledigt",
       "key": "60e1543bfd",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-11-30-themen.json",
       "importiert": "2026-11-30T09:21:21+00:00",
@@ -2756,7 +2773,8 @@
       "gesendet": "2026-11-30T09:21:23+00:00",
       "tg_msg": 240,
       "gewaehlt": 5,
-      "entschieden": "2026-11-30T09:49:56+00:00"
+      "entschieden": "2026-11-30T09:49:56+00:00",
+      "entwurf": "2026-11-30-zuhause-memmingen"
     }
   },
   "befehle_gesetzt": true,
