@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760222,
+  "telegram_offset": 972760223,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -1109,7 +1109,7 @@
       }
     },
     "2026-11-30-zuhause-memmingen": {
-      "status": "gesendet",
+      "status": "freigegeben",
       "key": "d0255d7048",
       "hash": "ed97dd19b5c4d91db4e4e7004bd5da8dd18fc6a8",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-11-30-zuhause-memmingen.json",
@@ -1127,7 +1127,8 @@
       "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · kultur · schwaben · Aufbau rahmen",
       "gesendet": "2026-11-30T10:38:39+00:00",
       "tg_foto": 242,
-      "tg_msg": 243
+      "tg_msg": 243,
+      "entschieden": "2026-11-30T10:38:57+00:00"
     }
   },
   "themen": {
