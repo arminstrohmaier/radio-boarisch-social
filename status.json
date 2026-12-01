@@ -2796,6 +2796,70 @@
       "gewaehlt": 5,
       "entschieden": "2026-11-30T09:49:56+00:00",
       "entwurf": "2026-11-30-zuhause-memmingen"
+    },
+    "2026-12-01-themen": {
+      "status": "neu",
+      "key": "5ad7dc2f40",
+      "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-01-themen.json",
+      "importiert": "2026-12-01T09:18:18+00:00",
+      "themen": [
+        {
+          "titel": "Bezirk Oberpfalz vergibt erstmals einen Pop-Preis – Bands können sich bewerben",
+          "worum": "Bewerben können sich Pop- und Rockbands, Musikerinnen und Musiker aus der ganzen Oberpfalz bis 22. Januar. Der Preis ist mit 5.000 Euro dotiert und wird am 13. Juni 2027 beim Oberpfalztag in Furth im Wald verliehen.",
+          "quelle": {
+            "name": "Bezirk Oberpfalz",
+            "url": "https://www.bezirk-oberpfalz.de/heimat-kultur-bildung/pop-preis-de-bezirks-oberpfalz-2027"
+          },
+          "ernst": false,
+          "region": "oberpfalz",
+          "ort": "Oberpfalz"
+        },
+        {
+          "titel": "Klavier-Meisterschüler aus aller Welt spielen in Haus Marteau in Lichtenberg",
+          "worum": "In der Künstlervilla des Bezirks Oberfranken geben junge Pianistinnen und Pianisten am Ende ihrer Meisterkurse zwei Abschlusskonzerte, am 4. und am 11. Dezember. Sie kommen unter anderem aus Österreich, der Schweiz und Südkorea.",
+          "quelle": {
+            "name": "Bezirk Oberfranken",
+            "url": "https://www.bezirk-oberfranken.de/details/stars-von-morgen-in-grossartigerwohnzimmeratmosphaere"
+          },
+          "ernst": false,
+          "region": "oberfranken",
+          "ort": "Lichtenberg"
+        },
+        {
+          "titel": "Lohr rettet schimmelbefallene Akten aus seinem Stadtarchiv",
+          "worum": "Eine Fachfirma reinigt die befallenen historischen Dokumente aus dem Lohrer Altarchiv und digitalisiert sie. Das Projekt kostet rund 65.000 Euro, davon kommen 16.500 Euro aus einem bundesweiten Förderwettbewerb.",
+          "quelle": {
+            "name": "Stadt Lohr a.Main",
+            "url": "https://www.lohr.de/aktuelles/historische-akten-aus-dem-lohrer-altarchiv-werden-fachgerecht-behandelt-und-digitalisiert"
+          },
+          "ernst": false,
+          "region": "unterfranken",
+          "ort": "Lohr a.Main"
+        },
+        {
+          "titel": "„Von Ludwig Fels zum Bergdoktor“: Monika Baumgartner liest in Weißenburg",
+          "worum": "Am 30. Januar liest die Schauspielerin im Wildbadsaal Texte des Schriftstellers Ludwig Fels. Im Gespräch erzählt sie auch aus 18 Jahren bei der Serie „Der Bergdoktor“. Der Vorverkauf läuft.",
+          "quelle": {
+            "name": "Stadt Weißenburg i. Bay.",
+            "url": "https://www.weissenburg.de/aktuelles/monika_baumgartner_liest_und_e-1683/"
+          },
+          "ernst": false,
+          "region": "mittelfranken",
+          "ort": "Weißenburg in Bayern"
+        },
+        {
+          "titel": "Stadtkapelle Landsberg lädt zum Adventskonzert „Grenzenlos“",
+          "worum": "Am 5. Dezember um 16:30 Uhr spielt die Stadtkapelle in der Stadtpfarrkirche Mariä Himmelfahrt. Auf dem Programm stehen Filmmusik und Weihnachtsklassiker, der Eintritt ist frei.",
+          "quelle": {
+            "name": "Stadt Landsberg am Lech",
+            "url": "https://www.landsberg.de/rathaus/aktuelles/pressemitteilungen/adventskonzert-der-stadtkapelle-landsberg/"
+          },
+          "ernst": false,
+          "region": "oberbayern",
+          "ort": "Landsberg am Lech"
+        }
+      ],
+      "fehler": []
     }
   },
   "befehle_gesetzt": true,
