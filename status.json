@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760223,
+  "telegram_offset": 972760224,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -2798,7 +2798,7 @@
       "entwurf": "2026-11-30-zuhause-memmingen"
     },
     "2026-12-01-themen": {
-      "status": "gesendet",
+      "status": "gewaehlt",
       "key": "5ad7dc2f40",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-01-themen.json",
       "importiert": "2026-12-01T09:18:18+00:00",
@@ -2861,7 +2861,9 @@
       ],
       "fehler": [],
       "gesendet": "2026-12-01T09:18:19+00:00",
-      "tg_msg": 246
+      "tg_msg": 246,
+      "gewaehlt": 1,
+      "entschieden": "2026-12-01T09:18:47+00:00"
     }
   },
   "befehle_gesetzt": true,
