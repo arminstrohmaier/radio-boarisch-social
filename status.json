@@ -1147,7 +1147,7 @@
       }
     },
     "2026-12-01-pop-preis-oberpfalz": {
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "key": "89d46f9a3a",
       "hash": "d2874c6d4a0d5cf7b32c787bc18e357636507c8c",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-01-pop-preis-oberpfalz.json",
