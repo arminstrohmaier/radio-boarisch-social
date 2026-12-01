@@ -1167,8 +1167,11 @@
       "entschieden": "2026-12-01T09:39:58+00:00",
       "kanaele": {
         "instagram": {
-          "status": "laeuft",
-          "versuche": 1
+          "status": "ok",
+          "versuche": 1,
+          "id": "18027348425712181",
+          "link": "https://www.instagram.com/p/DgZrdWyDnZs/",
+          "zeit": "2026-12-01T09:40:19+00:00"
         }
       }
     }
