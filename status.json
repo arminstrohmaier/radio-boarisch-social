@@ -2798,7 +2798,7 @@
       "entwurf": "2026-11-30-zuhause-memmingen"
     },
     "2026-12-01-themen": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "5ad7dc2f40",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-01-themen.json",
       "importiert": "2026-12-01T09:18:18+00:00",
@@ -2859,7 +2859,9 @@
           "ort": "Landsberg am Lech"
         }
       ],
-      "fehler": []
+      "fehler": [],
+      "gesendet": "2026-12-01T09:18:19+00:00",
+      "tg_msg": 246
     }
   },
   "befehle_gesetzt": true,
