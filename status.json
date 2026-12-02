@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760225,
+  "telegram_offset": 972760226,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -2903,7 +2903,7 @@
       "entwurf": "2026-12-01-pop-preis-oberpfalz"
     },
     "2026-12-02-themen": {
-      "status": "gesendet",
+      "status": "gewaehlt",
       "key": "eb94e3b3e6",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-02-themen.json",
       "importiert": "2026-12-02T09:17:38+00:00",
@@ -2966,7 +2966,9 @@
       ],
       "fehler": [],
       "gesendet": "2026-12-02T09:17:40+00:00",
-      "tg_msg": 252
+      "tg_msg": 252,
+      "gewaehlt": 2,
+      "entschieden": "2026-12-02T09:18:17+00:00"
     }
   },
   "befehle_gesetzt": true,
