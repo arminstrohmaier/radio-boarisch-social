@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-02-themen",
+  "themen": [
+    {
+      "titel": "„Heimat sehen“: Landkreis Ansbach zeigt 20 neue Lieblingsorte seiner Bürger",
+      "worum": "In der zweiten Auflage der Broschüre stellen Menschen aus dem Landkreis die Orte vor, die ihnen am Herzen liegen, etwa das KulturKino Feuchtwangen, die Schaftränke bei Colmberg und die Wörnitzauen. Dazu gibt es Samentütchen und Pinsel, die das WestWerk der Lebenshilfe in Dinkelsbühl gestaltet hat.",
+      "quelle": {
+        "name": "Landratsamt Ansbach",
+        "url": "https://www.landkreis-ansbach.de/Aktuelles/-Heimat-sehen-Sament%C3%BCtchen-und-Pinsel-erg%C3%A4nzen-die-Aktion.php?object=tx,3797.5.1&ModID=7&FID=3797.11094.1&NavID=3797.12&kat=3797.3"
+      },
+      "ernst": false,
+      "region": "mittelfranken",
+      "ort": "Landkreis Ansbach"
+    },
+    {
+      "titel": "Danke fürs Ehrenamt: Freikarten für den HSC 2000 Coburg",
+      "worum": "Wer im Landkreis Coburg die Bayerische Ehrenamtskarte hat, bekommt eine Freikarte für das Heimspiel gegen die Eulen Ludwigshafen am 11. Dezember. Die Karten gibt es, solange der Vorrat reicht.",
+      "quelle": {
+        "name": "Landkreis Coburg",
+        "url": "https://www.landkreis-coburg.de/aktuelles/pressemitteilungen/27112026-hsctickets"
+      },
+      "ernst": false,
+      "region": "oberfranken",
+      "ort": "Coburg"
+    },
+    {
+      "titel": "„Mein Münch“: Mainburg zeigt 100 Werke des Hallertauer Künstlers Helmut Münch aus privatem Besitz",
+      "worum": "Zum 100. Geburtstag des Malers sind vom 11. bis 20. Dezember in der Stadthalle Mainburg 100 Werke zu sehen, die Menschen aus der Hallertau zu Hause aufbewahren. Zu jedem Bild gehört eine Geschichte seiner Besitzer.",
+      "quelle": {
+        "name": "Stadt Mainburg",
+        "url": "https://www.mainburg.de/news/1/1299249/nachrichten/einzigartige-jubilaeums-ausstellung-mein-muench.html"
+      },
+      "ernst": false,
+      "region": "niederbayern",
+      "ort": "Mainburg"
+    },
+    {
+      "titel": "Altöttinger Vereine pflanzen über 200 Sträucher und Obstbäume an der Detterkapelle",
+      "worum": "Vereine und Stadt haben gemeinsam einen ehemaligen Acker von 3.275 Quadratmetern bepflanzt. Daraus entsteht eine ökologische Ausgleichsfläche mit Hecken und Obstbäumen.",
+      "quelle": {
+        "name": "Stadt Altötting",
+        "url": "https://www.altoetting.de/aktuelles/news/pflanzaktion-als-gemeinschaftsprojekt/"
+      },
+      "ernst": false,
+      "region": "oberbayern",
+      "ort": "Altötting"
+    },
+    {
+      "titel": "Kaufbeurer Tänzelfest-Knabenkapelle spielt mit der Musikschule zum 2. Advent",
+      "worum": "Am 6. Dezember um 17 Uhr gibt es in der Kirche St. Martin ein Familienkonzert unter dem Motto „Lasst uns froh und munter sein“, mit Kinderchor, Harfen, Marimbas und Bläsern. Der Eintritt ist frei.",
+      "quelle": {
+        "name": "Stadt Kaufbeuren",
+        "url": "https://www.kaufbeuren.de/desktopdefault.aspx/tabid-1838/3034_read-26599/"
+      },
+      "ernst": false,
+      "region": "schwaben",
+      "ort": "Kaufbeuren"
+    }
+  ]
+}
