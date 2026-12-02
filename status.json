@@ -1181,6 +1181,23 @@
           "zeit": "2026-12-01T09:40:27+00:00"
         }
       }
+    },
+    "2026-12-02-hsc-ehrenamt-coburg": {
+      "status": "neu",
+      "key": "18a650623a",
+      "hash": "56e65042b763a157e58bafd7bcd231cad3b8196f",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-02-hsc-ehrenamt-coburg.json",
+      "importiert": "2026-12-02T09:39:16+00:00",
+      "bild": "14_text-oben.jpg",
+      "thema": "Landkreis Coburg und HSC 2000 Coburg danken Ehrenamtlichen mit Freikarten",
+      "hinweise": [
+        "Landkreis Coburg: kein belegtes Konto – erscheint nur als Name"
+      ],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "aufsicht",
+        "farbwelt": "Warm court wood, deep navy shadows, bright white light, touches of yellow"
+      }
     }
   },
   "themen": {
@@ -2903,7 +2920,7 @@
       "entwurf": "2026-12-01-pop-preis-oberpfalz"
     },
     "2026-12-02-themen": {
-      "status": "gewaehlt",
+      "status": "erledigt",
       "key": "eb94e3b3e6",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-02-themen.json",
       "importiert": "2026-12-02T09:17:38+00:00",
@@ -2968,7 +2985,8 @@
       "gesendet": "2026-12-02T09:17:40+00:00",
       "tg_msg": 252,
       "gewaehlt": 2,
-      "entschieden": "2026-12-02T09:18:17+00:00"
+      "entschieden": "2026-12-02T09:18:17+00:00",
+      "entwurf": "2026-12-02-hsc-ehrenamt-coburg"
     }
   },
   "befehle_gesetzt": true,
