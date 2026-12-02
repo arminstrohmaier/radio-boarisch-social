@@ -1183,7 +1183,7 @@
       }
     },
     "2026-12-02-hsc-ehrenamt-coburg": {
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "key": "18a650623a",
       "hash": "56e65042b763a157e58bafd7bcd231cad3b8196f",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-02-hsc-ehrenamt-coburg.json",
