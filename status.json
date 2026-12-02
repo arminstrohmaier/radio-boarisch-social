@@ -1183,7 +1183,7 @@
       }
     },
     "2026-12-02-hsc-ehrenamt-coburg": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "18a650623a",
       "hash": "56e65042b763a157e58bafd7bcd231cad3b8196f",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-02-hsc-ehrenamt-coburg.json",
@@ -1197,7 +1197,11 @@
       "bild_ki": {
         "aufbau": "aufsicht",
         "farbwelt": "Warm court wood, deep navy shadows, bright white light, touches of yellow"
-      }
+      },
+      "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · veranstaltung · oberfranken · Aufbau aufsicht",
+      "gesendet": "2026-12-02T09:39:23+00:00",
+      "tg_foto": 254,
+      "tg_msg": 255
     }
   },
   "themen": {
