@@ -1221,7 +1221,7 @@
       }
     },
     "2026-12-04-post-mit-herz-schweinfurt": {
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "key": "bae722df51",
       "hash": "983073e786ff8aa1410a53b7b445240a8d9b52ba",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-04-post-mit-herz-schweinfurt.json",
