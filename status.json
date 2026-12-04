@@ -1219,6 +1219,21 @@
           "zeit": "2026-12-02T09:40:01+00:00"
         }
       }
+    },
+    "2026-12-04-post-mit-herz-schweinfurt": {
+      "status": "neu",
+      "key": "bae722df51",
+      "hash": "983073e786ff8aa1410a53b7b445240a8d9b52ba",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-04-post-mit-herz-schweinfurt.json",
+      "importiert": "2026-12-04T09:38:39+00:00",
+      "bild": "05_text-oben.jpg",
+      "thema": "„Post mit Herz“: Weihnachtspost für einsame Menschen in Stadt und Landkreis Schweinfurt",
+      "hinweise": [],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "detail",
+        "farbwelt": "Warm amber, fir green, paper cream, dusk blue"
+      }
     }
   },
   "themen": {
@@ -3010,7 +3025,7 @@
       "entwurf": "2026-12-02-hsc-ehrenamt-coburg"
     },
     "2026-12-04-themen": {
-      "status": "gewaehlt",
+      "status": "erledigt",
       "key": "a39268edaa",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-04-themen.json",
       "importiert": "2026-12-04T09:16:45+00:00",
@@ -3075,7 +3090,8 @@
       "gesendet": "2026-12-04T09:16:47+00:00",
       "tg_msg": 258,
       "gewaehlt": 2,
-      "entschieden": "2026-12-04T09:20:22+00:00"
+      "entschieden": "2026-12-04T09:20:22+00:00",
+      "entwurf": "2026-12-04-post-mit-herz-schweinfurt"
     }
   },
   "befehle_gesetzt": true,
