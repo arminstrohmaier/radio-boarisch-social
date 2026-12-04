@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-04-themen",
+  "themen": [
+    {
+      "titel": "„Die gute Nachbarschaft“: Cordonhaus Cham zeigt Gerhard Ribka und Michael Hirschfeld",
+      "worum": "Die Städtische Galerie Cordonhaus stellt die beiden Künstler zum ersten Mal gemeinsam aus. Gezeigt werden Arbeiten aus Glas, Ton, Text, Leinwand und Papier zu Erinnerung und Traum, zu sehen bis Mitte Januar.",
+      "quelle": {
+        "name": "Stadt Cham",
+        "url": "https://www.cham.de/detail?ausstellung-die-gute-nachbarschaft-gerhard-ribka-michael-hirschfeld-16409&lang=de"
+      },
+      "ernst": false,
+      "region": "oberpfalz",
+      "ort": "Cham"
+    },
+    {
+      "titel": "„Post mit Herz“: Schweinfurter schreiben Weihnachtspost an einsame Menschen",
+      "worum": "Bürgerinnen und Bürger aus Stadt und Landkreis Schweinfurt melden sich online an und bekommen die Adresse einer Pflegeeinrichtung. Dorthin schicken sie dann Karten oder Briefe an Bewohner, die Weihnachten allein verbringen. Die GesundheitsregionPlus unterstützt die Aktion.",
+      "quelle": {
+        "name": "Landratsamt Schweinfurt",
+        "url": "https://www.landkreis-schweinfurt.de/aktuelles/presseportal/details/news/post-mit-herz-gegen-einsamkeit-an-weihnachten"
+      },
+      "ernst": false,
+      "region": "unterfranken",
+      "ort": "Schweinfurt"
+    },
+    {
+      "titel": "„Von Ludwig Fels zum Bergdoktor“: Monika Baumgartner liest in Weißenburg",
+      "worum": "Am 30. Januar liest die Schauspielerin im Wildbadsaal Texte von Ludwig Fels und erzählt aus 18 Jahren bei der Serie „Der Bergdoktor“. Der Vorverkauf läuft.",
+      "quelle": {
+        "name": "Stadt Weißenburg i. Bay.",
+        "url": "https://www.weissenburg.de/aktuelles/monika_baumgartner_liest_und_e-1683/"
+      },
+      "ernst": false,
+      "region": "mittelfranken",
+      "ort": "Weißenburg in Bayern"
+    },
+    {
+      "titel": "Junge Pianisten von Haus Marteau spielen in St. Gereon in Forchheim",
+      "worum": "Am 5. Februar geben die Teilnehmer eines Klavier-Meisterkurses von Haus Marteau zum Abschluss ein Konzert in Forchheim. Das Programm wird erst am Konzertabend bekannt gegeben. Der Vorverkauf läuft über das VHS-Zentrum Forchheim.",
+      "quelle": {
+        "name": "Bezirk Oberfranken",
+        "url": "https://www.bezirk-oberfranken.de/details/die-virtuosen-von-morgenin-st-gereon"
+      },
+      "ernst": false,
+      "region": "oberfranken",
+      "ort": "Forchheim"
+    },
+    {
+      "titel": "Max Beckmanns „Großer Steinbruch in Oberbayern“ hängt jetzt im Schloßmuseum Murnau",
+      "worum": "Beckmann malte das Bild 1934 im benachbarten Ohlstadt, es zeigt den Langen Köchel im Murnauer Moos. Das Museum hat es mit zwei Stiftungen erworben, seit dem 25. November ist es in der Dauerausstellung zu sehen.",
+      "quelle": {
+        "name": "Markt Murnau am Staffelsee",
+        "url": "https://murnau.de/news/max-beckmanns-grosser-steinbruch-in-oberbayern-im-schlossmuseum/"
+      },
+      "ernst": false,
+      "region": "oberbayern",
+      "ort": "Murnau am Staffelsee"
+    }
+  ]
+}
