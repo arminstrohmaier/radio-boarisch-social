@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760228,
+  "telegram_offset": 972760229,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -1221,7 +1221,7 @@
       }
     },
     "2026-12-04-post-mit-herz-schweinfurt": {
-      "status": "gesendet",
+      "status": "freigegeben",
       "key": "bae722df51",
       "hash": "983073e786ff8aa1410a53b7b445240a8d9b52ba",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-04-post-mit-herz-schweinfurt.json",
@@ -1237,7 +1237,8 @@
       "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · brauchtum · unterfranken · Aufbau detail",
       "gesendet": "2026-12-04T09:38:45+00:00",
       "tg_foto": 260,
-      "tg_msg": 261
+      "tg_msg": 261,
+      "entschieden": "2026-12-04T09:48:51+00:00"
     }
   },
   "themen": {
