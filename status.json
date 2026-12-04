@@ -1221,7 +1221,7 @@
       }
     },
     "2026-12-04-post-mit-herz-schweinfurt": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "bae722df51",
       "hash": "983073e786ff8aa1410a53b7b445240a8d9b52ba",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-04-post-mit-herz-schweinfurt.json",
@@ -1233,7 +1233,11 @@
       "bild_ki": {
         "aufbau": "detail",
         "farbwelt": "Warm amber, fir green, paper cream, dusk blue"
-      }
+      },
+      "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · brauchtum · unterfranken · Aufbau detail",
+      "gesendet": "2026-12-04T09:38:45+00:00",
+      "tg_foto": 260,
+      "tg_msg": 261
     }
   },
   "themen": {
