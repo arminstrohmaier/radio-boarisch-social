@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760230,
+  "telegram_offset": 972760231,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -1257,7 +1257,7 @@
       }
     },
     "2026-12-05-heldenhelfer-wuerzburg": {
-      "status": "gesendet",
+      "status": "freigegeben",
       "key": "3b7f2dd4eb",
       "hash": "c32fb0b04b7a9c3bc2f6e3502f34f66af0b51387",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-05-heldenhelfer-wuerzburg.json",
@@ -1276,7 +1276,8 @@
       "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · veranstaltung · unterfranken · Aufbau mittel",
       "gesendet": "2026-12-05T09:39:04+00:00",
       "tg_foto": 266,
-      "tg_msg": 267
+      "tg_msg": 267,
+      "entschieden": "2026-12-05T09:41:44+00:00"
     }
   },
   "themen": {
