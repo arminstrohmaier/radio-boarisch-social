@@ -1257,7 +1257,7 @@
       }
     },
     "2026-12-05-heldenhelfer-wuerzburg": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "3b7f2dd4eb",
       "hash": "c32fb0b04b7a9c3bc2f6e3502f34f66af0b51387",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-05-heldenhelfer-wuerzburg.json",
@@ -1272,7 +1272,11 @@
       "bild_ki": {
         "aufbau": "mittel",
         "farbwelt": "Sandstone red, warm wood, muted vineyard brown, soft white"
-      }
+      },
+      "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · veranstaltung · unterfranken · Aufbau mittel",
+      "gesendet": "2026-12-05T09:39:04+00:00",
+      "tg_foto": 266,
+      "tg_msg": 267
     }
   },
   "themen": {
