@@ -1255,6 +1255,24 @@
           "zeit": "2026-12-04T09:49:18+00:00"
         }
       }
+    },
+    "2026-12-05-heldenhelfer-wuerzburg": {
+      "status": "neu",
+      "key": "3b7f2dd4eb",
+      "hash": "c32fb0b04b7a9c3bc2f6e3502f34f66af0b51387",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-05-heldenhelfer-wuerzburg.json",
+      "importiert": "2026-12-05T09:38:57+00:00",
+      "bild": "18_text-oben.jpg",
+      "thema": "Tag des Ehrenamts: Stadt und Landkreis Würzburg stellen die Plattform „Heldenhelfer“ vor",
+      "hinweise": [
+        "Landkreis Würzburg: kein belegtes Konto – erscheint nur als Name",
+        "Stadt Würzburg: kein belegtes Konto – erscheint nur als Name"
+      ],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "mittel",
+        "farbwelt": "Sandstone red, warm wood, muted vineyard brown, soft white"
+      }
     }
   },
   "themen": {
@@ -3115,7 +3133,7 @@
       "entwurf": "2026-12-04-post-mit-herz-schweinfurt"
     },
     "2026-12-05-themen": {
-      "status": "gewaehlt",
+      "status": "erledigt",
       "key": "188647d2da",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-05-themen.json",
       "importiert": "2026-12-05T09:18:46+00:00",
@@ -3180,7 +3198,8 @@
       "gesendet": "2026-12-05T09:18:48+00:00",
       "tg_msg": 264,
       "gewaehlt": 1,
-      "entschieden": "2026-12-05T09:29:47+00:00"
+      "entschieden": "2026-12-05T09:29:47+00:00",
+      "entwurf": "2026-12-05-heldenhelfer-wuerzburg"
     }
   },
   "befehle_gesetzt": true,
