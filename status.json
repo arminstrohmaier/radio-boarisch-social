@@ -1257,7 +1257,7 @@
       }
     },
     "2026-12-05-heldenhelfer-wuerzburg": {
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "key": "3b7f2dd4eb",
       "hash": "c32fb0b04b7a9c3bc2f6e3502f34f66af0b51387",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-05-heldenhelfer-wuerzburg.json",
