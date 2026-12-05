@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-05-themen",
+  "themen": [
+    {
+      "titel": "Tag des Ehrenamts: Würzburg stellt die Plattform „Heldenhelfer“ für Vereine und Helfer vor",
+      "worum": "Stadt und Landkreis Würzburg sagen zum Tag des Ehrenamts Danke und stellen ihr kostenloses digitales Büro für Vereine, Nachbarschaftsprojekte und Einzelne vor. Über 350 Engagierte nutzen es schon, um Termine, Dokumente und Veranstaltungen zu organisieren.",
+      "quelle": {
+        "name": "Landratsamt Würzburg",
+        "url": "https://www.landkreis-wuerzburg.de/Auf-einen-Klick/Aktuelles/Tag-des-Ehrenamtes-die-kommunale-Plattform-Heldenhelfer-macht-lokales-Engagement-sichtbarer.php?object=tx,2680.5.1&ModID=7&FID=2680.52579.1&NavID=2680.230"
+      },
+      "ernst": false,
+      "region": "unterfranken",
+      "ort": "Würzburg"
+    },
+    {
+      "titel": "Oberviechtach erinnert mit einem Festspiel an Doktor Eisenbarth – Ticketverkauf läuft",
+      "worum": "2027 jährt sich der Todestag des berühmten Wanderarztes zum 300. Mal. Der Doktor-Eisenbarth-Festspielverein bringt dazu eine Neuinszenierung als Freilichttheater auf den Marktplatz, mit Musik und Gauklern.",
+      "quelle": {
+        "name": "Stadt Oberviechtach",
+        "url": "https://www.oberviechtach.de/Rathaus/Aktuelles/31-07-2026-Ticketverkauf-Doktor-Eisenbarth-Festspiel-2027.php?object=tx,3638.5.1&ModID=7&FID=3638.1587.1&NavID=3638.12&kat=3638.3&topic=1"
+      },
+      "ernst": false,
+      "region": "oberpfalz",
+      "ort": "Oberviechtach"
+    },
+    {
+      "titel": "Drei neue Naturgärten im Landkreis Rottal-Inn ausgezeichnet",
+      "worum": "Die Landesvereinigung Gartenbau Bayern hat drei Privatgärten in Egglham, Pfarrkirchen und Eggenfelden mit der Plakette „Bayern blüht – Naturgarten“ ausgezeichnet. Damit gibt es im Landkreis jetzt 36 zertifizierte Naturgärten.",
+      "quelle": {
+        "name": "Landratsamt Rottal-Inn",
+        "url": "https://www.rottal-inn.de/meta/news/news-detail/drei-neue-naturgaerten-im-landkreis-zertifiziert/"
+      },
+      "ernst": false,
+      "region": "niederbayern",
+      "ort": "Landkreis Rottal-Inn"
+    },
+    {
+      "titel": "Eichstätt sucht Vorschläge für seinen Sport- und Ehrenamtsabend",
+      "worum": "Vereine und Organisationen können bis 31. Januar Menschen vorschlagen, die sich lange ehrenamtlich engagieren oder sportlich besonders erfolgreich waren. Die Stadt zeichnet sie dann bei ihrem Sport- und Ehrenamtsabend aus.",
+      "quelle": {
+        "name": "Stadt Eichstätt",
+        "url": "https://www.eichstaett.de/aktuelles/sport-_und_ehrenamtsabend_prei-2893/"
+      },
+      "ernst": false,
+      "region": "oberbayern",
+      "ort": "Eichstätt"
+    },
+    {
+      "titel": "Adventskonzert der Günzburger Musikschule in der Frauenkirche",
+      "worum": "Am 16. Dezember um 19 Uhr spielen und singen der Erwachsenenchor Guntia vox sowie das Hackbrett-, Streicher- und Blechbläserensemble der Städtischen Musikschule, dazu gibt es Orgelmusik. Der Eintritt ist frei.",
+      "quelle": {
+        "name": "Stadt Günzburg",
+        "url": "https://www.guenzburg.de/aktuelles/detail/adventliche-klangkunst-in-der-guenzburger-frauenkirche/"
+      },
+      "ernst": false,
+      "region": "schwaben",
+      "ort": "Günzburg"
+    }
+  ]
+}
