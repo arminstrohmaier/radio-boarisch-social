@@ -1296,7 +1296,7 @@
       }
     },
     "2026-12-06-jubilaeumsbier-bad-staffelstein": {
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "key": "0f7c614e9b",
       "hash": "6627908243d2379d2e203434205ae1810cfd4b7e",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-06-jubilaeumsbier-bad-staffelstein.json",
