@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-06-themen",
+  "themen": [
+    {
+      "titel": "Ein Helles zum doppelten Jubiläum: Bad Staffelstein hat ein eigenes Jubiläumsbier",
+      "worum": "Die Obermain Therme wird 40 und Staffelstein trägt seit 25 Jahren das „Bad“ im Namen. Dazu hat die Staffelberg-Bräu ein unfiltriertes Helles gebraut. Ausgeschenkt wird es in der Therme, zu kaufen gibt es es auch in der Tourist-Info.",
+      "quelle": {
+        "name": "Stadt Bad Staffelstein",
+        "url": "https://www.bad-staffelstein.de/de/tourismus/aktuelles/meldungen/0092-jubilaeumsbier.php"
+      },
+      "ernst": false,
+      "region": "oberfranken",
+      "ort": "Bad Staffelstein"
+    },
+    {
+      "titel": "Winterkonzert der Johannesbläser in Vilshofen",
+      "worum": "Am 13. Dezember spielen die Johannesbläser im Atrium Vilshofen ihr Winterkonzert. Der Eintritt ist frei, Spenden sind willkommen.",
+      "quelle": {
+        "name": "Stadt Vilshofen an der Donau",
+        "url": "https://www.vilshofen.de/freizeit-geniessen/was-ist-los-in-vilshofen/veranstaltungskalender/veranstaltung/winterkonzert-der-johannesblaeser-521"
+      },
+      "ernst": false,
+      "region": "niederbayern",
+      "ort": "Vilshofen an der Donau"
+    },
+    {
+      "titel": "„Klänge für Generationen“: Alzenauer Musikschüler spielen im Seniorenheim",
+      "worum": "Elf junge Musikerinnen und Musiker der Städtischen Musikschule haben mit ihren Lehrkräften in der voll besetzten Kapelle des SeniorenWohnens Alzenau gespielt. Das Programm reichte von Barockmusik über Volkslieder bis „Yellow Submarine“.",
+      "quelle": {
+        "name": "Stadt Alzenau",
+        "url": "https://www.alzenau.de/Quicknavigation/Startseite/Volle-Kapelle-beim-Konzert-im-SeniorenWohnen-Alzenau-Kl%C3%A4nge-f%C3%BCr-Generationen-.php?object=tx,2413.4&ModID=7&FID=2413.7956.1&NavID=2413.44"
+      },
+      "ernst": false,
+      "region": "unterfranken",
+      "ort": "Alzenau"
+    },
+    {
+      "titel": "Pfaffenhofener Mitmach-Projekt „Bitte Wenden!“ gewinnt bundesweiten Preis",
+      "worum": "Das Projekt der Stadtwerke mit Car- und Bikesharing, Stadtbus und Fahrradboxen mit Solarstrom hat in der Kategorie Mobilität den ZFK-Nachhaltigkeitsaward in Gold gewonnen. Abgestimmt hatten die Bürgerinnen und Bürger, die Mitbewerber kamen unter anderem aus Ulm und Berlin.",
+      "quelle": {
+        "name": "Stadt Pfaffenhofen a. d. Ilm",
+        "url": "https://www.pfaffenhofen.de/paf-und-du/nachrichten/stadtwerke-pfaffenhofen-gewinnen-bundesweiten-nachhaltigkeitspreis/"
+      },
+      "ernst": false,
+      "region": "oberbayern",
+      "ort": "Pfaffenhofen a. d. Ilm"
+    },
+    {
+      "titel": "Gunzenhausen zeigt, wie früher Weihnachten gefeiert wurde",
+      "worum": "In der Stadt- und Schulbücherei sind bis 8. Januar Fotos und Fundstücke aus dem Stadtarchiv und von Gunzenhäuser Familien zu sehen, etwa Christbaumschmuck in Zeppelin-Form von 1927 und alte Springerle-Model.",
+      "quelle": {
+        "name": "Stadt Gunzenhausen",
+        "url": "https://www.gunzenhausen.de/meldungen-details/ausstellung-zum-weihnachtsfest-in-alten-zeiten.html"
+      },
+      "ernst": false,
+      "region": "mittelfranken",
+      "ort": "Gunzenhausen"
+    }
+  ]
+}
