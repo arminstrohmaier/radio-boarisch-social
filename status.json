@@ -1296,7 +1296,7 @@
       }
     },
     "2026-12-06-jubilaeumsbier-bad-staffelstein": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "0f7c614e9b",
       "hash": "6627908243d2379d2e203434205ae1810cfd4b7e",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-06-jubilaeumsbier-bad-staffelstein.json",
@@ -1310,7 +1310,11 @@
       "bild_ki": {
         "aufbau": "untersicht",
         "farbwelt": "Copper, warm amber, sandstone beige, dark oak"
-      }
+      },
+      "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · brauchtum · oberfranken · Aufbau untersicht",
+      "gesendet": "2026-12-06T16:39:13+00:00",
+      "tg_foto": 272,
+      "tg_msg": 273
     }
   },
   "themen": {
