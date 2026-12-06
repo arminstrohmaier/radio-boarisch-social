@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760231,
+  "telegram_offset": 972760232,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -3223,7 +3223,7 @@
       "entwurf": "2026-12-05-heldenhelfer-wuerzburg"
     },
     "2026-12-06-themen": {
-      "status": "gesendet",
+      "status": "gewaehlt",
       "key": "9580f7e740",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-06-themen.json",
       "importiert": "2026-12-06T09:18:36+00:00",
@@ -3286,7 +3286,9 @@
       ],
       "fehler": [],
       "gesendet": "2026-12-06T09:18:38+00:00",
-      "tg_msg": 270
+      "tg_msg": 270,
+      "gewaehlt": 1,
+      "entschieden": "2026-12-06T16:24:56+00:00"
     }
   },
   "befehle_gesetzt": true,
