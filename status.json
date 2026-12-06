@@ -1294,6 +1294,23 @@
           "zeit": "2026-12-05T09:42:10+00:00"
         }
       }
+    },
+    "2026-12-06-jubilaeumsbier-bad-staffelstein": {
+      "status": "neu",
+      "key": "0f7c614e9b",
+      "hash": "6627908243d2379d2e203434205ae1810cfd4b7e",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-06-jubilaeumsbier-bad-staffelstein.json",
+      "importiert": "2026-12-06T16:39:06+00:00",
+      "bild": "16_text-oben.jpg",
+      "thema": "Jubiläumsbier zu 40 Jahren Obermain Therme und 25 Jahren „Bad“ Staffelstein",
+      "hinweise": [
+        "Obermain Therme: kein belegtes Konto – erscheint nur als Name"
+      ],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "untersicht",
+        "farbwelt": "Copper, warm amber, sandstone beige, dark oak"
+      }
     }
   },
   "themen": {
@@ -3223,7 +3240,7 @@
       "entwurf": "2026-12-05-heldenhelfer-wuerzburg"
     },
     "2026-12-06-themen": {
-      "status": "gewaehlt",
+      "status": "erledigt",
       "key": "9580f7e740",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-06-themen.json",
       "importiert": "2026-12-06T09:18:36+00:00",
@@ -3288,7 +3305,8 @@
       "gesendet": "2026-12-06T09:18:38+00:00",
       "tg_msg": 270,
       "gewaehlt": 1,
-      "entschieden": "2026-12-06T16:24:56+00:00"
+      "entschieden": "2026-12-06T16:24:56+00:00",
+      "entwurf": "2026-12-06-jubilaeumsbier-bad-staffelstein"
     }
   },
   "befehle_gesetzt": true,
