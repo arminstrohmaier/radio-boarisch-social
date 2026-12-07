@@ -1334,7 +1334,7 @@
       }
     },
     "2026-12-07-roxy-kino-abensberg": {
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "key": "877e10917c",
       "hash": "f760cf52661b176c206e42cbea879ab02ec0318a",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-07-roxy-kino-abensberg.json",
