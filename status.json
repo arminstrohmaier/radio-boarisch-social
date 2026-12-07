@@ -1334,7 +1334,7 @@
       }
     },
     "2026-12-07-roxy-kino-abensberg": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "877e10917c",
       "hash": "f760cf52661b176c206e42cbea879ab02ec0318a",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-07-roxy-kino-abensberg.json",
@@ -1349,7 +1349,11 @@
       "bild_ki": {
         "aufbau": "zentral",
         "farbwelt": "Deep red, warm brown, cool white, dark charcoal"
-      }
+      },
+      "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · kultur · niederbayern · Aufbau zentral",
+      "gesendet": "2026-12-07T10:39:12+00:00",
+      "tg_foto": 278,
+      "tg_msg": 279
     }
   },
   "themen": {
