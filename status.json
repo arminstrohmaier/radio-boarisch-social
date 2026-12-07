@@ -1332,6 +1332,24 @@
           "zeit": "2026-12-06T16:40:42+00:00"
         }
       }
+    },
+    "2026-12-07-roxy-kino-abensberg": {
+      "status": "neu",
+      "key": "877e10917c",
+      "hash": "f760cf52661b176c206e42cbea879ab02ec0318a",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-07-roxy-kino-abensberg.json",
+      "importiert": "2026-12-07T10:39:06+00:00",
+      "bild": "03_text-oben.jpg",
+      "thema": "70 Jahre Roxy Kino Abensberg",
+      "hinweise": [
+        "bild_ki: Kitschlicht?",
+        "Roxy Kino Abensberg: kein belegtes Konto – erscheint nur als Name"
+      ],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "zentral",
+        "farbwelt": "Deep red, warm brown, cool white, dark charcoal"
+      }
     }
   },
   "themen": {
@@ -3330,7 +3348,7 @@
       "entwurf": "2026-12-06-jubilaeumsbier-bad-staffelstein"
     },
     "2026-12-07-themen": {
-      "status": "gewaehlt",
+      "status": "erledigt",
       "key": "3f2f50859b",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-07-themen.json",
       "importiert": "2026-12-07T09:17:32+00:00",
@@ -3395,7 +3413,8 @@
       "gesendet": "2026-12-07T09:17:34+00:00",
       "tg_msg": 276,
       "gewaehlt": 1,
-      "entschieden": "2026-12-07T09:40:15+00:00"
+      "entschieden": "2026-12-07T09:40:15+00:00",
+      "entwurf": "2026-12-07-roxy-kino-abensberg"
     }
   },
   "befehle_gesetzt": true,
