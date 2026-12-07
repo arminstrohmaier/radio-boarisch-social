@@ -3328,6 +3328,70 @@
       "gewaehlt": 1,
       "entschieden": "2026-12-06T16:24:56+00:00",
       "entwurf": "2026-12-06-jubilaeumsbier-bad-staffelstein"
+    },
+    "2026-12-07-themen": {
+      "status": "neu",
+      "key": "3f2f50859b",
+      "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-07-themen.json",
+      "importiert": "2026-12-07T09:17:32+00:00",
+      "themen": [
+        {
+          "titel": "70 Jahre Roxy Kino Abensberg: Vom „Kaiserwalzer“ zu Filmpremieren mit Rosenmüller",
+          "worum": "Das Kino eröffnete 1956 mit 393 Plätzen und dem Film „Kaiserwalzer“, 1957 kam Beppo Brem zu Besuch. Heute führt die dritte Generation der Familie das Haus mit vier Sälen, und Filmleute wie Marcus H. Rosenmüller stellen dort ihre Filme vor.",
+          "quelle": {
+            "name": "Stadt Abensberg",
+            "url": "https://www.abensberg.de/aktuelles/70-jahre-roxy-kino-abensberg-aktuelles-21500"
+          },
+          "ernst": false,
+          "region": "niederbayern",
+          "ort": "Abensberg"
+        },
+        {
+          "titel": "Weidener Sinfonieorchester spielt 3.000 Euro für die Kirche St. Josef ein",
+          "worum": "Der Erlös des Herbstkonzerts „Sinfonische Horizonte – Frieden und Hoffnung“ mit Beethoven, Händel, Schubert und Bach geht an die Innenrenovierung von St. Josef. Eingeladen hatten die städtische Musikschule und das Pfarramt.",
+          "quelle": {
+            "name": "Stadt Weiden i.d.OPf.",
+            "url": "https://www.weiden.de/stadt/willkommen/aktuelles/sinfonieorchester-erspielt-3000-euro-fuer-st-josef"
+          },
+          "ernst": false,
+          "region": "oberpfalz",
+          "ort": "Weiden in der Oberpfalz"
+        },
+        {
+          "titel": "Kirchenkonzert der Blasmusikgesellschaft Ottobeuren in der Basilika",
+          "worum": "Am Sonntag, 13. Dezember, spielt die Blasmusikgesellschaft um 15 Uhr in der Basilika Ottobeuren.",
+          "quelle": {
+            "name": "Markt Ottobeuren",
+            "url": "https://www.ottobeuren.de/de/aktuelles/meldungen/30-18_Kirchenkonzert-Ottobeuren-Blasmusikgesellschaft.php"
+          },
+          "ernst": false,
+          "region": "schwaben",
+          "ort": "Ottobeuren"
+        },
+        {
+          "titel": "Wald im Winter: Landsberger Forstamt startet Jahreszeiten-Führungen",
+          "worum": "Bei der ersten Führung am 29. Dezember zeigt ein Lechpark-Ranger, wie Tiere und Pflanzen den Winter überstehen und warum gerade im Winter Holz geschlagen wird. Die Führung kostet 13 Euro, eine Anmeldung ist nötig.",
+          "quelle": {
+            "name": "Stadt Landsberg am Lech",
+            "url": "https://www.landsberg.de/rathaus/aktuelles/pressemitteilungen/forstamt-der-stadt-landsberg-waldfuehrung-fuer-erwachsene-im-winter/"
+          },
+          "ernst": false,
+          "region": "oberbayern",
+          "ort": "Landsberg am Lech"
+        },
+        {
+          "titel": "Acht Krippen am Diepoldbrunnen vor der Waldsassener Stiftsbasilika",
+          "worum": "Seit 1995 stellen Waldsassener Krippenbauer, Schulen und Familien ihre Krippen auf dem Brunnen aus. Zu sehen sind sie bis 1. Februar.",
+          "quelle": {
+            "name": "Stadt Waldsassen",
+            "url": "https://www.waldsassen.de/news-detailseite/news/krippenausstellung-am-diepoldbrunnen-bis-01022027"
+          },
+          "ernst": false,
+          "region": "oberpfalz",
+          "ort": "Waldsassen"
+        }
+      ],
+      "fehler": []
     }
   },
   "befehle_gesetzt": true,
