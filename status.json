@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760233,
+  "telegram_offset": 972760234,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -3330,7 +3330,7 @@
       "entwurf": "2026-12-06-jubilaeumsbier-bad-staffelstein"
     },
     "2026-12-07-themen": {
-      "status": "gesendet",
+      "status": "gewaehlt",
       "key": "3f2f50859b",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-07-themen.json",
       "importiert": "2026-12-07T09:17:32+00:00",
@@ -3393,7 +3393,9 @@
       ],
       "fehler": [],
       "gesendet": "2026-12-07T09:17:34+00:00",
-      "tg_msg": 276
+      "tg_msg": 276,
+      "gewaehlt": 1,
+      "entschieden": "2026-12-07T09:40:15+00:00"
     }
   },
   "befehle_gesetzt": true,
