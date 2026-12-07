@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760234,
+  "telegram_offset": 972760235,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -1334,7 +1334,7 @@
       }
     },
     "2026-12-07-roxy-kino-abensberg": {
-      "status": "gesendet",
+      "status": "freigegeben",
       "key": "877e10917c",
       "hash": "f760cf52661b176c206e42cbea879ab02ec0318a",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-07-roxy-kino-abensberg.json",
@@ -1353,7 +1353,8 @@
       "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · kultur · niederbayern · Aufbau zentral",
       "gesendet": "2026-12-07T10:39:12+00:00",
       "tg_foto": 278,
-      "tg_msg": 279
+      "tg_msg": 279,
+      "entschieden": "2026-12-07T11:25:18+00:00"
     }
   },
   "themen": {
