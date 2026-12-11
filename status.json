@@ -1373,7 +1373,7 @@
       }
     },
     "2026-12-11-weihnachtskonzerte-musikschule-pfaffenhofen": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "7aed424781",
       "hash": "06681b5356288fa809effdd291116cbf48a2de15",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-11-weihnachtskonzerte-musikschule-pfaffenhofen.json",
@@ -1385,7 +1385,11 @@
       "bild_ki": {
         "aufbau": "detail",
         "farbwelt": "Black and ivory, warm honey wood, fir green, soft winter blue"
-      }
+      },
+      "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · musik · oberbayern · Aufbau detail",
+      "gesendet": "2026-12-11T09:38:52+00:00",
+      "tg_foto": 284,
+      "tg_msg": 285
     }
   },
   "themen": {
