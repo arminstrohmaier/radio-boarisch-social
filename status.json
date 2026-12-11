@@ -3438,7 +3438,7 @@
       "entwurf": "2026-12-07-roxy-kino-abensberg"
     },
     "2026-12-11-themen": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "c1ce7f880f",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-11-themen.json",
       "importiert": "2026-12-11T09:16:18+00:00",
@@ -3499,7 +3499,9 @@
           "ort": "Pfaffenhofen a. d. Ilm"
         }
       ],
-      "fehler": []
+      "fehler": [],
+      "gesendet": "2026-12-11T09:16:21+00:00",
+      "tg_msg": 282
     }
   },
   "befehle_gesetzt": true,
