@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-11-themen",
+  "themen": [
+    {
+      "titel": "„Bio-Bäuerin macht Schule“: Erlebnisbäuerinnen besuchen Schulen im Landkreis Kelheim",
+      "worum": "Mit dem neuen Projekt der Öko-Modellregion kommen zertifizierte Erlebnisbäuerinnen in die Klassenzimmer. Dort erklären sie ökologischen Landbau, regionale Lebensmittel und gesunde Ernährung, unter anderem mit Themenkoffern zu Rind, Huhn und Getreide. Der Auftakt war am 2. Dezember an der Mittelschule Bad Abbach.",
+      "quelle": {
+        "name": "Landratsamt Kelheim",
+        "url": "https://www.landkreis-kelheim.de/landratsamt/meldungen/vom-hof-ins-klassenzimmer-bio-erlebnisbaeuerinnen-besuchen-schulen-im-ganzen-landkreis-kelheim/"
+      },
+      "ernst": false,
+      "region": "niederbayern",
+      "ort": "Landkreis Kelheim"
+    },
+    {
+      "titel": "Zehn Jahre „Kultur in alten Mauern“: Landkreis Schweinfurt macht historische Orte wieder zur Bühne",
+      "worum": "Von Januar bis Juni 2027 gibt es Konzerte, Lesungen, eine Ausstellung und Wirtshaussingen in historischen Gebäuden der Landkreisgemeinden. Den Auftakt macht am 1. Januar ein Neujahrskonzert im Alten Rathaus Gerolzhofen. Tickets gibt es schon jetzt.",
+      "quelle": {
+        "name": "Landratsamt Schweinfurt",
+        "url": "https://www.landkreis-schweinfurt.de/aktuelles/presseportal/details/news/kultur-in-alten-mauern-historische-orte-im-landkreis-schweinfurt-werden-wieder-zur-buehne"
+      },
+      "ernst": false,
+      "region": "unterfranken",
+      "ort": "Landkreis Schweinfurt"
+    },
+    {
+      "titel": "NEW-Landkreispreis 2026: Fünf Ehrenamtliche aus dem Landkreis Neustadt an der Waldnaab ausgezeichnet",
+      "worum": "Die Preisträger kommen aus Kultur, Naturschutz und sozialem Engagement und teilen sich 15.000 Euro. Darunter ist der Leiter der Kolping-Fanfarengruppe Tännesberg, der 86 junge Musikerinnen und Musiker ausgebildet hat.",
+      "quelle": {
+        "name": "Landratsamt Neustadt a.d. Waldnaab",
+        "url": "https://www.neustadt.de/aktuelles/neuigkeiten/neuigkeiten-beitraege/new-landkreispreis-2026-landkreis-wuerdigt-herausragendes-ehrenamtliches-engagement/"
+      },
+      "ernst": false,
+      "region": "oberpfalz",
+      "ort": "Landkreis Neustadt an der Waldnaab"
+    },
+    {
+      "titel": "28 Aktive von Rotem Kreuz und Wasserwacht im Coburger Land geehrt",
+      "worum": "Ehrenamtliche der BRK-Bereitschaften und der Wasserwacht aus Stadt und Landkreis Coburg haben für ihren langjährigen Dienst das staatliche Ehrenzeichen des Freistaats Bayern bekommen.",
+      "quelle": {
+        "name": "Landkreis Coburg",
+        "url": "https://www.landkreis-coburg.de/aktuelles/pressemitteilungen/10122026-brk-ehrung"
+      },
+      "ernst": false,
+      "region": "oberfranken",
+      "ort": "Coburg"
+    },
+    {
+      "titel": "Klavierklassen der Pfaffenhofener Musikschule laden zu zwei Weihnachtskonzerten",
+      "worum": "Am 17. und 18. Dezember spielen Klavierschülerinnen und -schüler im Haus der Begegnung festliche Musik zur Advents- und Weihnachtszeit. Der Eintritt ist frei.",
+      "quelle": {
+        "name": "Stadt Pfaffenhofen a. d. Ilm",
+        "url": "https://www.pfaffenhofen.de/paf-und-du/nachrichten/musikalische-einstimmung-auf-die-weihnachtszeit/"
+      },
+      "ernst": false,
+      "region": "oberbayern",
+      "ort": "Pfaffenhofen a. d. Ilm"
+    }
+  ]
+}
