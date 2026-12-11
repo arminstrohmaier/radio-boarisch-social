@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760236,
+  "telegram_offset": 972760237,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -1373,7 +1373,7 @@
       }
     },
     "2026-12-11-weihnachtskonzerte-musikschule-pfaffenhofen": {
-      "status": "gesendet",
+      "status": "freigegeben",
       "key": "7aed424781",
       "hash": "06681b5356288fa809effdd291116cbf48a2de15",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-11-weihnachtskonzerte-musikschule-pfaffenhofen.json",
@@ -1389,7 +1389,8 @@
       "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · musik · oberbayern · Aufbau detail",
       "gesendet": "2026-12-11T09:38:52+00:00",
       "tg_foto": 284,
-      "tg_msg": 285
+      "tg_msg": 285,
+      "entschieden": "2026-12-11T20:30:43+00:00"
     }
   },
   "themen": {
