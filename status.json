@@ -1373,7 +1373,7 @@
       }
     },
     "2026-12-11-weihnachtskonzerte-musikschule-pfaffenhofen": {
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "key": "7aed424781",
       "hash": "06681b5356288fa809effdd291116cbf48a2de15",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-11-weihnachtskonzerte-musikschule-pfaffenhofen.json",
