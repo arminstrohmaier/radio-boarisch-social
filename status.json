@@ -1371,6 +1371,21 @@
           "zeit": "2026-12-07T11:25:48+00:00"
         }
       }
+    },
+    "2026-12-11-weihnachtskonzerte-musikschule-pfaffenhofen": {
+      "status": "neu",
+      "key": "7aed424781",
+      "hash": "06681b5356288fa809effdd291116cbf48a2de15",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-11-weihnachtskonzerte-musikschule-pfaffenhofen.json",
+      "importiert": "2026-12-11T09:38:44+00:00",
+      "bild": "07_text-oben.jpg",
+      "thema": "Zwei Weihnachtskonzerte der Klavierklassen der Städtischen Musikschule Pfaffenhofen",
+      "hinweise": [],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "detail",
+        "farbwelt": "Black and ivory, warm honey wood, fir green, soft winter blue"
+      }
     }
   },
   "themen": {
@@ -3438,7 +3453,7 @@
       "entwurf": "2026-12-07-roxy-kino-abensberg"
     },
     "2026-12-11-themen": {
-      "status": "gewaehlt",
+      "status": "erledigt",
       "key": "c1ce7f880f",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-11-themen.json",
       "importiert": "2026-12-11T09:16:18+00:00",
@@ -3503,7 +3518,8 @@
       "gesendet": "2026-12-11T09:16:21+00:00",
       "tg_msg": 282,
       "gewaehlt": 5,
-      "entschieden": "2026-12-11T09:17:38+00:00"
+      "entschieden": "2026-12-11T09:17:38+00:00",
+      "entwurf": "2026-12-11-weihnachtskonzerte-musikschule-pfaffenhofen"
     }
   },
   "befehle_gesetzt": true,
