@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760235,
+  "telegram_offset": 972760236,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -3438,7 +3438,7 @@
       "entwurf": "2026-12-07-roxy-kino-abensberg"
     },
     "2026-12-11-themen": {
-      "status": "gesendet",
+      "status": "gewaehlt",
       "key": "c1ce7f880f",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-11-themen.json",
       "importiert": "2026-12-11T09:16:18+00:00",
@@ -3501,7 +3501,9 @@
       ],
       "fehler": [],
       "gesendet": "2026-12-11T09:16:21+00:00",
-      "tg_msg": 282
+      "tg_msg": 282,
+      "gewaehlt": 5,
+      "entschieden": "2026-12-11T09:17:38+00:00"
     }
   },
   "befehle_gesetzt": true,
