@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760238,
+  "telegram_offset": 972760239,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -1409,7 +1409,7 @@
       }
     },
     "2026-12-12-himmel-holz-heilige-kaufbeuren": {
-      "status": "gesendet",
+      "status": "freigegeben",
       "key": "15067152bd",
       "hash": "759f62fab1108f258004e46615e30735bcce5bea",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-12-himmel-holz-heilige-kaufbeuren.json",
@@ -1425,7 +1425,8 @@
       "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · kultur · schwaben · Aufbau untersicht",
       "gesendet": "2026-12-12T10:39:34+00:00",
       "tg_foto": 290,
-      "tg_msg": 291
+      "tg_msg": 291,
+      "entschieden": "2026-12-12T10:50:16+00:00"
     }
   },
   "themen": {
