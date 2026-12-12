@@ -1407,6 +1407,21 @@
           "zeit": "2026-12-11T20:31:11+00:00"
         }
       }
+    },
+    "2026-12-12-himmel-holz-heilige-kaufbeuren": {
+      "status": "neu",
+      "key": "15067152bd",
+      "hash": "759f62fab1108f258004e46615e30735bcce5bea",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-12-himmel-holz-heilige-kaufbeuren.json",
+      "importiert": "2026-12-12T10:39:26+00:00",
+      "bild": "12_text-oben.jpg",
+      "thema": "Sonderausstellung „Himmel, Holz & Heilige“ zur Weilheimer Schule im Stadtmuseum Kaufbeuren",
+      "hinweise": [],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "untersicht",
+        "farbwelt": "Antique gold, warm lime wood, faded red and blue polychrome, soft white vault"
+      }
     }
   },
   "themen": {
@@ -3543,7 +3558,7 @@
       "entwurf": "2026-12-11-weihnachtskonzerte-musikschule-pfaffenhofen"
     },
     "2026-12-12-themen": {
-      "status": "gewaehlt",
+      "status": "erledigt",
       "key": "5130485fea",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-12-themen.json",
       "importiert": "2026-12-12T09:19:49+00:00",
@@ -3608,7 +3623,8 @@
       "gesendet": "2026-12-12T09:19:50+00:00",
       "tg_msg": 288,
       "gewaehlt": 2,
-      "entschieden": "2026-12-12T10:25:08+00:00"
+      "entschieden": "2026-12-12T10:25:08+00:00",
+      "entwurf": "2026-12-12-himmel-holz-heilige-kaufbeuren"
     }
   },
   "befehle_gesetzt": true,
