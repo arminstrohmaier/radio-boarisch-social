@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760237,
+  "telegram_offset": 972760238,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -3543,7 +3543,7 @@
       "entwurf": "2026-12-11-weihnachtskonzerte-musikschule-pfaffenhofen"
     },
     "2026-12-12-themen": {
-      "status": "gesendet",
+      "status": "gewaehlt",
       "key": "5130485fea",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-12-themen.json",
       "importiert": "2026-12-12T09:19:49+00:00",
@@ -3606,7 +3606,9 @@
       ],
       "fehler": [],
       "gesendet": "2026-12-12T09:19:50+00:00",
-      "tg_msg": 288
+      "tg_msg": 288,
+      "gewaehlt": 2,
+      "entschieden": "2026-12-12T10:25:08+00:00"
     }
   },
   "befehle_gesetzt": true,
