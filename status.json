@@ -1409,7 +1409,7 @@
       }
     },
     "2026-12-12-himmel-holz-heilige-kaufbeuren": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "15067152bd",
       "hash": "759f62fab1108f258004e46615e30735bcce5bea",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-12-himmel-holz-heilige-kaufbeuren.json",
@@ -1421,7 +1421,11 @@
       "bild_ki": {
         "aufbau": "untersicht",
         "farbwelt": "Antique gold, warm lime wood, faded red and blue polychrome, soft white vault"
-      }
+      },
+      "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · kultur · schwaben · Aufbau untersicht",
+      "gesendet": "2026-12-12T10:39:34+00:00",
+      "tg_foto": 290,
+      "tg_msg": 291
     }
   },
   "themen": {
