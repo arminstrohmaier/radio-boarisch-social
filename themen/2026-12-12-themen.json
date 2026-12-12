@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-12-themen",
+ "themen": [
+  {
+   "titel": "„In die Tiefe“: Schloßmuseum Murnau zeigt Radierungen von Greta Rief",
+   "worum": "Die neue Wintersonderausstellung im Schloßmuseum Murnau stellt die Künstlerin Greta Rief aus Obersöchering vor. Gezeigt wird die Vielfalt ihres grafischen Werks im Tiefdruck, von der Ätznadelradierung bis zur Chine-collé-Technik. Die Ausstellung läuft bis 4. April 2027.",
+   "quelle": {"name": "Markt Murnau a. Staffelsee", "url": "https://murnau.de/news/neue-sonderausstellung-im-schlossmuseum-in-die-tiefe-greta-rief-radierungen/"},
+   "ernst": false,
+   "region": "oberbayern",
+   "ort": "Murnau a. Staffelsee"
+  },
+  {
+   "titel": "„Himmel, Holz & Heilige“: Stadtmuseum Kaufbeuren zeigt die Weilheimer Schule",
+   "worum": "In Kooperation mit dem Stadtmuseum Weilheim zeigt das Stadtmuseum Kaufbeuren Skulpturen aus den Werkstätten der Weilheimer Schule, aus der bedeutende Bildhauer des bayerischen Frühbarocks hervorgingen. Es gibt regelmäßige Führungen durch die Sonderausstellung, mit Anmeldung.",
+   "quelle": {"name": "Stadt Kaufbeuren", "url": "https://www.kaufbeuren.de/sys_verwaltung/tabid-1986.aspx/idnr-49557/"},
+   "ernst": false,
+   "region": "schwaben",
+   "ort": "Kaufbeuren"
+  },
+  {
+   "titel": "Weihnachten wie anno dazumal: Ausstellung in der Bücherei Gunzenhausen",
+   "worum": "Die Stadt- und Schulbücherei Gunzenhausen zeigt bis 8. Januar 2027 Fotografien und Fundstücke zur Weihnachtstradition in der Stadt, zusammengetragen von Stadtarchiv und Bürgern. Zu sehen sind eine nachgestellte gute Stube mit altem Christbaumschmuck, Holzmodel für Springerle und ein Zeppelin-Christbaumschmuck von 1927.",
+   "quelle": {"name": "Stadt Gunzenhausen", "url": "https://www.gunzenhausen.de/meldungen-details/ausstellung-zum-weihnachtsfest-in-alten-zeiten.html"},
+   "ernst": false,
+   "region": "mittelfranken",
+   "ort": "Gunzenhausen"
+  },
+  {
+   "titel": "75 Jahre Sing- und Musikschule Forchheim: Jubiläum mit festlichem Konzertabend",
+   "worum": "Die 1951 gegründete Sing- und Musikschule der Stadt Forchheim hat ihr 75-jähriges Bestehen mit einem Konzertabend gefeiert. Schülerinnen, Schüler und Lehrkräfte zeigten die musikalische Vielfalt der Einrichtung, die Menschen jeden Alters die Freude an der Musik vermittelt.",
+   "quelle": {"name": "Stadt Forchheim", "url": "https://www.forchheim.de/news/75-jahre-sing-und-musikschule-forchheim-1271"},
+   "ernst": false,
+   "region": "oberfranken",
+   "ort": "Forchheim"
+  },
+  {
+   "titel": "775 Bäume zum Jubiläum: Dingolfing schließt sein Festjahr mit einem Friedensbaum ab",
+   "worum": "Statt einer großen Feier hat Dingolfing sein 775-jähriges Stadtjubiläum mit vielen kleinen Festen, Führungen und Mitmachaktionen im Zeichen des Baums begangen. Zum Abschluss wurde an der Stadtbibliothek ein Friedensbaum gepflanzt. Insgesamt kamen 775 Bäume und 8.750 Euro für fünf soziale Einrichtungen zusammen.",
+   "quelle": {"name": "Stadt Dingolfing", "url": "https://www.dingolfing.de/aktuelles/neuigkeiten/baumpflanzung-zum-ende-des-jubilaeumsjahres"},
+   "ernst": false,
+   "region": "niederbayern",
+   "ort": "Dingolfing"
+  }
+ ]
+}
