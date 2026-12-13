@@ -1443,6 +1443,21 @@
           "zeit": "2026-12-12T10:50:42+00:00"
         }
       }
+    },
+    "2026-12-13-gebirgsmusikkorps-hersbruck": {
+      "status": "neu",
+      "key": "9f31262131",
+      "hash": "7530feb4f47c21483384e72ea178c3177829664e",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-13-gebirgsmusikkorps-hersbruck.json",
+      "importiert": "2026-12-13T10:38:23+00:00",
+      "bild": "20_text-unten.jpg",
+      "thema": "Zehntes Benefizkonzert des Gebirgsmusikkorps Garmisch-Partenkirchen in Hersbruck am 6. April 2027",
+      "hinweise": [],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "mittel",
+        "farbwelt": "Gleaming brass gold, deep forest green, warm stage amber, dark wood"
+      }
     }
   },
   "themen": {
@@ -3648,7 +3663,7 @@
       "entwurf": "2026-12-12-himmel-holz-heilige-kaufbeuren"
     },
     "2026-12-13-themen": {
-      "status": "gewaehlt",
+      "status": "erledigt",
       "key": "55c42f557d",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-13-themen.json",
       "importiert": "2026-12-13T09:19:20+00:00",
@@ -3713,7 +3728,8 @@
       "gesendet": "2026-12-13T09:19:22+00:00",
       "tg_msg": 294,
       "gewaehlt": 4,
-      "entschieden": "2026-12-13T10:01:56+00:00"
+      "entschieden": "2026-12-13T10:01:56+00:00",
+      "entwurf": "2026-12-13-gebirgsmusikkorps-hersbruck"
     }
   },
   "befehle_gesetzt": true,
