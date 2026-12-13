@@ -3648,7 +3648,7 @@
       "entwurf": "2026-12-12-himmel-holz-heilige-kaufbeuren"
     },
     "2026-12-13-themen": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "55c42f557d",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-13-themen.json",
       "importiert": "2026-12-13T09:19:20+00:00",
@@ -3709,7 +3709,9 @@
           "ort": "Alzenau"
         }
       ],
-      "fehler": []
+      "fehler": [],
+      "gesendet": "2026-12-13T09:19:22+00:00",
+      "tg_msg": 294
     }
   },
   "befehle_gesetzt": true,
