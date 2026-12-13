@@ -1445,7 +1445,7 @@
       }
     },
     "2026-12-13-gebirgsmusikkorps-hersbruck": {
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "key": "9f31262131",
       "hash": "7530feb4f47c21483384e72ea178c3177829664e",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-13-gebirgsmusikkorps-hersbruck.json",
