@@ -3646,6 +3646,70 @@
       "gewaehlt": 2,
       "entschieden": "2026-12-12T10:25:08+00:00",
       "entwurf": "2026-12-12-himmel-holz-heilige-kaufbeuren"
+    },
+    "2026-12-13-themen": {
+      "status": "neu",
+      "key": "55c42f557d",
+      "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-13-themen.json",
+      "importiert": "2026-12-13T09:19:20+00:00",
+      "themen": [
+        {
+          "titel": "Kleine Welt aus Karton: Museum Mitterteich zeigt Ausschneidebogen von 1900 bis 1960",
+          "worum": "Das Museum Mitterteich (Porzellan, Glas, Handwerk) zeigt bis 6. Januar 2027 die Sammlung von Gerhard Pretzl: Ausschneidebogen aus Schreibwarenläden und Kinderzeitschriften als Zeitzeugen ihrer Epoche. Neben den Originalbogen sind auch fertig gebastelte Modelle aus Kopien zu sehen.",
+          "quelle": {
+            "name": "Museen in Bayern (Landesstelle für die nichtstaatlichen Museen)",
+            "url": "https://museen-in-bayern.de/ausstellungen/detail/museum-mitterteich-porzellan-glas-handwerk/ausstellung/13226"
+          },
+          "ernst": false,
+          "region": "oberpfalz",
+          "ort": "Mitterteich"
+        },
+        {
+          "titel": "Seit 1976: Passau zeichnet die schönsten Fassadenrenovierungen aus",
+          "worum": "Die Stadt Passau hat am 8. Dezember den Fassadenpreis für das Jahr 2025 verliehen. Ein Preisgericht bewertete neun Bewerbungen, prämiert wurden unter anderem Häuser in der Kapuzinerstraße, der Bräugasse, der Schrottgasse und der Ludwigstraße. Den Preis für gelungene Fassadensanierungen vergibt die Stadt schon seit 1976.",
+          "quelle": {
+            "name": "Stadt Passau",
+            "url": "https://www.passau.de/aktuelles/alle-nachrichten-aus-passau/2026/stadt-passau-verleiht-den-fassadenpreis-2025/"
+          },
+          "ernst": false,
+          "region": "niederbayern",
+          "ort": "Passau"
+        },
+        {
+          "titel": "German Design Award für das sanierte Stadtmuseum Landsberg am Lech",
+          "worum": "Die Sanierung des Neuen Stadtmuseums im ehemaligen Jesuitengymnasium aus dem 17. Jahrhundert wurde mit dem German Design Award 2027 in der Kategorie „Excellent Architecture – Public“ ausgezeichnet. Nach sechs Jahren Sanierung ist das Museum seit Juli 2026 mit der Dauerausstellung „Wege nach Landsberg“ wieder geöffnet.",
+          "quelle": {
+            "name": "Stadt Landsberg am Lech",
+            "url": "https://www.landsberg.de/rathaus/aktuelles/pressemitteilungen/sanierung-des-stadtmuseums-mit-german-design-award-ausgezeichnet"
+          },
+          "ernst": false,
+          "region": "oberbayern",
+          "ort": "Landsberg am Lech"
+        },
+        {
+          "titel": "Zum zehnten Mal: Gebirgsmusikkorps spielt Benefizkonzert in Hersbruck",
+          "worum": "Am 6. April 2027 gastiert das Gebirgsmusikkorps aus Garmisch-Partenkirchen bereits zum zehnten Mal in Hersbruck. Rund 60 Musiker spielen in der Dreifachsporthalle Musical- und Operettenmelodien sowie traditionelle Märsche, der Reinerlös geht an einen sozialen Zweck in der Stadt.",
+          "quelle": {
+            "name": "Stadt Hersbruck",
+            "url": "https://www.hersbruck.de/nachrichten/artikel/musikalisches-jubilaeum-fuer-den-guten-zweck"
+          },
+          "ernst": false,
+          "region": "mittelfranken",
+          "ort": "Hersbruck"
+        },
+        {
+          "titel": "„Warten auf den Nikolaus“: Voller Rittersaal beim Adventskonzert auf der Burg Alzenau",
+          "worum": "Rund 140 Besucherinnen und Besucher füllten beim Weihnachtsmarkt den Rittersaal der Burg Alzenau, als die Städtische Musikschule ihr Adventskonzert gab. Das einstündige Programm reichte von traditionellen Weihnachtsliedern über Klassik bis zu modernen Winterhits.",
+          "quelle": {
+            "name": "Stadt Alzenau",
+            "url": "https://www.alzenau.de/Quicknavigation/Startseite/Adventskonzert-im-Rittersaal-der-Burg.php?object=tx,2413.4&ModID=7&FID=2413.7959.1&NavID=2413.44"
+          },
+          "ernst": false,
+          "region": "unterfranken",
+          "ort": "Alzenau"
+        }
+      ],
+      "fehler": []
     }
   },
   "befehle_gesetzt": true,
