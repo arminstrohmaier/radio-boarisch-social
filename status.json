@@ -1481,7 +1481,7 @@
       }
     },
     "2026-12-14-lawinenhundestaffel-bergwacht": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "d32467a86e",
       "hash": "7243f2121aef04d65ffbf5d14b575439431ac20b",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-14-lawinenhundestaffel-bergwacht.json",
@@ -1493,7 +1493,11 @@
       "bild_ki": {
         "aufbau": "weite",
         "farbwelt": "Brilliant snow white, cold sky blue, signal red, grey limestone"
-      }
+      },
+      "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · meldung · oberbayern · Aufbau weite",
+      "gesendet": "2026-12-14T09:38:36+00:00",
+      "tg_foto": 302,
+      "tg_msg": 303
     }
   },
   "themen": {
