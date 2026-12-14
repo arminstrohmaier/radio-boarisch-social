@@ -1479,6 +1479,21 @@
           "zeit": "2026-12-13T11:02:48+00:00"
         }
       }
+    },
+    "2026-12-14-lawinenhundestaffel-bergwacht": {
+      "status": "neu",
+      "key": "d32467a86e",
+      "hash": "7243f2121aef04d65ffbf5d14b575439431ac20b",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-14-lawinenhundestaffel-bergwacht.json",
+      "importiert": "2026-12-14T09:38:28+00:00",
+      "bild": "14_text-oben.jpg",
+      "thema": "75 Jahre Lawinenhundestaffel der Bergwacht Bayern, gefeiert auf der Zugspitze",
+      "hinweise": [],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "weite",
+        "farbwelt": "Brilliant snow white, cold sky blue, signal red, grey limestone"
+      }
     }
   },
   "themen": {
@@ -3753,7 +3768,7 @@
       "entwurf": "2026-12-13-gebirgsmusikkorps-hersbruck"
     },
     "2026-12-14-themen": {
-      "status": "gewaehlt",
+      "status": "erledigt",
       "key": "a8363921cc",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-14-themen.json",
       "importiert": "2026-12-14T09:18:04+00:00",
@@ -3818,7 +3833,8 @@
       "gesendet": "2026-12-14T09:18:06+00:00",
       "tg_msg": 300,
       "gewaehlt": 1,
-      "entschieden": "2026-12-14T09:18:40+00:00"
+      "entschieden": "2026-12-14T09:18:40+00:00",
+      "entwurf": "2026-12-14-lawinenhundestaffel-bergwacht"
     }
   },
   "befehle_gesetzt": true,
