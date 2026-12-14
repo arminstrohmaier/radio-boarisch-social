@@ -1481,7 +1481,7 @@
       }
     },
     "2026-12-14-lawinenhundestaffel-bergwacht": {
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "key": "d32467a86e",
       "hash": "7243f2121aef04d65ffbf5d14b575439431ac20b",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-14-lawinenhundestaffel-bergwacht.json",
