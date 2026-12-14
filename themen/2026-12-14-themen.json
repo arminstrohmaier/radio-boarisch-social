@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-14-themen",
+ "themen": [
+  {
+   "titel": "75 Jahre Lawinenhundestaffel der Bergwacht Bayern: Jubiläum auf der Zugspitze",
+   "worum": "Die Lawinenhundestaffel der Bergwacht Bayern hat auf der Zugspitze ihr 75-jähriges Bestehen gefeiert. Seit 1951 suchen die Teams aus Hund und Hundeführer nach Verschütteten und Vermissten im Gebirge; trainiert wird unter anderem im Simulationszentrum der Bergwacht in Bad Tölz. Wird ein Verschütteter in den ersten zehn Minuten gefunden, liegt die Überlebenschance bei rund 91 Prozent.",
+   "quelle": {"name": "Bayerisches Staatsministerium des Innern, für Sport und Integration", "url": "https://www.stmi.bayern.de/presse-und-medien/pressemitteilungen/detail/herrmann-beim-75-jaehrigen-jubilaeum-der-lawinenhundestaffel-der-bergwacht-bayern-22843/"},
+   "ernst": false,
+   "region": "oberbayern",
+   "ort": "Zugspitze"
+  },
+  {
+   "titel": "Mit der Gästekarte gratis Bus und Bahn: GUTi im Bayerischen Wald wächst auf 41 Gemeinden",
+   "worum": "Das Gästeservice Umwelt-Ticket GUTi lässt Urlauber im Bayerischen Wald mit ihrer Gästekarte kostenlos Busse und Bahnen nutzen, teils sogar über die tschechische Grenze. Gestartet 2010 mit wenigen Gemeinden am Nationalpark, gehören ab Januar 2027 41 Tourismusgemeinden in den Landkreisen Regen, Cham, Freyung-Grafenau und Straubing-Bogen dazu. Die Koordinierung wechselt dann von Regen nach Cham.",
+   "quelle": {"name": "Landratsamt Regen", "url": "https://www.landkreis-regen.de/guti-zieht-weiter-nach-cham/"},
+   "ernst": false,
+   "region": "niederbayern",
+   "ort": "Landkreis Regen"
+  },
+  {
+   "titel": "„Formen, die leuchten“: Keramik-Museum Weiden zeigt Leuchten aus Ton",
+   "worum": "Im Internationalen Keramik-Museum Weiden zeigen Schülerinnen und Schüler der Gestaltungsrichtung der FOSBOS Weiden Leuchten mit selbst gestalteten Lampenfüßen aus Ton. Aus eigenen Stempeln und Mustern entstanden räumliche Formen, die Ausstellung läuft bis 1. Mai 2027.",
+   "quelle": {"name": "Stadt Weiden i. d. OPf.", "url": "https://www.weiden.de/kultur/veranstaltungen/veranstaltungskalender/details/formen-die-leuchten"},
+   "ernst": false,
+   "region": "oberpfalz",
+   "ort": "Weiden i. d. OPf."
+  },
+  {
+   "titel": "Friedenslicht aus Bethlehem: Pfadfinder tragen die Flamme von Nürnberg aus in die Region",
+   "worum": "Unter dem Motto „Gemeinsam Frieden wachsen lassen“ wurde das Friedenslicht aus Bethlehem am 13. Dezember in der Nürnberger Lorenzkirche an Pfadfinderinnen und Pfadfinder aus ganz Nordbayern weitergegeben. Sie bringen die Flamme, die an der Geburtsgrotte entzündet wird, nun in Gemeinden und Kirchen. Die Aktion gibt es seit 1986.",
+   "quelle": {"name": "Bayerisches Staatsministerium des Innern, für Sport und Integration", "url": "https://www.stmi.bayern.de/presse-und-medien/pressemitteilungen/detail/terminhinweis-herrmann-bei-der-aussendungsfeier-des-friedenslichts-in-der-nuernberger-lorenzkirche-22837/"},
+   "ernst": false,
+   "region": "mittelfranken",
+   "ort": "Nürnberg"
+  },
+  {
+   "titel": "Förderpreis für junge Talente: Dinkelsbühler Stiftung sucht Bewerbungen bis Jahresende",
+   "worum": "Die Willi Dauberschmidt Stiftung vergibt ihren Förderpreis an Menschen unter 35 aus Dinkelsbühl und Umgebung, die in Schule, Ausbildung, Studium, Sport oder Kunst Besonderes geleistet haben. In den letzten 15 Jahren flossen so über 325.000 Euro an junge Talente. Bewerbungsschluss ist der 31. Dezember 2026.",
+   "quelle": {"name": "Stadt Dinkelsbühl", "url": "https://www.dinkelsbuehl.de/deutsch/alle/stadt-dinkelsbuehl/aktuelles/1346/foerderpreis-der-willi-dauberschmidt-stiftung"},
+   "ernst": false,
+   "region": "mittelfranken",
+   "ort": "Dinkelsbühl"
+  }
+ ]
+}
