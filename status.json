@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760242,
+  "telegram_offset": 972760243,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -1481,7 +1481,7 @@
       }
     },
     "2026-12-14-lawinenhundestaffel-bergwacht": {
-      "status": "gesendet",
+      "status": "freigegeben",
       "key": "d32467a86e",
       "hash": "7243f2121aef04d65ffbf5d14b575439431ac20b",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-14-lawinenhundestaffel-bergwacht.json",
@@ -1497,7 +1497,8 @@
       "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · meldung · oberbayern · Aufbau weite",
       "gesendet": "2026-12-14T09:38:36+00:00",
       "tg_foto": 302,
-      "tg_msg": 303
+      "tg_msg": 303,
+      "entschieden": "2026-12-14T10:15:09+00:00"
     }
   },
   "themen": {
