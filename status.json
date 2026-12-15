@@ -1515,6 +1515,21 @@
           "zeit": "2026-12-14T10:15:33+00:00"
         }
       }
+    },
+    "2026-12-15-streuobstbaeume-landkreis-ansbach": {
+      "status": "neu",
+      "key": "6aa607713e",
+      "hash": "8d56001161a35e7dd1d68fe3c72413d95d12edc6",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-15-streuobstbaeume-landkreis-ansbach.json",
+      "importiert": "2026-12-15T09:38:14+00:00",
+      "bild": "05_text-oben.jpg",
+      "thema": "Landkreis Ansbach gibt 99 Streuobstbäume alter Apfel- und Birnensorten an Bürger aus",
+      "hinweise": [],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "detail",
+        "farbwelt": "Earthy brown, frosted green, pale wood, warm winter gold"
+      }
     }
   },
   "themen": {
@@ -3858,7 +3873,7 @@
       "entwurf": "2026-12-14-lawinenhundestaffel-bergwacht"
     },
     "2026-12-15-themen": {
-      "status": "gewaehlt",
+      "status": "erledigt",
       "key": "d098758696",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-15-themen.json",
       "importiert": "2026-12-15T09:18:18+00:00",
@@ -3923,7 +3938,8 @@
       "gesendet": "2026-12-15T09:18:20+00:00",
       "tg_msg": 306,
       "gewaehlt": 1,
-      "entschieden": "2026-12-15T09:25:15+00:00"
+      "entschieden": "2026-12-15T09:25:15+00:00",
+      "entwurf": "2026-12-15-streuobstbaeume-landkreis-ansbach"
     }
   },
   "befehle_gesetzt": true,
