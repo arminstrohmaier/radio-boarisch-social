@@ -3856,6 +3856,70 @@
       "gewaehlt": 1,
       "entschieden": "2026-12-14T09:18:40+00:00",
       "entwurf": "2026-12-14-lawinenhundestaffel-bergwacht"
+    },
+    "2026-12-15-themen": {
+      "status": "neu",
+      "key": "d098758696",
+      "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-15-themen.json",
+      "importiert": "2026-12-15T09:18:18+00:00",
+      "themen": [
+        {
+          "titel": "99 Streuobstbäume alter Sorten: Landkreis Ansbach verteilt Apfel- und Birnbäume an Bürger",
+          "worum": "Die Untere Naturschutzbehörde am Landratsamt Ansbach hat Standorte für Bäume alter Apfel- und Birnensorten gesucht. Wegen der großen Nachfrage wurden statt 50 nun 99 Obstbäume ausgegeben, mit denen 22 Flächen im Landkreis ökologisch aufgewertet werden; die Streuobstberaterin hat Sorten und Pflanzplätze vor Ort mit ausgewählt.",
+          "quelle": {
+            "name": "Landratsamt Ansbach",
+            "url": "https://www.landkreis-ansbach.de/Aktuelles/99-Streuobstb%C3%A4ume-alter-Sorten-f%C3%BCr-B%C3%BCrgerinnen-und-B%C3%BCrger.php?object=tx,3797.5.1&ModID=7&FID=3797.11142.1&NavID=3797.12&kat=3797.3"
+          },
+          "ernst": false,
+          "region": "mittelfranken",
+          "ort": "Landkreis Ansbach"
+        },
+        {
+          "titel": "Misteln breiten sich in Obstbäumen aus: Landschaftspflegeverband Weidenberg ruft zum Ausmisteln auf",
+          "worum": "Milde Winter, Trockenphasen und fehlende Pflege lassen Misteln in Obstbäumen im Landkreis Bayreuth zunehmen, besonders in der Fränkischen Schweiz und um Weidenberg. Junge Misteln lassen sich noch vollständig entfernen, ältere nur über Jahre; wer früh eingreift, schützt auch die Streuobstbestände in der Umgebung. Der Landschaftspflegeverband Weidenberg hat dazu eine gemeinsame Ausmistel-Aktion organisiert.",
+          "quelle": {
+            "name": "Landratsamt Bayreuth",
+            "url": "https://www.landkreis-bayreuth.de/der-landkreis/pressemitteilungen/detail/ausmisteln-mit-dem-lpv-weidenberg"
+          },
+          "ernst": false,
+          "region": "oberfranken",
+          "ort": "Weidenberg"
+        },
+        {
+          "titel": "Römer zwischen den Jahren: Passauer Römermuseum Kastell Boiotro öffnet über die Feiertage",
+          "worum": "Das Römermuseum Kastell Boiotro in Passau ist vom 26. bis 30. Dezember und vom 2. bis 6. Januar jeweils von 10 bis 16 Uhr geöffnet. Familien erwarten eine kostenlose Kinder-Audio-Tour, antike Brettspiele, eine Probierstation und ein Römer-Quiz; am 5. Januar gibt es die Führung „Mit den Römern durch's Jahr“.",
+          "quelle": {
+            "name": "Stadt Passau",
+            "url": "https://www.passau.de/aktuelles/alle-nachrichten-aus-passau/2026/weihnachtsoeffnung-im-roemermuseum-kastell-boiotro/"
+          },
+          "ernst": false,
+          "region": "niederbayern",
+          "ort": "Passau"
+        },
+        {
+          "titel": "20 Jahre Senioren-Mittagstisch in Oettingen: Ehrenamtliche kochen seit 2006",
+          "worum": "Seit Herbst 2006 treffen sich jeden ersten Donnerstag im Monat bis zu 30 Seniorinnen und Senioren in der Küche der Oettinger VHS zum gemeinsamen Mittagessen für einen Obolus von 5 Euro. Das ehrenamtliche Koch-Team hält die Tradition seit zwanzig Jahren am Leben, mit Erzählen, Lachen und Singen zum Abschied.",
+          "quelle": {
+            "name": "Stadt Oettingen i. Bay.",
+            "url": "https://www.oettingen.de/nachrichten/artikel/zwanzig-jahre-senioren-mittagstisch-in-oettingen"
+          },
+          "ernst": false,
+          "region": "schwaben",
+          "ort": "Oettingen"
+        },
+        {
+          "titel": "„Nichts ohne Natur“: Museum Lothar Fischer in Neumarkt zeigt Tierplastiken von Ewald Mataré",
+          "worum": "Das Museum Lothar Fischer in Neumarkt i.d.OPf. zeigt bis 31. Januar 2027 Tierplastiken des Bildhauers Ewald Mataré (1887–1965), bekannt vor allem für seine Kühe. Die Wanderausstellung kommt nach Berlin und Hamburg nach Neumarkt und zeichnet Matarés Weg nach; als Düsseldorfer Akademieprofessor prägte er Künstler wie Joseph Beuys.",
+          "quelle": {
+            "name": "Museum Lothar Fischer",
+            "url": "https://www.museum-lothar-fischer.de/ausstellungen/aktuelle-ausstellung"
+          },
+          "ernst": false,
+          "region": "oberpfalz",
+          "ort": "Neumarkt i. d. OPf."
+        }
+      ],
+      "fehler": []
     }
   },
   "befehle_gesetzt": true,
