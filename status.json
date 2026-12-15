@@ -1517,7 +1517,7 @@
       }
     },
     "2026-12-15-streuobstbaeume-landkreis-ansbach": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "6aa607713e",
       "hash": "8d56001161a35e7dd1d68fe3c72413d95d12edc6",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-15-streuobstbaeume-landkreis-ansbach.json",
@@ -1529,7 +1529,11 @@
       "bild_ki": {
         "aufbau": "detail",
         "farbwelt": "Earthy brown, frosted green, pale wood, warm winter gold"
-      }
+      },
+      "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · meldung · mittelfranken · Aufbau detail",
+      "gesendet": "2026-12-15T09:38:20+00:00",
+      "tg_foto": 308,
+      "tg_msg": 309
     }
   },
   "themen": {
