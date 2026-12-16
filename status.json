@@ -1551,6 +1551,23 @@
           "zeit": "2026-12-15T09:41:40+00:00"
         }
       }
+    },
+    "2026-12-16-burgfestspiele-alzenau-gutscheine": {
+      "status": "neu",
+      "key": "edb118d944",
+      "hash": "6bc232525d381b9efedfa8b24373409b886888b2",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-16-burgfestspiele-alzenau-gutscheine.json",
+      "importiert": "2026-12-16T10:38:27+00:00",
+      "bild": "09_text-oben.jpg",
+      "thema": "Gutscheine für die Burgfestspiele Alzenau 2027 ab sofort an der Stadt-Info erhältlich",
+      "hinweise": [
+        "bild_ki: echtes Bauwerk? Nur allgemein beschreiben"
+      ],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "rahmen",
+        "farbwelt": "Red sandstone, deep evening blue, warm lantern amber, frosty grey"
+      }
     }
   },
   "themen": {
@@ -3963,7 +3980,7 @@
       "entwurf": "2026-12-15-streuobstbaeume-landkreis-ansbach"
     },
     "2026-12-16-themen": {
-      "status": "gewaehlt",
+      "status": "erledigt",
       "key": "cf58f63ec8",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-16-themen.json",
       "importiert": "2026-12-16T09:17:25+00:00",
@@ -4028,7 +4045,8 @@
       "gesendet": "2026-12-16T09:17:27+00:00",
       "tg_msg": 312,
       "gewaehlt": 2,
-      "entschieden": "2026-12-16T09:41:58+00:00"
+      "entschieden": "2026-12-16T09:41:58+00:00",
+      "entwurf": "2026-12-16-burgfestspiele-alzenau-gutscheine"
     }
   },
   "befehle_gesetzt": true,
