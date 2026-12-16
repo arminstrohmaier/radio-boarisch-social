@@ -1553,7 +1553,7 @@
       }
     },
     "2026-12-16-burgfestspiele-alzenau-gutscheine": {
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "key": "edb118d944",
       "hash": "6bc232525d381b9efedfa8b24373409b886888b2",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-16-burgfestspiele-alzenau-gutscheine.json",
