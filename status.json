@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760246,
+  "telegram_offset": 972760247,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -1553,7 +1553,7 @@
       }
     },
     "2026-12-16-burgfestspiele-alzenau-gutscheine": {
-      "status": "gesendet",
+      "status": "freigegeben",
       "key": "edb118d944",
       "hash": "6bc232525d381b9efedfa8b24373409b886888b2",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-16-burgfestspiele-alzenau-gutscheine.json",
@@ -1571,7 +1571,8 @@
       "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · kultur · unterfranken · Aufbau rahmen",
       "gesendet": "2026-12-16T10:38:34+00:00",
       "tg_foto": 314,
-      "tg_msg": 315
+      "tg_msg": 315,
+      "entschieden": "2026-12-16T10:57:40+00:00"
     }
   },
   "themen": {
