@@ -1553,7 +1553,7 @@
       }
     },
     "2026-12-16-burgfestspiele-alzenau-gutscheine": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "edb118d944",
       "hash": "6bc232525d381b9efedfa8b24373409b886888b2",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-16-burgfestspiele-alzenau-gutscheine.json",
@@ -1567,7 +1567,11 @@
       "bild_ki": {
         "aufbau": "rahmen",
         "farbwelt": "Red sandstone, deep evening blue, warm lantern amber, frosty grey"
-      }
+      },
+      "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · kultur · unterfranken · Aufbau rahmen",
+      "gesendet": "2026-12-16T10:38:34+00:00",
+      "tg_foto": 314,
+      "tg_msg": 315
     }
   },
   "themen": {
