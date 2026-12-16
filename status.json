@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760245,
+  "telegram_offset": 972760246,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -3963,7 +3963,7 @@
       "entwurf": "2026-12-15-streuobstbaeume-landkreis-ansbach"
     },
     "2026-12-16-themen": {
-      "status": "gesendet",
+      "status": "gewaehlt",
       "key": "cf58f63ec8",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-16-themen.json",
       "importiert": "2026-12-16T09:17:25+00:00",
@@ -4026,7 +4026,9 @@
       ],
       "fehler": [],
       "gesendet": "2026-12-16T09:17:27+00:00",
-      "tg_msg": 312
+      "tg_msg": 312,
+      "gewaehlt": 2,
+      "entschieden": "2026-12-16T09:41:58+00:00"
     }
   },
   "befehle_gesetzt": true,
