@@ -3961,6 +3961,70 @@
       "gewaehlt": 1,
       "entschieden": "2026-12-15T09:25:15+00:00",
       "entwurf": "2026-12-15-streuobstbaeume-landkreis-ansbach"
+    },
+    "2026-12-16-themen": {
+      "status": "neu",
+      "key": "cf58f63ec8",
+      "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-16-themen.json",
+      "importiert": "2026-12-16T09:17:25+00:00",
+      "themen": [
+        {
+          "titel": "Christkindl-Anblasen in Dachau: Blaskapelle eröffnet den Heiligen Abend",
+          "worum": "Am 24. Dezember spielt die Blaskapelle Eisenhofen um 15 Uhr auf dem Dachauer Schlossplatz und gegen 15.30 Uhr vor dem Rathaus. Das Christkindl-Anblasen ist ein alter Brauch, der ursprünglich böse Geister vertreiben sollte; in Dachau findet es seit 52 Jahren wieder jährlich statt, seit 1987 mit der Kapelle aus Eisenhofen.",
+          "quelle": {
+            "name": "Stadt Dachau",
+            "url": "https://www.dachau.de/aktuelles/christkindl-anblasen-an-heiligabend/"
+          },
+          "ernst": false,
+          "region": "oberbayern",
+          "ort": "Dachau"
+        },
+        {
+          "titel": "Kultursommer zum Verschenken: Gutscheine für die Burgfestspiele Alzenau",
+          "worum": "Die Burgfestspiele Alzenau planen ihre Saison 2027 mit Theater und Musik vor der Kulisse der Burg; das Programm wird Anfang 2027 bekanntgegeben. Gutscheine für die Festspiele gibt es ab sofort an der Stadt-Info im Rathaus.",
+          "quelle": {
+            "name": "Stadt Alzenau",
+            "url": "https://www.alzenau.de/Quicknavigation/Startseite/Burgfestspiele-Alzenau-Gutscheine-ab-sofort-erh%C3%A4ltlich.php?object=tx,2413.4&ModID=7&FID=2413.7949.1&NavID=2413.44"
+          },
+          "ernst": false,
+          "region": "unterfranken",
+          "ort": "Alzenau"
+        },
+        {
+          "titel": "AQUA Abens: Wissen von Anwohnern hilft beim Hochwasserschutz",
+          "worum": "Im Hochwasserschutzprojekt AQUA Abens hat ein Team der Hochschule Weihenstephan-Triesdorf bei vier Terminen mit benachbarten Kommunen das Einzugsgebiet der Abens betrachtet. Dabei ging es um kritische Stellen aus den Hochwassern 2019 und 2024, bestehende Schutzmaßnahmen und mögliche neue; 2027 sind weitere Vor-Ort-Termine geplant.",
+          "quelle": {
+            "name": "Stadt Abensberg",
+            "url": "https://www.abensberg.de/aktuelles/aqua-abens-aktuelles-21543"
+          },
+          "ernst": false,
+          "region": "niederbayern",
+          "ort": "Abensberg"
+        },
+        {
+          "titel": "Schwarz-Weiß-Ball in der Oberpfalzhalle: Kartenvorverkauf für den Schwandorfer Stadtball läuft",
+          "worum": "Der Schwandorfer Stadtball findet am 24. April 2027 in der Oberpfalzhalle statt, mit Live-Tanzmusik und Mehrgänge-Buffet. Der Kartenvorverkauf hat am 14. Dezember begonnen; Karten kosten 90 Euro inklusive Begrüßungsaperitif und Buffet.",
+          "quelle": {
+            "name": "Stadt Schwandorf",
+            "url": "https://www.schwandorf.de/index.php?object=tx,3655.6&ModID=7&FID=3655.3781.1"
+          },
+          "ernst": false,
+          "region": "oberpfalz",
+          "ort": "Schwandorf"
+        },
+        {
+          "titel": "Bürgerenergiepreis Niederbayern: 12.000 Euro für Engagement bei Energie und Umwelt",
+          "worum": "Zum 15. Mal werden in Niederbayern Menschen, Vereine, Schulen und Kindergärten gesucht, die sich für Energieeffizienz, Klima- und Umweltschutz einsetzen, etwa mit Projekten gegen Plastikmüll oder Lebensmittelverschwendung. Insgesamt gibt es 12.000 Euro Preisgeld, Bewerbungsschluss ist der 11. April 2027.",
+          "quelle": {
+            "name": "Landratsamt Kelheim",
+            "url": "https://www.landkreis-kelheim.de/landratsamt/meldungen/jetzt-fuer-den-buergerenergiepreis-2027-bewerben/"
+          },
+          "ernst": false,
+          "region": "niederbayern",
+          "ort": "Landkreis Kelheim"
+        }
+      ],
+      "fehler": []
     }
   },
   "befehle_gesetzt": true,
