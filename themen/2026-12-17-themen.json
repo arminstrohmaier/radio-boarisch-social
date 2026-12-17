@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-17-themen",
+ "themen": [
+  {
+   "titel": "Bairisch-Kurs mit Weißwurstfrühstück: vhs Amberg lädt Zuagroaste und Einheimische ein",
+   "worum": "Die Volkshochschule Amberg bietet am Sonntag, 31. Januar 2027, von 10 bis 13 Uhr im Schloderer Bräu den Kurs „Bairisch für Zuagroaste und Bayern, deren Herz für die Heimat schlägt“ an. Musik-Kabarettist Vogelmayer erklärt humorvoll Dialekt, Ausdrücke und Traditionen; am Ende gibt es ein Zertifikat und ein Weißwurstfrühstück (auch vegetarisch). Anmeldung unter Kursnummer AO0803 bei der vhs Amberg.",
+   "quelle": {"name": "Stadt Amberg", "url": "https://www.amberg.de/news/newsdetail/vhs-kurs-bairisch-fuer-zuagroaste-und-bayern-1"},
+   "ernst": false,
+   "region": "oberpfalz",
+   "ort": "Amberg"
+  },
+  {
+   "titel": "Musiksommer 2027 in Dachau: Vorverkauf für GReeeN, Hubert von Goisern und Asaf Avidan",
+   "worum": "Seit 16. Dezember läuft der Vorverkauf für den Dachauer Musiksommer 2027 auf dem Rathausplatz. Am 18. Juni spielt GReeeN, am 19. Juni Hubert von Goisern mit seiner „zu laut!“-Tour (nur noch wenige Restkarten) und am 26. Juni Asaf Avidan solo. Tickets gibt es bei MünchenTicket, etwa in der Tourist-Information am Karlsberg.",
+   "quelle": {"name": "Stadt Dachau", "url": "https://www.dachau.de/aktuelles/musiksommer-2027-vorverkauf-fuer-alle-veranstaltungen/"},
+   "ernst": false,
+   "region": "oberbayern",
+   "ort": "Dachau"
+  },
+  {
+   "titel": "Biotopbäume im Stadtwald: Lohr ehrt 300 Jahre Unternehmensgeschichte",
+   "worum": "Die Stadt Lohr a.Main würdigt drei langjährige örtliche Betriebe mit 80, 90 und 130 Jahren Geschichte mit je einem Biotopbaum im Lohrer Stadtwald. Biotopbäume bleiben dauerhaft stehen und bieten Lebensraum für Tiere und Pflanzen; die Auszeichnung soll Beständigkeit und Engagement für den Standort sichtbar machen.",
+   "quelle": {"name": "Stadt Lohr a.Main", "url": "https://www.lohr.de/aktuelles/biotopbaeume-fuer-300-jahre-lohrer-unternehmensgeschichte"},
+   "ernst": false,
+   "region": "unterfranken",
+   "ort": "Lohr a.Main"
+  },
+  {
+   "titel": "Stadtpläne aus Stoff: neue Sonderausstellung im Stadtmuseum Herzogenaurach",
+   "worum": "Am 19. Dezember eröffnet im Stadtmuseum Herzogenaurach die Ausstellung „Transformation Issues. Stadtpläne in Textil“. Die Künstlerin Andrea Ziegler zeigt textile Arbeiten, die während ihres sechswöchigen Aufenthalts im Mobilen Atelier des BBK Bayern 2026 in Herzogenaurach entstanden sind und Geschichte und Wandel der Stadt aufgreifen. Zu sehen bis 28. Februar 2027.",
+   "quelle": {"name": "Stadt Herzogenaurach", "url": "https://www.herzogenaurach.de/aktuelles/nachrichten/detail?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=3412&tx_news_pi1%5BoverwriteDemand%5D%5Bcategories%5D=&cHash=431a38dc921b0a920c1bdafbec35d65d"},
+   "ernst": false,
+   "region": "mittelfranken",
+   "ort": "Herzogenaurach"
+  },
+  {
+   "titel": "Das „AllerGwand“ selber nähen: Kurs der Oberpfälzer Heimatpflege in Kemnath",
+   "worum": "Die Kultur- und Heimatpflege des Bezirks Oberpfalz bietet zu den Oberpfälzer Kulturtagen einen Nähkurs für das „AllerGwand“ an, ein modernes Gewand nach historischen Vorlagen aus Rock, Oberteil und Schürze. Fünf Kurstage ab 14. April 2027 im Spital Kemnath, höchstens sieben Teilnehmende, 275 Euro inklusive Maßschnitt und Stoffpaket; die Ergebnisse werden bei den Kulturtagen 2027 gezeigt.",
+   "quelle": {"name": "Stadt Kemnath", "url": "https://www.kemnath.de/aktuelles/details?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=1605&cHash=ced751830c4fb07072fe0bcac29f1646"},
+   "ernst": false,
+   "region": "oberpfalz",
+   "ort": "Kemnath"
+  }
+ ]
+}
