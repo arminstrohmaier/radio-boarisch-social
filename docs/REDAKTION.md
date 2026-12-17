@@ -72,6 +72,20 @@ Gemeinsam für beide Stufen:
    Künstler, neue Platten, Musikvereine, Theater, Ausstellungen, Brauchtum außerhalb der
    Weihnachtszeit, Vereine, Sport mit Bayernbezug, Gemeinschaftsaktionen, Blaulicht.
    Der Automat lehnt Vorschläge mit zwei oder mehr Weihnachtsthemen ab.
+   **Veranstaltungstipps** (Betreiberentscheidung 17.12.2026, gilt ab 18.12.2026): Radio
+   Boarisch geht mehr in Richtung „Was ist los in Bayern, was kann ich unternehmen“ – aber nicht
+   komplett. Von fünf Themen sind **mindestens drei Tipps**: Konzerte, Feste, Märkte,
+   Ausstellungen, Theater, Führungen, Brauchtumstermine, Sport zum Zuschauen oder Mitmachen,
+   Ausflüge mit festem Termin. Ein Tipp braucht einen **konkreten Termin**, einen Ort und muss
+   für alle offen sein. Er liegt **2 bis 21 Tage** nach dem Vorschlagstag (eine laufende
+   Ausstellung zählt, wenn sie in diesem Fenster geöffnet ist). Tipps bekommen das Feld
+   `"tipp": {"datum": "JJJJ-MM-TT", "bis": "JJJJ-MM-TT"}` (`bis` nur bei mehrtägigen Terminen).
+   Ein reiner Vorverkaufsstart für einen Termin in Monaten ist **kein** Tipp. Die übrigen ein bis
+   zwei Themen bleiben wie bisher (Musik, Vereine, Mitmachen, Blaulicht …). Gute Quellen für
+   Tipps: Veranstaltungskalender der Städte, Landkreise und Tourismusverbände, Kulturämter,
+   Museen, Bezirke (Heimatpflege, Volksmusik), Vereine. Der Automat lehnt Vorschläge ab, die die
+   Quote verfehlen (5 Themen → 3 Tipps, 4 → 2, 3 → 1) oder deren Tipp-Termin außerhalb des
+   Fensters liegt.
    **Was zählt:** Musik, Brauchtum, Veranstaltungen, Kultur, Blaulicht (§10.2) und
    **Gemeinschaft und Mitmachen** – Aktionen, bei denen Menschen vor Ort etwas tun oder
    bekommen (z. B. Bio-Pausenbrot für Grundschulkinder, „pflanz mit!“, Müllpaten,
@@ -140,6 +154,11 @@ sofort beenden** (keine Recherche, kein Commit, keine lange Antwort). Sonst je E
    als Zusatz nach „ – “ oder „ · “ folgen. Der Automat setzt die Hauptzeile in Schreibschrift
    (Kaushan Script) mit goldenem Schwung darunter und den Zusatz kleiner und kursiv
    (Betreiberentscheidung 17.11.2026); längere Schlagzeilen bricht er um und verkleinert sie.
+   **Bei Veranstaltungstipps** (Thema mit Feld `tipp`) gehören die praktischen Angaben in den
+   Text, je eine Zeile: „📅 Wann“ (Datum, Uhrzeit), „📍 Wo“ (Ort, Adresse/Spielstätte),
+   „🎟️ Eintritt“ (Preis, frei, Anmeldung/Vorverkauf) – nur, was die Primärquelle hergibt. Die
+   Aufforderung lädt zum Hingehen oder Mitnehmen ein („Wer kimmt mit?“, „Markiert's eich, mit
+   wem ihr hingeht“). Bildtext nennt Anlass und Ort, Datum als Zusatz nach „ · “.
    Ins Feld `recherche`: Auslöser, Primärquelle mit Datum, Quellenregister-Eintrag.
    **Hashtags** (Betreiberentscheidung 10.11.2026): zusätzlich zu den festen **bis zu 10**, nur
    passende – Ort, Landkreis/Region (z. B. #Landshut #Niederbayern), Thema, Anlass, ggf. der
@@ -160,3 +179,25 @@ sofort beenden** (keine Recherche, kein Commit, keine lange Antwort). Sonst je E
 3. Prüfen: `python -m automat.pruefen entwuerfe/<id>.json --status /tmp/redaktion` muss **OK** sein.
 4. Committen („Entwurf: <thema>“) und pushen. Der Automat schickt den Entwurf per Telegram mit
    Ja/Nein. Veröffentlicht wird nur nach **Ja**.
+
+### Wochenend-Tipps (donnerstags, Betreiberentscheidung 17.12.2026)
+
+Jeden Donnerstag ein **Sammelpost** „Wochenend-Tipps für Bayern“ für Freitag bis Sonntag
+derselben Woche. Kein Themenvorschlag vorab: der Entwurf geht direkt per Ja/Nein an den Betreiber.
+
+1. **Drei bis fünf** Termine (Fr–So) aus **mindestens drei Regierungsbezirken**, höchstens einer
+   aus den Großstädten, mindestens einer aus dem ländlichen Raum, höchstens ein Weihnachtstermin.
+   Für alle offen, möglichst frei oder günstig, keine reine Firmenwerbung. Nicht dieselben wie in
+   den Tipps der letzten Tage, wenn es Alternativen gibt.
+2. Jeder Termin mit eigener, geöffneter **Primärquelle**. Die erste kommt in `quelle`, die
+   übrigen in `quellen` (Liste, bis zu 5). Die Caption nennt dann alle Quellen untereinander.
+3. `entwuerfe/<JJJJ-MM-TT>-wochenend-tipps.json`, Felder wie sonst, ohne `thema_ref`
+   (die Warnung von `automat.pruefen` dazu ist hier erwartet). Aufbau des Texts: je Termin ein
+   Block „Emoji + Ort: Was“ und darunter „📅 Tag, Uhrzeit · 🎟️ Eintritt“, kurz und auf Bairisch.
+   Hook z. B. „🗓️ Wos is los am Wochenend in Bayern?“, Aufforderung „Wo geht's es hi?“.
+   Bildtext z. B. „Wochenend-Tipps für Bayern · 18.–20.12.“. `bild_ki` mit `art`
+   `veranstaltung`, ein allgemeines Motiv (z. B. Menschen auf dem Weg zu einem Fest), kein
+   einzelner Ort als exakte Ansicht. Hashtags: #Wochenende #Ausflugstipp #Bayern und die Bezirke.
+   `erwaehnungen` wie sonst nur mit Beleg.
+4. `python -m automat.pruefen … --status /tmp/redaktion` muss **OK** sein (Caption ≤ 2200 Zeichen).
+   Committen („Entwurf: Wochenend-Tipps <Datum>“) und pushen. Veröffentlicht wird nur nach **Ja**.
