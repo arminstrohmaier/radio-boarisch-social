@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760247,
+  "telegram_offset": 972760248,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -4070,7 +4070,7 @@
       "entwurf": "2026-12-16-burgfestspiele-alzenau-gutscheine"
     },
     "2026-12-17-themen": {
-      "status": "gesendet",
+      "status": "gewaehlt",
       "key": "dd55fe589d",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-17-themen.json",
       "importiert": "2026-12-17T09:12:41+00:00",
@@ -4133,7 +4133,9 @@
       ],
       "fehler": [],
       "gesendet": "2026-12-17T09:12:43+00:00",
-      "tg_msg": 318
+      "tg_msg": 318,
+      "gewaehlt": 2,
+      "entschieden": "2026-12-17T11:24:43+00:00"
     }
   },
   "befehle_gesetzt": true,
