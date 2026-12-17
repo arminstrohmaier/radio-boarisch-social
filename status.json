@@ -1591,7 +1591,7 @@
       }
     },
     "2026-12-17-musiksommer-dachau-vorverkauf": {
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "key": "150d102c57",
       "hash": "f7a5ecf2945c5a2e9453590ddd250dfbae594e13",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-17-musiksommer-dachau-vorverkauf.json",
