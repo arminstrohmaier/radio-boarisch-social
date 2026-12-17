@@ -1591,7 +1591,7 @@
       }
     },
     "2026-12-17-musiksommer-dachau-vorverkauf": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "150d102c57",
       "hash": "f7a5ecf2945c5a2e9453590ddd250dfbae594e13",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-17-musiksommer-dachau-vorverkauf.json",
@@ -1603,7 +1603,11 @@
       "bild_ki": {
         "aufbau": "untersicht",
         "farbwelt": "Twilight blue, warm amber, pastel facades, grey cobblestone"
-      }
+      },
+      "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · musik · oberbayern · Aufbau untersicht",
+      "gesendet": "2026-12-17T11:38:38+00:00",
+      "tg_foto": 320,
+      "tg_msg": 321
     }
   },
   "themen": {
