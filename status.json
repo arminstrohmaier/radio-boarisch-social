@@ -4070,7 +4070,7 @@
       "entwurf": "2026-12-16-burgfestspiele-alzenau-gutscheine"
     },
     "2026-12-17-themen": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "dd55fe589d",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-17-themen.json",
       "importiert": "2026-12-17T09:12:41+00:00",
@@ -4131,7 +4131,9 @@
           "ort": "Kemnath"
         }
       ],
-      "fehler": []
+      "fehler": [],
+      "gesendet": "2026-12-17T09:12:43+00:00",
+      "tg_msg": 318
     }
   },
   "befehle_gesetzt": true,
