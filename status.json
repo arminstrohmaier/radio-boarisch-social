@@ -1608,7 +1608,13 @@
       "gesendet": "2026-12-17T11:38:38+00:00",
       "tg_foto": 320,
       "tg_msg": 321,
-      "entschieden": "2026-12-17T11:50:17+00:00"
+      "entschieden": "2026-12-17T11:50:17+00:00",
+      "kanaele": {
+        "instagram": {
+          "status": "laeuft",
+          "versuche": 1
+        }
+      }
     }
   },
   "themen": {
