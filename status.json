@@ -1589,6 +1589,21 @@
           "zeit": "2026-12-16T10:58:08+00:00"
         }
       }
+    },
+    "2026-12-17-musiksommer-dachau-vorverkauf": {
+      "status": "neu",
+      "key": "150d102c57",
+      "hash": "f7a5ecf2945c5a2e9453590ddd250dfbae594e13",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-17-musiksommer-dachau-vorverkauf.json",
+      "importiert": "2026-12-17T11:38:31+00:00",
+      "bild": "03_text-oben.jpg",
+      "thema": "Vorverkauf für den Dachauer Musiksommer 2027 auf dem Rathausplatz gestartet",
+      "hinweise": [],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "untersicht",
+        "farbwelt": "Twilight blue, warm amber, pastel facades, grey cobblestone"
+      }
     }
   },
   "themen": {
@@ -4070,7 +4085,7 @@
       "entwurf": "2026-12-16-burgfestspiele-alzenau-gutscheine"
     },
     "2026-12-17-themen": {
-      "status": "gewaehlt",
+      "status": "erledigt",
       "key": "dd55fe589d",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-17-themen.json",
       "importiert": "2026-12-17T09:12:41+00:00",
@@ -4135,7 +4150,8 @@
       "gesendet": "2026-12-17T09:12:43+00:00",
       "tg_msg": 318,
       "gewaehlt": 2,
-      "entschieden": "2026-12-17T11:24:43+00:00"
+      "entschieden": "2026-12-17T11:24:43+00:00",
+      "entwurf": "2026-12-17-musiksommer-dachau-vorverkauf"
     }
   },
   "befehle_gesetzt": true,
