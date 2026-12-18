@@ -4175,7 +4175,7 @@
       "entwurf": "2026-12-17-musiksommer-dachau-vorverkauf"
     },
     "2026-12-18-themen": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "08f480ae44",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-18-themen.json",
       "importiert": "2026-12-18T09:12:18+00:00",
@@ -4246,7 +4246,9 @@
           "ort": "Neumarkt i.d.OPf."
         }
       ],
-      "fehler": []
+      "fehler": [],
+      "gesendet": "2026-12-18T09:12:20+00:00",
+      "tg_msg": 324
     }
   },
   "befehle_gesetzt": true,
