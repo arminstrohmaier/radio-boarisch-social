@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760250,
+  "telegram_offset": 972760251,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -1627,7 +1627,7 @@
       }
     },
     "2026-12-18-neujahrs-fackelschwimmen-fuessen": {
-      "status": "gesendet",
+      "status": "freigegeben",
       "key": "c1e98d24d9",
       "hash": "5f1ad1a359b1ba10f5071695798c5569cf9d4add",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-18-neujahrs-fackelschwimmen-fuessen.json",
@@ -1643,7 +1643,8 @@
       "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · brauchtum · schwaben · Aufbau weite",
       "gesendet": "2026-12-18T09:38:51+00:00",
       "tg_foto": 326,
-      "tg_msg": 327
+      "tg_msg": 327,
+      "entschieden": "2026-12-18T15:20:17+00:00"
     }
   },
   "themen": {
