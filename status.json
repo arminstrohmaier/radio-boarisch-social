@@ -1625,6 +1625,21 @@
           "zeit": "2026-12-17T11:50:44+00:00"
         }
       }
+    },
+    "2026-12-18-neujahrs-fackelschwimmen-fuessen": {
+      "status": "neu",
+      "key": "c1e98d24d9",
+      "hash": "5f1ad1a359b1ba10f5071695798c5569cf9d4add",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-18-neujahrs-fackelschwimmen-fuessen.json",
+      "importiert": "2026-12-18T09:38:44+00:00",
+      "bild": "08_text-unten.jpg",
+      "thema": "Neujahrs-Fackelschwimmen der Wasserwacht im Lech in Füssen am 1. Januar 2027",
+      "hinweise": [],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "weite",
+        "farbwelt": "Deep winter blue, torch orange, cold grey stone, snow white"
+      }
     }
   },
   "themen": {
@@ -4175,7 +4190,7 @@
       "entwurf": "2026-12-17-musiksommer-dachau-vorverkauf"
     },
     "2026-12-18-themen": {
-      "status": "gewaehlt",
+      "status": "erledigt",
       "key": "08f480ae44",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-18-themen.json",
       "importiert": "2026-12-18T09:12:18+00:00",
@@ -4250,7 +4265,8 @@
       "gesendet": "2026-12-18T09:12:20+00:00",
       "tg_msg": 324,
       "gewaehlt": 1,
-      "entschieden": "2026-12-18T09:22:00+00:00"
+      "entschieden": "2026-12-18T09:22:00+00:00",
+      "entwurf": "2026-12-18-neujahrs-fackelschwimmen-fuessen"
     }
   },
   "befehle_gesetzt": true,
