@@ -4173,6 +4173,80 @@
       "gewaehlt": 2,
       "entschieden": "2026-12-17T11:24:43+00:00",
       "entwurf": "2026-12-17-musiksommer-dachau-vorverkauf"
+    },
+    "2026-12-18-themen": {
+      "status": "neu",
+      "key": "08f480ae44",
+      "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-18-themen.json",
+      "importiert": "2026-12-18T09:12:18+00:00",
+      "themen": [
+        {
+          "titel": "Neujahrs-Fackelschwimmen im Lech: Wasserwacht treibt mit Fackeln an der Füssener Altstadt vorbei",
+          "worum": "Am Neujahrstag steigen bei Anbruch der Dämmerung bis zu hundert Rettungsschwimmerinnen und -schwimmer der Wasserwachten aus Füssen und Umgebung in den kalten Lech und lassen sich mit Fackeln an der Altstadt vorbeitreiben. Ab 16 Uhr gibt es heiße Getränke und Würstl am Lechufer und an der Theresienbrücke, gegen 17.30 Uhr kommen die ersten Fackeln; Böllerschützen schießen Salut, zum Schluss gibt es ein Feuerwerk.",
+          "quelle": {
+            "name": "Stadt Füssen / Füssen Tourismus und Marketing",
+            "url": "https://www.fuessen.de/kultur/veranstaltungen/neujahrs-fackelschwimmen/"
+          },
+          "ernst": false,
+          "region": "schwaben",
+          "ort": "Füssen",
+          "tipp": {
+            "datum": "2027-01-01"
+          }
+        },
+        {
+          "titel": "„Die Goldenen Zwanziger“: Neujahrskonzert der Hofer Symphoniker in Kulmbach",
+          "worum": "Am Samstag, 2. Januar 2027, um 19.30 Uhr spielen die Hofer Symphoniker unter Enrico Delamboye in der Dr.-Stammberger-Halle Kulmbach ihr Neujahrskonzert mit Musik der 1920er-Jahre – von Operette über Tea for Two bis Gershwins Rhapsody in Blue, mit Saxophonistin Asya Fateyeva und Sopranistin Inga Lisa Lehr.",
+          "quelle": {
+            "name": "Hofer Symphoniker",
+            "url": "https://www.hofer-symphoniker.de/konzerte-tickets/neujahrskonzert-2027-kulmbach/"
+          },
+          "ernst": false,
+          "region": "oberfranken",
+          "ort": "Kulmbach",
+          "tipp": {
+            "datum": "2027-01-02"
+          }
+        },
+        {
+          "titel": "„Red ma drüber – find ma's raus!“: Forschung zum Anschauen im Landratsamt Kelheim",
+          "worum": "Die kostenlose Ausstellung „Science goes Regional“ zeigt im Landratsamt Kelheim fünf Forschungsprojekte der OTH Regensburg – von intelligenten Textilien über neue Materialien bis zu Verkehr und regionaler Energie –, mit Schautafeln und Demonstratoren zum Ausprobieren. Zu sehen bis 26. Februar 2027.",
+          "quelle": {
+            "name": "Landratsamt Kelheim",
+            "url": "https://www.landkreis-kelheim.de/landratsamt/meldungen/red-ma-drueber-find-ma-s-raus-ausstellung-science-goes-regional-im-landratsamt-kelheim-eroeffnet/"
+          },
+          "ernst": false,
+          "region": "niederbayern",
+          "ort": "Kelheim",
+          "tipp": {
+            "datum": "2026-12-01",
+            "bis": "2027-02-26"
+          }
+        },
+        {
+          "titel": "Landsberger Rathauskonzerte: Liederabend „Siècles“ im Historischen Rathaus",
+          "worum": "Die Landsberger Rathauskonzerte starten am Samstag, 23. Januar 2027, um 18 Uhr mit einem Liederabend: Bariton Michael Nagy und Pianistin Susanna Klovsky singen und spielen im Festsaal Lieder von Hugo Wolf, Richard Strauss, Zemlinsky und Schönberg; Werkeinführung um 17.30 Uhr.",
+          "quelle": {
+            "name": "Stadt Landsberg am Lech",
+            "url": "https://www.landsberg.de/rathaus/aktuelles/pressemitteilungen/ein-musikalischer-dialog-zwischen-tradition-und-moderne/"
+          },
+          "ernst": false,
+          "region": "oberbayern",
+          "ort": "Landsberg am Lech"
+        },
+        {
+          "titel": "Seniorenfasching in Neumarkt: Schnabelbremsen und d'Stodlbuam spielen auf",
+          "worum": "Der Seniorenfaschingsball der Stadt Neumarkt ist am Donnerstag, 28. Januar 2027, von 14 bis etwa 18 Uhr im Johanneszentrum, mit den Schnabelbremsen, der Tanzband d'Stodlbuam, Garden aus Berching und Maskenprämierung. Karten für 5 Euro inklusive Kaffee und Kuchen gibt es ab 12. Januar in der Tourist-Information.",
+          "quelle": {
+            "name": "Stadt Neumarkt i.d.OPf.",
+            "url": "https://www.neumarkt.de/rathaus-buergerservice/aktuelles/aktuelles-aus-neumarkt/faschingsball-fuer-senioren-karten-sichern/"
+          },
+          "ernst": false,
+          "region": "oberpfalz",
+          "ort": "Neumarkt i.d.OPf."
+        }
+      ],
+      "fehler": []
     }
   },
   "befehle_gesetzt": true,
