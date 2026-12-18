@@ -1627,7 +1627,7 @@
       }
     },
     "2026-12-18-neujahrs-fackelschwimmen-fuessen": {
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "key": "c1e98d24d9",
       "hash": "5f1ad1a359b1ba10f5071695798c5569cf9d4add",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-18-neujahrs-fackelschwimmen-fuessen.json",
