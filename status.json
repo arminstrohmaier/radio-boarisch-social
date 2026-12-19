@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760253,
+  "telegram_offset": 972760254,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -1663,7 +1663,7 @@
       }
     },
     "2026-12-19-goldschlaeger-schwabach": {
-      "status": "gesendet",
+      "status": "freigegeben",
       "key": "1961f951c3",
       "hash": "235b1c78d49430d6dfd997a43fe07f4244497df2",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-19-goldschlaeger-schwabach.json",
@@ -1679,7 +1679,8 @@
       "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · brauchtum · mittelfranken · Aufbau detail",
       "gesendet": "2026-12-19T10:39:00+00:00",
       "tg_foto": 332,
-      "tg_msg": 333
+      "tg_msg": 333,
+      "entschieden": "2026-12-19T10:50:46+00:00"
     }
   },
   "themen": {
