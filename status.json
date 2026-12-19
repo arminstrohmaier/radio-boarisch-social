@@ -1661,6 +1661,21 @@
           "zeit": "2026-12-18T15:20:42+00:00"
         }
       }
+    },
+    "2026-12-19-goldschlaeger-schwabach": {
+      "status": "neu",
+      "key": "1961f951c3",
+      "hash": "235b1c78d49430d6dfd997a43fe07f4244497df2",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-19-goldschlaeger-schwabach.json",
+      "importiert": "2026-12-19T10:38:53+00:00",
+      "bild": "17_text-mitte.jpg",
+      "thema": "Offene Goldschläger-Vorführung im Stadtmuseum Schwabach am 2. Januar 2027",
+      "hinweise": [],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "detail",
+        "farbwelt": "Gold, warm brown wood, grey granite, whitewashed wall"
+      }
     }
   },
   "themen": {
@@ -4290,7 +4305,7 @@
       "entwurf": "2026-12-18-neujahrs-fackelschwimmen-fuessen"
     },
     "2026-12-19-themen": {
-      "status": "gewaehlt",
+      "status": "erledigt",
       "key": "714ebc977a",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-19-themen.json",
       "importiert": "2026-12-19T09:11:50+00:00",
@@ -4373,7 +4388,8 @@
       "gesendet": "2026-12-19T09:11:52+00:00",
       "tg_msg": 330,
       "gewaehlt": 2,
-      "entschieden": "2026-12-19T10:28:33+00:00"
+      "entschieden": "2026-12-19T10:28:33+00:00",
+      "entwurf": "2026-12-19-goldschlaeger-schwabach"
     }
   },
   "befehle_gesetzt": true,
