@@ -1663,7 +1663,7 @@
       }
     },
     "2026-12-19-goldschlaeger-schwabach": {
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "key": "1961f951c3",
       "hash": "235b1c78d49430d6dfd997a43fe07f4244497df2",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-19-goldschlaeger-schwabach.json",
