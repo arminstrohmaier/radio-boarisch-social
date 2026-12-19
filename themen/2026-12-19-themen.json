@@ -1,0 +1,50 @@
+{
+ "id": "2026-12-19-themen",
+ "themen": [
+  {
+   "titel": "Dorftheater zwischen den Jahren: Linsenspitzer spielen „Julius – Das Leben ruft!“ in Karlburg",
+   "worum": "Die Linsenspitzer Theatergruppe zeigt in der Karolinger Halle in Karlburg (Karlstadt) die Komödie „Julius – Das Leben ruft!“ über einen Rentner, der endlich in Urlaub fahren will. Aufführungen am 26.12. um 18 Uhr, 27.12. um 17 Uhr, 28. bis 30.12. um 18 Uhr sowie 2. und 3.1. um 17 Uhr; Karten 12 Euro, Jugendliche bis 14 Jahre 6 Euro, Vorverkauf über den Musikverein Karlburg.",
+   "quelle": {"name": "Stadt Karlstadt", "url": "https://www.karlstadt.de/veranstaltungen/linsenspitzer-theater-julius-das-leben-ruft-3a3e83e9/"},
+   "ernst": false,
+   "region": "unterfranken",
+   "ort": "Karlstadt",
+   "tipp": {"datum": "2026-12-26", "bis": "2027-01-03"}
+  },
+  {
+   "titel": "Aus Gold wird Blattgold: offene Goldschläger-Vorführung im Stadtmuseum Schwabach",
+   "worum": "Am Samstag, 2. Januar, zeigt ein Goldschläger um 14 und 16 Uhr in der historischen Werkstatt des Schwabacher Stadtmuseums, wie aus einem Stück Gold hauchdünnes Blattgold wird. Keine Anmeldung nötig, Plätze begrenzt; 10 Euro für Erwachsene, 5 Euro für Kinder, Museumseintritt inklusive.",
+   "quelle": {"name": "Stadtmuseum Schwabach", "url": "https://www.schwabach.de/de/kulturportal-stadtmuseum/infoseiten-stadtmuseum/12619-goldschlaegervorfuehrungen-im-museum.html"},
+   "ernst": false,
+   "region": "mittelfranken",
+   "ort": "Schwabach",
+   "tipp": {"datum": "2027-01-02"}
+  },
+  {
+   "titel": "Kunst zum Anschauen und mit dem Handy: „Automatic Drawing meets Augmented Reality“ im Stadtschloss Lichtenfels",
+   "worum": "Der Künstler Michael Galler verbindet im Lichtenfelser Stadtschloss Zeichnungen aus dem Unterbewussten nach dem Vorbild Mirós mit Augmented Reality. Die Sonderausstellung läuft noch bis 10. Januar 2027, geöffnet donnerstags und sonntags von 14 bis 17 Uhr.",
+   "quelle": {"name": "Stadt Lichtenfels", "url": "https://www.lichtenfels.de/rathaus-und-service/aktuelles/automatic-drawing-meets-augmented-reality"},
+   "ernst": false,
+   "region": "oberfranken",
+   "ort": "Lichtenfels",
+   "tipp": {"datum": "2026-10-25", "bis": "2027-01-10"}
+  },
+  {
+   "titel": "Luz Amoi in der Kirche St. Sixtus in Schliersee: „Was heißt schon Weihnachten?“",
+   "worum": "Die bairische Band Luz Amoi spielt am Montag, 21. Dezember, um 19 Uhr (Einlass 18.15 Uhr) ihr Programm „Was heißt schon Weihnachten?“ in der Pfarrkirche St. Sixtus in Schliersee. Karten über Eventim; am 23.12. spielt die Band außerdem im Parktheater Augsburg.",
+   "quelle": {"name": "Luz Amoi", "url": "https://www.luzamoi.de/termine"},
+   "ernst": false,
+   "region": "oberbayern",
+   "ort": "Schliersee",
+   "tipp": {"datum": "2026-12-21"}
+  },
+  {
+   "titel": "Letzte Bahnen im alten Hallenbad Dachau: Abschied bis 10. Januar",
+   "worum": "Das bisherige Dachauer Hallenbad und die Sauna schließen nach dem 10. Januar 2027 für den öffentlichen Badebetrieb; bis dahin kann man dort noch schwimmen, über die Feiertage mit geänderten Öffnungszeiten (24., 25., 31.12. und 1.1. geschlossen, 26.12. Bad 9–16 Uhr). Am 25. Januar eröffnet das neue Hallenbad.",
+   "quelle": {"name": "Stadt Dachau", "url": "https://www.dachau.de/aktuelles/abschied-vom-bisherigen-hallenbad-und-der-sauna/"},
+   "ernst": false,
+   "region": "oberbayern",
+   "ort": "Dachau",
+   "tipp": {"datum": "2026-12-19", "bis": "2027-01-10"}
+  }
+ ]
+}
