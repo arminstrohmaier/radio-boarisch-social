@@ -1699,7 +1699,7 @@
       }
     },
     "2026-12-20-ochsenkopf-wintersaison": {
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "key": "1f9a99b262",
       "hash": "e7750a0f551c8b58c982c63c26134bd26f5b4ddd",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-20-ochsenkopf-wintersaison.json",
