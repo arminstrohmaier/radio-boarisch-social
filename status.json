@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760254,
+  "telegram_offset": 972760255,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -4413,7 +4413,7 @@
       "entwurf": "2026-12-19-goldschlaeger-schwabach"
     },
     "2026-12-20-themen": {
-      "status": "gesendet",
+      "status": "gewaehlt",
       "key": "cf6f6cdf3a",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-20-themen.json",
       "importiert": "2026-12-20T09:12:31+00:00",
@@ -4489,7 +4489,9 @@
       ],
       "fehler": [],
       "gesendet": "2026-12-20T09:12:33+00:00",
-      "tg_msg": 336
+      "tg_msg": 336,
+      "gewaehlt": 5,
+      "entschieden": "2026-12-20T09:13:46+00:00"
     }
   },
   "befehle_gesetzt": true,
