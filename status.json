@@ -4411,6 +4411,83 @@
       "gewaehlt": 2,
       "entschieden": "2026-12-19T10:28:33+00:00",
       "entwurf": "2026-12-19-goldschlaeger-schwabach"
+    },
+    "2026-12-20-themen": {
+      "status": "neu",
+      "key": "cf6f6cdf3a",
+      "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-20-themen.json",
+      "importiert": "2026-12-20T09:12:31+00:00",
+      "themen": [
+        {
+          "titel": "Selber durch den Eiskanal: Gästerodeln an der Bobbahn am Königssee",
+          "worum": "Am Sonntag, 27. Dezember, ab 13 Uhr können Gäste in der Eisarena Königssee in Schönau mit Rennrodel und Helm selbst durch den Eiskanal fahren – auf den Spuren von Olympiasieger Georg Hackl. Teilnahme ab 12 Jahren, 20 Euro, Buchung beim Veranstalter.",
+          "quelle": {
+            "name": "Berchtesgadener Land Tourismus",
+            "url": "https://www.berchtesgaden.de/veranstaltungen/gaesterodeln-2?date=2026-12-27"
+          },
+          "ernst": false,
+          "region": "oberbayern",
+          "ort": "Schönau am Königssee",
+          "tipp": {
+            "datum": "2026-12-27"
+          }
+        },
+        {
+          "titel": "Walzer, Polka und Operette: Neujahrskonzert im Theater an der Rott in Eggenfelden",
+          "worum": "Das Salonorchester sINNfonietta unter Gerald Karl spielt mit den Solisten Eva Maria Kumpfmüller und Harald Wurmsdobler Ouvertüren, Walzer, Polkas, Märsche und Operettenmelodien. Termine am 6. und 10. Januar 2027, jeweils 17 Uhr, im Großen Haus des Theaters an der Rott.",
+          "quelle": {
+            "name": "Theater an der Rott",
+            "url": "https://theater-an-der-rott.de/stuecke/neujahrs-und-operettenkonzert/"
+          },
+          "ernst": false,
+          "region": "niederbayern",
+          "ort": "Eggenfelden",
+          "tipp": {
+            "datum": "2027-01-06",
+            "bis": "2027-01-10"
+          }
+        },
+        {
+          "titel": "Vivaldi trifft Piazzolla: Neujahrskonzert mit den Twiolins im Karlstadter Rathaus",
+          "worum": "Am Sonntag, 3. Januar 2027, um 11 Uhr (Einlass 10.30 Uhr) spielen „The Twiolins“ im Historischen Rathaus am Marktplatz Karlstadt ihre „Eight Seasons“ – Vivaldis Vier Jahreszeiten verwoben mit Tangos von Astor Piazzolla, für zwei Violinen.",
+          "quelle": {
+            "name": "Stadt Karlstadt",
+            "url": "https://www.karlstadt.de/testseite-5/"
+          },
+          "ernst": false,
+          "region": "unterfranken",
+          "ort": "Karlstadt",
+          "tipp": {
+            "datum": "2027-01-03"
+          }
+        },
+        {
+          "titel": "Neujahrsempfang für alle in Miltenberg: Anmeldung bis 28. Dezember",
+          "worum": "Die Stadt Miltenberg lädt alle Bürgerinnen und Bürger zum Neujahrsempfang am Sonntag, 10. Januar 2027, um 11 Uhr ins Alte Rathaus in der Hauptstraße ein. Weil der Platz begrenzt ist, geht es nur mit Anmeldung bis 28. Dezember per E-Mail oder Telefon.",
+          "quelle": {
+            "name": "Stadt Miltenberg",
+            "url": "https://www.miltenberg.de/miltenberg/aktuelle-infos/einladung-zum-neujahrsempfang-an-alle-buergerinnen-und-buerger-3/"
+          },
+          "ernst": false,
+          "region": "unterfranken",
+          "ort": "Miltenberg",
+          "tipp": {
+            "datum": "2027-01-10"
+          }
+        },
+        {
+          "titel": "Ochsenkopf startklar für den Winter: 20 Jahre Beschneiung und neue Ticket-Automaten",
+          "worum": "Am Ochsenkopf im Fichtelgebirge sind die Seilbahnen gewartet und startbereit, nur der Schnee fehlt noch. Neu sind Ticket-Kioske an den Talstationen und aufladbare Pfandkarten; die Beschneiungsanlage auf der Nordseite wird 20 Jahre alt und hat die Zahl der Skitage im Schnitt mehr als verdoppelt (82 statt 37 pro Saison).",
+          "quelle": {
+            "name": "Landratsamt Bayreuth",
+            "url": "https://www.landkreis-bayreuth.de/der-landkreis/pressemitteilungen/detail/ochsenkopf-bereit-fuer-die-wintersaison-2026-2027"
+          },
+          "ernst": false,
+          "region": "oberfranken",
+          "ort": "Bischofsgrün"
+        }
+      ],
+      "fehler": []
     }
   },
   "befehle_gesetzt": true,
