@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760257,
+  "telegram_offset": 972760258,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -1735,7 +1735,7 @@
       }
     },
     "2026-12-21-hornschlittenrennen-partenkirchen": {
-      "status": "gesendet",
+      "status": "freigegeben",
       "key": "30796c4962",
       "hash": "17041655db10aa18718c0663bafba7618f7931a6",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-21-hornschlittenrennen-partenkirchen.json",
@@ -1751,7 +1751,8 @@
       "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · brauchtum · oberbayern · Aufbau mittel",
       "gesendet": "2026-12-21T13:39:11+00:00",
       "tg_foto": 344,
-      "tg_msg": 345
+      "tg_msg": 345,
+      "entschieden": "2026-12-21T14:17:25+00:00"
     }
   },
   "themen": {
