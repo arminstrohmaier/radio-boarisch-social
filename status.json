@@ -1752,7 +1752,13 @@
       "gesendet": "2026-12-21T13:39:11+00:00",
       "tg_foto": 344,
       "tg_msg": 345,
-      "entschieden": "2026-12-21T14:17:25+00:00"
+      "entschieden": "2026-12-21T14:17:25+00:00",
+      "kanaele": {
+        "instagram": {
+          "status": "laeuft",
+          "versuche": 1
+        }
+      }
     }
   },
   "themen": {
