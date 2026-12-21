@@ -4531,7 +4531,7 @@
       "entwurf": "2026-12-20-ochsenkopf-wintersaison"
     },
     "2026-12-21-themen": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "adeaae7a13",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-21-themen.json",
       "importiert": "2026-12-21T09:12:52+00:00",
@@ -4603,7 +4603,9 @@
           "ort": "Schwandorf"
         }
       ],
-      "fehler": []
+      "fehler": [],
+      "gesendet": "2026-12-21T09:12:54+00:00",
+      "tg_msg": 342
     }
   },
   "befehle_gesetzt": true,
