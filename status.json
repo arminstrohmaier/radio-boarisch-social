@@ -1735,7 +1735,7 @@
       }
     },
     "2026-12-21-hornschlittenrennen-partenkirchen": {
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "key": "30796c4962",
       "hash": "17041655db10aa18718c0663bafba7618f7931a6",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-21-hornschlittenrennen-partenkirchen.json",
