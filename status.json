@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760256,
+  "telegram_offset": 972760257,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -4531,7 +4531,7 @@
       "entwurf": "2026-12-20-ochsenkopf-wintersaison"
     },
     "2026-12-21-themen": {
-      "status": "gesendet",
+      "status": "gewaehlt",
       "key": "adeaae7a13",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-21-themen.json",
       "importiert": "2026-12-21T09:12:52+00:00",
@@ -4605,7 +4605,9 @@
       ],
       "fehler": [],
       "gesendet": "2026-12-21T09:12:54+00:00",
-      "tg_msg": 342
+      "tg_msg": 342,
+      "gewaehlt": 2,
+      "entschieden": "2026-12-21T13:37:14+00:00"
     }
   },
   "befehle_gesetzt": true,
