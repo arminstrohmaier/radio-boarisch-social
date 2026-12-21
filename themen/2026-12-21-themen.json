@@ -1,0 +1,48 @@
+{
+ "id": "2026-12-21-themen",
+ "themen": [
+  {
+   "titel": "75. Vierschanzentournee startet in Oberstdorf – erstmals springen auch die Damen",
+   "worum": "Am 28. und 29. Dezember 2026 beginnt auf der Schattenbergschanze in Oberstdorf die 75. Vierschanzentournee. Zum Jubiläum sind laut Veranstalter erstmals auch die Damen mit am Start. Danach geht es weiter nach Garmisch-Partenkirchen, Innsbruck und Bischofshofen. Tickets über den Skiclub Oberstdorf.",
+   "quelle": {"name": "Markt Oberstdorf / Skiclub Oberstdorf", "url": "https://www.oberstdorf.de/vierschanzentournee"},
+   "ernst": false,
+   "region": "schwaben",
+   "ort": "Oberstdorf",
+   "tipp": {"datum": "2026-12-28", "bis": "2026-12-29"}
+  },
+  {
+   "titel": "Mit dem Hornschlitten ins Tal: 56. Hornschlittenrennen in Partenkirchen am Dreikönigstag",
+   "worum": "Der Hornschlittenverein Partenkirchen bestätigt: Das 56. Hornschlittenrennen findet am 6. Januar 2027 ab 12 Uhr am Hohen Weg von der Partnachalm statt, geplant ist die komplette Strecke. Viererteams fahren auf historischen Holzschlitten um die Bayerische Meisterschaft – ein Brauch, der 1970 als Wette begann.",
+   "quelle": {"name": "Hornschlittenverein Partenkirchen", "url": "https://www.hornschlitten.de/page/hsr/veranstaltungen/aktuelles"},
+   "ernst": false,
+   "region": "oberbayern",
+   "ort": "Garmisch-Partenkirchen",
+   "tipp": {"datum": "2027-01-06"}
+  },
+  {
+   "titel": "„KUSZ und GUT“: Stadtarchiv Nürnberg zeigt den Vorlass von Fitzgerald Kusz",
+   "worum": "Das Stadtarchiv Nürnberg hat den Vorlass des fränkischen Mundartdichters Fitzgerald Kusz übernommen und zeigt dazu im Kleinen Foyer die Ausstellung „KUSZ und GUT – der ‚Bub‘ kommt ins Archiv“. Laufzeit bis 29. Januar 2027, geöffnet Dienstag bis Freitag 8.30 bis 16 Uhr.",
+   "quelle": {"name": "Stadtarchiv Nürnberg", "url": "https://www.nuernberg.de/internet/stadtarchiv/ausstellung_kusz.html"},
+   "ernst": false,
+   "region": "mittelfranken",
+   "ort": "Nürnberg",
+   "tipp": {"datum": "2026-11-12", "bis": "2027-01-29"}
+  },
+  {
+   "titel": "Ohne Parkplatzsuche zum Arber: Skibusse im Landkreis Regen starten in die Saison",
+   "worum": "Ab 25. Dezember fährt die Skibus-Linie 10 von Bodenmais über das Langlaufzentrum Bretterschachten zur Arber-Bergbahn – zum Bretterschachten im Viertelstundentakt, zum Arber im Halbstundentakt. Die Linie 11 bringt Wintersportler stündlich aus Bayerisch Eisenstein. In Spitzenmonaten nutzen über 27.000 Fahrgäste die Busse.",
+   "quelle": {"name": "Landratsamt Regen", "url": "https://www.landkreis-regen.de/stressfrei-und-umweltfreundlich-auf-die-piste/"},
+   "ernst": false,
+   "region": "niederbayern",
+   "ort": "Bodenmais"
+  },
+  {
+   "titel": "„Sagenhafter Landkreis Schwandorf“: neue Broschüre sammelt Sagen und Mythen der Heimat",
+   "worum": "Das Regionalmanagement und der Kreiskulturreferent des Landkreises Schwandorf haben mit Sammlern und Heimatkundlern alte Sagen, Mythen und Erzählungen aus dem Landkreis zusammengetragen. Die Broschüre gibt es kostenlos im Landratsamt und in allen Rathäusern des Landkreises – als Lektüre oder Anregung für Familienausflüge.",
+   "quelle": {"name": "Landratsamt Schwandorf", "url": "https://www.landkreis-schwandorf.de/index.php?object=tx,3300.5&ModID=7&FID=3300.233821.1"},
+   "ernst": false,
+   "region": "oberpfalz",
+   "ort": "Schwandorf"
+  }
+ ]
+}
