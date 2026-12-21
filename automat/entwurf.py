@@ -10,7 +10,7 @@ Ein Entwurf ist eine JSON-Datei entwuerfe/<id>.json mit diesen Feldern:
   hook          erste Zeile, traegt das Thema
   text          Tatsachen in eigenen Worten (Kern der Caption)
   aufforderung  kurze Aufforderung am Schluss (bei ernst leer lassen)
-  bildtext      kurz, kommt auf das Bild; optional "Hauptzeile – Zusatz" (Schreibschrift + Zusatzzeile)
+  bildtext      echte Schlagzeile (vollstaendige Aussage), kommt auf das Bild; optional "Hauptzeile – Zusatz" (Schreibschrift + Zusatzzeile)
   bild          Dateiname aus pool/, z. B. "03_text-oben.jpg" – oder bei einem Foto,
                 das der Betreiber per Telegram geschickt hat: "eigen:<hinweis-kennung>".
                 Bei bildmotiv ist das Pool-Bild der Rueckfall, falls die Erzeugung scheitert.
@@ -25,6 +25,9 @@ Ein Entwurf ist eine JSON-Datei entwuerfe/<id>.json mit diesen Feldern:
   bildtext_lage bei eigenem Foto oder bildmotiv: freie Textflaeche, z. B. "unten", "oben",
                 "mitte", "linksunten"; bei eigenem Foto darf bildtext leer sein
   quelle        {"name": "...", "url": "https://..."}  Primaerquelle
+  quellen       optional, nur bei Sammelposts (z. B. Wochenend-Tipps, art "wochenende"):
+                weitere Primaerquellen [{"name": "...", "url": "https://..."}, ...], bis zu 5;
+                die Caption nennt dann alle Quellen untereinander
   hashtags      zusaetzliche Hashtags, bis zu 10 (die festen kommen automatisch)
   erwaehnungen  verlinkte Konten (max. 10, so viele passende wie belegbar), je
                 {"name": "Stadt Nürnberg", "instagram": "nuernberg_de", "facebook": "nuernberg.de",
@@ -76,6 +79,7 @@ ERWAEHNUNGEN_MAX = 10   # Betreiberentscheidung 12.11.2026; Instagram erlaubt ma
 IG_KONTO_RE = re.compile(r"^[A-Za-z0-9._]{1,30}$")
 FB_SEITE_RE = re.compile(r"^[A-Za-z0-9.\-]{3,80}$")
 BILDTEXT_MAX = 70
+QUELLEN_MAX = 5
 BILDMOTIV_MAX = 800
 
 PFLICHTFELDER = ["id", "thema", "hook", "text", "bildtext", "bild", "quelle"]
@@ -139,7 +143,12 @@ def caption(e: dict, kanal: str = "instagram") -> str:
     zeile = erwaehnungszeile(e, kanal)
     if zeile:
         teile.append(zeile)
-    teile.append(f"Quelle: {q['name'].strip()}, {q['url'].strip()}")
+    weitere = [w for w in (e.get("quellen") or []) if isinstance(w, dict)]
+    if weitere:
+        teile.append("Quellen:\n" + "\n".join(f"{w['name'].strip()}, {w['url'].strip()}"
+                                                for w in [q] + weitere))
+    else:
+        teile.append(f"Quelle: {q['name'].strip()}, {q['url'].strip()}")
     teile.append(config.SIGNATUR)
     tags = hashtags(e)
     if tags:
@@ -182,6 +191,20 @@ def pruefen(e: dict, zuletzt_genutzte_bilder: list[str] | None = None,
         host = u.netloc.lower().split(":")[0]
         if any(host == d or host.endswith("." + d) for d in AUSLOESER_DOMAINS):
             p.fehler.append(f"{host} ist nur Ausloeser, nie Quelle (10.3) – Primaerquelle suchen")
+
+    weitere = e.get("quellen")
+    if weitere is not None:
+        if not isinstance(weitere, list) or len(weitere) > QUELLEN_MAX:
+            p.fehler.append(f"quellen: Liste mit hoechstens {QUELLEN_MAX} Eintraegen")
+        else:
+            for w in weitere:
+                u = urlparse(w.get("url") or "") if isinstance(w, dict) else None
+                if not u or not w.get("name") or u.scheme not in ("http", "https") or not u.netloc:
+                    p.fehler.append("quellen: jeder Eintrag braucht name und http(s)-url")
+                    continue
+                host = u.netloc.lower().split(":")[0]
+                if any(host == d or host.endswith("." + d) for d in AUSLOESER_DOMAINS):
+                    p.fehler.append(f"quellen: {host} ist nur Ausloeser, nie Quelle")
 
     if e.get("bild_ki") is not None and not ist_eigen(e):
         f_, h_ = bildsprache.pruefen(e["bild_ki"], zuletzt_bildsprache)

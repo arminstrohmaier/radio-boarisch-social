@@ -11,10 +11,17 @@ Format:
        "worum": "ein bis zwei Sätze, worum es geht",
        "quelle": {"name": "Stadt Nürnberg", "url": "https://..."},
        "region": "mittelfranken", "ort": "Nürnberg",
-       "ernst": false},
+       "ernst": false,
+       "tipp": {"datum": "2026-11-27", "bis": "2026-12-23"}},   # nur bei Veranstaltungstipps
       ...
     ]
   }
+
+Veranstaltungstipps (Betreiberentscheidung 17.12.2026, gilt fuer Vorschlaege ab 18.12.2026):
+mindestens drei von fuenf Themen sind Tipps "was ist los in Bayern, was kann ich unternehmen"
+mit Feld "tipp": {"datum": erster Tag, "bis": letzter Tag (optional, z. B. Ausstellungen)}.
+Der Termin muss im Fenster 2 bis 21 Tage nach dem Vorschlagstag liegen (laufende
+Ausstellungen zaehlen, wenn sie in diesem Fenster offen sind).
 """
 from __future__ import annotations
 
@@ -99,6 +106,37 @@ def ist_weihnachtlich(th: dict) -> bool:
     return bool(WEIHNACHTLICH.search(f"{th.get('titel', '')} {th.get('worum', '')}"))
 
 
+TIPP_AB = "2026-12-18"       # ab diesem Vorschlagstag gilt die Tipp-Quote
+TIPP_FENSTER = (2, 21)       # Tage nach dem Vorschlagstag
+
+
+def tipp_min(anzahl: int) -> int:
+    """5 Themen -> 3 Tipps, 4 -> 2, 3 -> 1, 2 -> 1, 1 -> 0."""
+    return anzahl * 3 // 5
+
+
+def _datum(s) -> "datetime | None":
+    try:
+        return datetime.strptime(str(s), "%Y-%m-%d")
+    except ValueError:
+        return None
+
+
+def tipp_fehler(i: int, th: dict, tag: datetime) -> list[str]:
+    tp = th.get("tipp")
+    if not isinstance(tp, dict):
+        return [f"Thema {i}: tipp muss {{\"datum\": \"JJJJ-MM-TT\", \"bis\": ...}} sein"]
+    von = _datum(tp.get("datum"))
+    bis = _datum(tp["bis"]) if tp.get("bis") else von
+    if not von or not bis or bis < von:
+        return [f"Thema {i}: tipp.datum/tipp.bis als JJJJ-MM-TT (bis nicht vor datum)"]
+    a, b = tag + timedelta(days=TIPP_FENSTER[0]), tag + timedelta(days=TIPP_FENSTER[1])
+    if von > b or bis < a:
+        return [f"Thema {i}: Tipp-Termin {tp.get('datum')}{' bis ' + tp['bis'] if tp.get('bis') else ''} "
+                f"liegt nicht {TIPP_FENSTER[0]} bis {TIPP_FENSTER[1]} Tage nach dem Vorschlagstag"]
+    return []
+
+
 GROSSSTAEDTE = {"münchen", "nürnberg", "augsburg", "regensburg", "würzburg", "ingolstadt",
                 "fürth", "erlangen", "bayreuth"}
 
@@ -137,6 +175,16 @@ def pruefen(t: dict) -> list[str]:
     min_bezirke = 3 if len(liste) >= 5 else 2 if len(liste) >= 3 else 1
     if len(bezirke) < min_bezirke and len(liste) >= 3:
         fehler.append(f"Streuung: {len(liste)} Themen brauchen mindestens {min_bezirke} Regierungsbezirke")
+    tag_s = t["id"][:10]
+    tag = _datum(tag_s)
+    tipps = [(i, th) for i, th in enumerate(liste, 1) if th.get("tipp") is not None]
+    for i, th in tipps:
+        if tag:
+            fehler += tipp_fehler(i, th, tag)
+    if tag and tag_s >= TIPP_AB and len(tipps) < tipp_min(len(liste)):
+        fehler.append(f"Veranstaltungstipps: {len(liste)} Themen brauchen mindestens "
+                      f"{tipp_min(len(liste))} mit Feld 'tipp' (Termin in {TIPP_FENSTER[0]} bis "
+                      f"{TIPP_FENSTER[1]} Tagen), es sind {len(tipps)}")
     gross = [th for th in liste if th["ort"].strip().lower() in GROSSSTAEDTE]
     max_gross = 1 if len(liste) <= 3 else 2
     if len(liste) >= 3 and len(gross) > max_gross:
@@ -218,6 +266,13 @@ def senden(st, tg, chat_id) -> int:
         for i, th in enumerate(t["themen"]):
             ernst = " (ernste Meldung)" if th.get("ernst") else ""
             wo = f"📍 {th['ort']} · {REGION_NAME.get(th.get('region'), '')}\n" if th.get("ort") else ""
+            tp = th.get("tipp") if isinstance(th.get("tipp"), dict) else None
+            if tp:
+                von, bis = _datum(tp.get("datum")), _datum(tp.get("bis") or "")
+                wann = von.strftime("%d.%m.") if von else str(tp.get("datum"))
+                if bis and von and bis > von:
+                    wann += bis.strftime("–%d.%m.")
+                wo += f"🎟️ Tipp · {wann}\n"
             zeilen.append(f"{NUMMERN[i]} {th['titel']}{ernst}\n{wo}{th['worum']}\n"
                           f"Quelle: {th['quelle']['name']}, {th['quelle']['url']}")
         knoepfe = [[{"text": NUMMERN[i], "callback_data": f"t:{t['key']}:{i + 1}"}

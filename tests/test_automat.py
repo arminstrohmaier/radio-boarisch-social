@@ -861,3 +861,56 @@ def test_naechste_runde():
     assert n(datetime(2026, 11, 30, 9, 0, tzinfo=BERLIN)) == "heute 10:37 Uhr"
     assert n(datetime(2026, 11, 30, 12, 40, tzinfo=BERLIN)) == "heute 14:37 Uhr"
     assert n(datetime(2026, 11, 30, 21, 0, tzinfo=BERLIN)) == "morgen 10:37 Uhr"
+
+
+def test_veranstaltungstipps_quote_und_fenster():
+    from automat import themen
+    import copy
+    basis = {"id": "2026-12-20-themen", "themen": []}
+    orte = [("oberbayern", "Dachau"), ("niederbayern", "Kelheim"), ("oberpfalz", "Amberg"),
+            ("unterfranken", "Lohr a.Main"), ("schwaben", "Kempten")]
+    for n, (r, o) in enumerate(orte, 1):
+        basis["themen"].append({"titel": f"Thema {n}", "worum": "x.",
+                                "quelle": {"name": "Stadt", "url": "https://example.org/a"},
+                                "region": r, "ort": o})
+    # ohne Tipps: Quote verfehlt
+    assert any("Veranstaltungstipps" in f for f in themen.pruefen(basis))
+    ok = copy.deepcopy(basis)
+    ok["themen"][0]["tipp"] = {"datum": "2026-12-22"}
+    ok["themen"][1]["tipp"] = {"datum": "2027-01-10"}
+    ok["themen"][2]["tipp"] = {"datum": "2026-12-01", "bis": "2027-02-28"}   # laufende Ausstellung
+    assert themen.pruefen(ok) == []
+    zu_frueh = copy.deepcopy(ok); zu_frueh["themen"][0]["tipp"] = {"datum": "2026-12-21"}
+    assert any("Tage nach dem Vorschlagstag" in f for f in themen.pruefen(zu_frueh))
+    zu_spaet = copy.deepcopy(ok); zu_spaet["themen"][1]["tipp"] = {"datum": "2027-01-11"}
+    assert any("Tage nach dem Vorschlagstag" in f for f in themen.pruefen(zu_spaet))
+    kaputt = copy.deepcopy(ok); kaputt["themen"][0]["tipp"] = {"datum": "22.12.2026"}
+    assert any("JJJJ-MM-TT" in f for f in themen.pruefen(kaputt))
+    # alte Vorschlaege (vor 18.12.2026) brauchen keine Tipps
+    alt = copy.deepcopy(basis); alt["id"] = "2026-12-17-themen"
+    assert themen.pruefen(alt) == []
+    assert [themen.tipp_min(n) for n in (5, 4, 3, 2, 1)] == [3, 2, 1, 1, 0]
+
+
+def test_tipp_in_telegram_anzeige(tmp_path):
+    from automat import themen
+    import copy
+    st, tg = Status(tmp_path), FakeTG()
+    t = copy.deepcopy(THEMEN)
+    t["themen"][0]["tipp"] = {"datum": "2026-11-20", "bis": "2026-12-23"}
+    themen.importieren(st, [("b", "themen/x.json", t)], tg, "42", lambda _: False)
+    themen.senden(st, tg, "42")
+    text = tg.gesendet[-1][2]
+    assert "🎟️ Tipp · 20.11.–23.12." in text
+
+
+def test_sammelpost_mehrere_quellen():
+    import copy
+    from automat import entwurf as E
+    e = copy.deepcopy(BEISPIEL)
+    e["quellen"] = [{"name": "Stadt Lohr", "url": "https://www.lohr.de/a"}]
+    cap = E.caption(e)
+    assert "Quellen:\n" in cap and "Stadt Lohr, https://www.lohr.de/a" in cap
+    assert "Quelle: " not in cap
+    e["quellen"] = [{"name": "BR", "url": "https://www.br.de/x"}]
+    assert any("Ausloeser" in f for f in E.pruefen(e).fehler)
