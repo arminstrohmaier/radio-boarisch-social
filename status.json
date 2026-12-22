@@ -4645,6 +4645,80 @@
       "gewaehlt": 2,
       "entschieden": "2026-12-21T13:37:14+00:00",
       "entwurf": "2026-12-21-hornschlittenrennen-partenkirchen"
+    },
+    "2026-12-22-themen": {
+      "status": "neu",
+      "key": "f3bcca18bb",
+      "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-22-themen.json",
+      "importiert": "2026-12-22T09:11:09+00:00",
+      "themen": [
+        {
+          "titel": "„Sau sticht König“: Familiennachmittag zur Spielkarten-Ausstellung im Museum für Franken",
+          "worum": "Das Museum für Franken auf der Festung Marienberg in Würzburg zeigt die Sonderausstellung „Sau sticht König – Franken und die Welt der Spielkarten“. Am Sonntag, 27. Dezember, gibt es von 13 bis 16 Uhr einen Familiennachmittag mit Überblicksführungen um 13, 14 und 15 Uhr und Mitmachstationen (2 € Mitmachgebühr, Erwachsene zzgl. 1 € Eintritt); am 7. Januar folgt eine Ferien-Familienführung für Kinder ab 7.",
+          "quelle": {
+            "name": "Museum für Franken",
+            "url": "https://www.museum-franken.de/besuch/angebote-und-f%C3%BChrungen/kinder-familien/ferien-im-museum"
+          },
+          "ernst": false,
+          "region": "unterfranken",
+          "ort": "Würzburg",
+          "tipp": {
+            "datum": "2026-12-27",
+            "bis": "2027-01-07"
+          }
+        },
+        {
+          "titel": "Tanzmusik aus dem kaiserlichen Wien: Neujahrskonzert des Kulturrings Kaufbeuren",
+          "worum": "Am Mittwoch, 6. Januar 2027, um 17 Uhr spielen sechs Solisten des Concilium musicum Wien unter Leitung des Geigers Christoph Angerer im Stadtsaal Kaufbeuren Werke von Haydn, Mozart, Beethoven und Schubert sowie Walzer und Polkas von Johann Strauss (Vater und Sohn) und Joseph Lanner.",
+          "quelle": {
+            "name": "Kulturring Kaufbeuren",
+            "url": "https://www.kulturring-kaufbeuren.de/"
+          },
+          "ernst": false,
+          "region": "schwaben",
+          "ort": "Kaufbeuren",
+          "tipp": {
+            "datum": "2027-01-06"
+          }
+        },
+        {
+          "titel": "Geister, Hexen und der „bluatige Thamerl“: Rauhnacht in Waldkirchen am 5. Januar",
+          "worum": "Jedes Jahr am 5. Januar ziehen in Waldkirchen maskierte Rauhnachtsgeister mit Fackeln über den Marktplatz. Ab 17.30 Uhr gibt es Rauhnudeln, um 17.45 Uhr spielen Alphornbläser, ab 18.25 Uhr Hexentanz, Glöckler und Goaßlschnalzer, um 19 Uhr eröffnen Böllerschützen die eigentliche Rauhnacht mit Feuer am Galgen. Der Brauch ist in Waldkirchen seit 1725 belegt.",
+          "quelle": {
+            "name": "Rauhnacht Waldkirchen",
+            "url": "https://www.rauhnacht.de/5-Januar/"
+          },
+          "ernst": false,
+          "region": "niederbayern",
+          "ort": "Waldkirchen",
+          "tipp": {
+            "datum": "2027-01-05"
+          }
+        },
+        {
+          "titel": "„Su soung mir dezu!“: neues Mundart-Wörterbuch für den Landkreis Kronach",
+          "worum": "Kreisheimatpfleger Hans Blinzler hat rund 3000 Mundartwörter aus dem Landkreis Kronach mit Bedeutung, Herkunft und Verwendung gesammelt, dazu ortsspezifische Ausprägungen und Ortsnecknamen. Das Buch mit über 80 Illustrationen und Fotos gibt es ab 21. Dezember für 17 Euro an der Kreiskasse im Landratsamt und in der Kreisbibliothek.",
+          "quelle": {
+            "name": "Landratsamt Kronach",
+            "url": "https://www.landkreis-kronach.de/index.php?object=tx,4367.5.1&ModID=7&FID=4367.38727.1"
+          },
+          "ernst": false,
+          "region": "oberfranken",
+          "ort": "Kronach"
+        },
+        {
+          "titel": "Winterwandern mit Rücksicht: Tipps für Ausflüge ins Fichtelgebirge",
+          "worum": "Der Landkreis Wunsiedel und die Hochwildhegegemeinschaft Fichtelgebirge bitten Schneeschuhgeher, Winterwanderer und Langläufer in den Ferien um Rücksicht auf Rehe und Hirsche: auf markierten Wegen und Loipen bleiben, Hunde an die Leine, ruhig sein und das Tageslicht nutzen. Aufgeschreckte Tiere verbrauchen im Winter Energie, die sie kaum ersetzen können.",
+          "quelle": {
+            "name": "Landratsamt Wunsiedel i. Fichtelgebirge",
+            "url": "https://www.landkreis-wunsiedel.de/buergerservice/news/2026/winterlicher-freiraum-fuer-mensch-und-tier"
+          },
+          "ernst": false,
+          "region": "oberfranken",
+          "ort": "Wunsiedel"
+        }
+      ],
+      "fehler": []
     }
   },
   "befehle_gesetzt": true,
