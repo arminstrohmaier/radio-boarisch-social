@@ -1771,7 +1771,7 @@
       }
     },
     "2026-12-22-mundart-woerterbuch-kronach": {
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "key": "acde911380",
       "hash": "67315113a7e00e21312708995298796cda6c3eec",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-22-mundart-woerterbuch-kronach.json",
