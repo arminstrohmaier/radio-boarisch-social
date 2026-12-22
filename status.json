@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760259,
+  "telegram_offset": 972760260,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -1771,7 +1771,7 @@
       }
     },
     "2026-12-22-mundart-woerterbuch-kronach": {
-      "status": "gesendet",
+      "status": "freigegeben",
       "key": "acde911380",
       "hash": "67315113a7e00e21312708995298796cda6c3eec",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-22-mundart-woerterbuch-kronach.json",
@@ -1787,7 +1787,8 @@
       "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · kultur · oberfranken · Aufbau rahmen",
       "gesendet": "2026-12-22T10:38:48+00:00",
       "tg_foto": 350,
-      "tg_msg": 351
+      "tg_msg": 351,
+      "entschieden": "2026-12-22T14:16:26+00:00"
     }
   },
   "themen": {
