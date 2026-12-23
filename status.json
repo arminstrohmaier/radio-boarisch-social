@@ -1805,6 +1805,21 @@
           "zeit": "2026-12-22T14:16:57+00:00"
         }
       }
+    },
+    "2026-12-23-seniorenfasching-tirschenreuth": {
+      "status": "neu",
+      "key": "426458a332",
+      "hash": "1818f43d4042b9ed9375f47ee392d5d38ffc6557",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-23-seniorenfasching-tirschenreuth.json",
+      "importiert": "2026-12-23T09:38:28+00:00",
+      "bild": "16_text-oben.jpg",
+      "thema": "Kreisseniorenfasching des Landkreises Tirschenreuth am 30. Januar 2027 – Anmeldung bis 19. Januar",
+      "hinweise": [],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "zentral",
+        "farbwelt": "Red and white, warm wood, soft cream, a few colourful paper streamers"
+      }
     }
   },
   "themen": {
@@ -4762,7 +4777,7 @@
       "entwurf": "2026-12-22-mundart-woerterbuch-kronach"
     },
     "2026-12-23-themen": {
-      "status": "gewaehlt",
+      "status": "erledigt",
       "key": "5f2a223438",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-23-themen.json",
       "importiert": "2026-12-23T09:12:41+00:00",
@@ -4838,7 +4853,8 @@
       "gesendet": "2026-12-23T09:12:43+00:00",
       "tg_msg": 353,
       "gewaehlt": 4,
-      "entschieden": "2026-12-23T09:16:51+00:00"
+      "entschieden": "2026-12-23T09:16:51+00:00",
+      "entwurf": "2026-12-23-seniorenfasching-tirschenreuth"
     }
   },
   "befehle_gesetzt": true,
