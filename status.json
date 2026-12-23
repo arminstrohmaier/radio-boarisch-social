@@ -1807,7 +1807,7 @@
       }
     },
     "2026-12-23-seniorenfasching-tirschenreuth": {
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "key": "426458a332",
       "hash": "1818f43d4042b9ed9375f47ee392d5d38ffc6557",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-23-seniorenfasching-tirschenreuth.json",
