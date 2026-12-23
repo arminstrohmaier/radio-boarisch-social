@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760260,
+  "telegram_offset": 972760261,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -4762,7 +4762,7 @@
       "entwurf": "2026-12-22-mundart-woerterbuch-kronach"
     },
     "2026-12-23-themen": {
-      "status": "gesendet",
+      "status": "gewaehlt",
       "key": "5f2a223438",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-23-themen.json",
       "importiert": "2026-12-23T09:12:41+00:00",
@@ -4836,7 +4836,9 @@
       ],
       "fehler": [],
       "gesendet": "2026-12-23T09:12:43+00:00",
-      "tg_msg": 353
+      "tg_msg": 353,
+      "gewaehlt": 4,
+      "entschieden": "2026-12-23T09:16:51+00:00"
     }
   },
   "befehle_gesetzt": true,
