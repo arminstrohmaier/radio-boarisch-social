@@ -1807,7 +1807,7 @@
       }
     },
     "2026-12-23-seniorenfasching-tirschenreuth": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "426458a332",
       "hash": "1818f43d4042b9ed9375f47ee392d5d38ffc6557",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-23-seniorenfasching-tirschenreuth.json",
@@ -1819,7 +1819,11 @@
       "bild_ki": {
         "aufbau": "zentral",
         "farbwelt": "Red and white, warm wood, soft cream, a few colourful paper streamers"
-      }
+      },
+      "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · veranstaltung · oberpfalz · Aufbau zentral",
+      "gesendet": "2026-12-23T09:38:35+00:00",
+      "tg_foto": 355,
+      "tg_msg": 356
     }
   },
   "themen": {
