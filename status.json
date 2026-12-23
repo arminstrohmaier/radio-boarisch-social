@@ -4760,6 +4760,81 @@
       "gewaehlt": 4,
       "entschieden": "2026-12-22T09:53:28+00:00",
       "entwurf": "2026-12-22-mundart-woerterbuch-kronach"
+    },
+    "2026-12-23-themen": {
+      "status": "neu",
+      "key": "5f2a223438",
+      "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-23-themen.json",
+      "importiert": "2026-12-23T09:12:41+00:00",
+      "themen": [
+        {
+          "titel": "Waldspürnasen und Märchenspaziergang: Ferienprogramm im Nationalpark Bayerischer Wald",
+          "worum": "Die Nationalparkverwaltung bietet in den Ferien kostenlose Erlebnisnachmittage für Kinder von 5 bis 10 Jahren: am 30. Dezember und 6. Januar im Waldspielgelände Spiegelau, am 5. Januar am Hans-Eisenmann-Haus in Neuschönau, am 7. Januar am Haus zur Wildnis in Ludwigsthal, dazu am 3. Januar ein Märchenspaziergang für Familien durchs Tierfreigelände. Anmeldung unter 0800 0776650.",
+          "quelle": {
+            "name": "Nationalparkverwaltung Bayerischer Wald",
+            "url": "https://www.nationalpark-bayerischer-wald.bayern.de/service/downloads/doc/aktuelles_ferienprogramm.pdf"
+          },
+          "ernst": false,
+          "region": "niederbayern",
+          "ort": "Neuschönau",
+          "tipp": {
+            "datum": "2026-12-30",
+            "bis": "2027-01-07"
+          }
+        },
+        {
+          "titel": "Von Athen nach Granada: Neujahrskonzert mit der Klezmer-Band Kolsimcha im Stadttheater Fürth",
+          "worum": "Das Stadttheater Fürth startet mit einer „musikalischen Reise ins neue Jahr“ ins Jahr 2027: ein Klassik-Cross-Over mit der Klezmer-Band Kolsimcha am Dienstag, 5. Januar, um 19.30 Uhr und am Mittwoch, 6. Januar, um 15 Uhr im Großen Haus.",
+          "quelle": {
+            "name": "Stadttheater Fürth",
+            "url": "https://www.stadttheater.de/programm/kalender/2027-1"
+          },
+          "ernst": false,
+          "region": "mittelfranken",
+          "ort": "Fürth",
+          "tipp": {
+            "datum": "2027-01-05",
+            "bis": "2027-01-06"
+          }
+        },
+        {
+          "titel": "Vorlesen und Schneemann basteln: Kinderprogramm der Stadtbibliothek Landsberg",
+          "worum": "Am Dienstag, 12. Januar 2027, um 15 Uhr liest die Stadtbibliothek Landsberg am Lech „Der Schneemann und seine Nase“ vor, danach wird ein Schneemann gebastelt. Für Kinder ab 5 Jahren, kostenlose Eintrittskarten gibt es ab 5. Januar in der Bibliothek. Weitere Termine folgen am 26. Januar und 9. Februar.",
+          "quelle": {
+            "name": "Stadt Landsberg am Lech",
+            "url": "https://www.landsberg.de/rathaus/aktuelles/pressemitteilungen/kinderprogramm-der-stadtbibliothek-2/"
+          },
+          "ernst": false,
+          "region": "oberbayern",
+          "ort": "Landsberg am Lech",
+          "tipp": {
+            "datum": "2027-01-12"
+          }
+        },
+        {
+          "titel": "Kreisseniorenfasching in Tirschenreuth: Anmeldung bis 19. Januar",
+          "worum": "Der Landkreis Tirschenreuth lädt alle Seniorinnen und Senioren am Samstag, 30. Januar 2027, ab 14 Uhr ins Kettelerhaus Tirschenreuth ein – mit Garde- und Schautänzen, Sketchen, Musik und Büttenreden. Kostenlose Busse fahren aus dem ganzen Landkreis, jeder bekommt einen Getränke- oder Verzehrgutschein. Anmeldung bei den örtlichen Seniorenbeauftragten bis 19. Januar.",
+          "quelle": {
+            "name": "Landratsamt Tirschenreuth",
+            "url": "https://www.kreis-tir.de/buergerservice/aktuelles/detail/seniorenfasching-in-tirschenreuth-der-landkreis-laedt-ein"
+          },
+          "ernst": false,
+          "region": "oberpfalz",
+          "ort": "Tirschenreuth"
+        },
+        {
+          "titel": "Sportlerehrung 2027 im Landkreis Kronach: Vorschläge bis 11. Januar",
+          "worum": "Der Landkreis Kronach will wieder Sportlerinnen und Sportler ehren, die 2026 bei bayerischen, deutschen oder internationalen Meisterschaften auf dem Treppchen standen, dazu Verdienste um den Sport im Landkreis. Vereine, Sportverbände und Kreistagsmitglieder können bis 11. Januar 2027 Vorschläge mit Nachweisen einreichen.",
+          "quelle": {
+            "name": "Landratsamt Kronach",
+            "url": "https://www.landkreis-kronach.de/index.php?object=tx,4367.5.1&ModID=7&FID=4367.38573.1"
+          },
+          "ernst": false,
+          "region": "oberfranken",
+          "ort": "Kronach"
+        }
+      ],
+      "fehler": []
     }
   },
   "befehle_gesetzt": true,
