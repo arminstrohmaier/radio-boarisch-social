@@ -4876,6 +4876,83 @@
       "gewaehlt": 4,
       "entschieden": "2026-12-23T09:16:51+00:00",
       "entwurf": "2026-12-23-seniorenfasching-tirschenreuth"
+    },
+    "2026-12-24-themen": {
+      "status": "neu",
+      "key": "19c9eefa2e",
+      "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-24-themen.json",
+      "importiert": "2026-12-24T09:11:27+00:00",
+      "themen": [
+        {
+          "titel": "Rhapsody in Blue zum Jahresstart: Neujahrskonzert im Stadttheater Amberg",
+          "worum": "Am Mittwoch, 6. Januar 2027, um 17 Uhr gastiert das Württembergische Kammerorchester Heilbronn unter Chefdirigent Risto Joost mit der Pianistin Elisabeth Brauß im Stadttheater Amberg – mit Gershwins „Rhapsody in Blue“, Auszügen aus Griegs „Peer Gynt“, Bizet, Saint-Saëns und Elgar. Karten in der Tourist-Information Amberg und im Webshop des Stadttheaters.",
+          "quelle": {
+            "name": "Stadt Amberg",
+            "url": "https://www.amberg.de/news/newsdetail/neujahrskonzert-am-61-mit-kammerorchester"
+          },
+          "ernst": false,
+          "region": "oberpfalz",
+          "ort": "Amberg",
+          "tipp": {
+            "datum": "2027-01-06"
+          }
+        },
+        {
+          "titel": "„Bunt. Bunter. Heimat.“: Künstlerbund Schwabach zeigt im Stadtmuseum, wie vielfältig Heimat ist",
+          "worum": "Die Mitgliederausstellung des Künstlerbunds Schwabach im Stadtmuseum dreht sich um soziale Vielfalt und Sehnsuchtsorte – Heimat als Ort, an dem sich Biografien, Herkünfte und Lebensentwürfe überlagern. Zu sehen noch bis Sonntag, 17. Januar 2027, Mittwoch bis Sonntag von 10 bis 18 Uhr.",
+          "quelle": {
+            "name": "Stadt Schwabach – Stadtmuseum",
+            "url": "https://www.schwabach.de/de/kulturportal-stadtmuseum/infoseiten-stadtmuseum/13736-mitgliederausstellung-des-kuenstlerbund-schwabach.html"
+          },
+          "ernst": false,
+          "region": "mittelfranken",
+          "ort": "Schwabach",
+          "tipp": {
+            "datum": "2026-11-26",
+            "bis": "2027-01-17"
+          }
+        },
+        {
+          "titel": "Reparieren statt wegwerfen: Reparatur-Café im Kulturzentrum Aventinum Abensberg",
+          "worum": "Am Sonntag, 10. Januar 2027, von 14 bis 17 Uhr reparieren Ehrenamtliche im Kulturzentrum Aventinum in Abensberg gegen eine Spende alles, was eine Person allein tragen kann – dazu Näharbeiten, Messer- und Scherenschleifen und Fahrradreparaturen, bei Fair-Trade-Kaffee und Kuchen. Anmeldung vorher nötig unter 09443 1645.",
+          "quelle": {
+            "name": "Stadt Abensberg",
+            "url": "https://www.abensberg.de/kalender/reparatur-cafe-veranstaltung-14369"
+          },
+          "ernst": false,
+          "region": "niederbayern",
+          "ort": "Abensberg",
+          "tipp": {
+            "datum": "2027-01-10"
+          }
+        },
+        {
+          "titel": "Neujahrschießen am Schützenhaus Lohr: Wanderpokal und Einkehr für Spaziergänger",
+          "worum": "Am Neujahrstag, 1. Januar 2027, lädt der Schützenverein Lohr a. Main von 12.45 bis 18 Uhr zum traditionellen Neujahrschießen ins Schützenhaus am Fuß- und Radweg Richtung Pflochsbach. Die Siegerehrung ist gegen 17 Uhr; das Schützenhaus steht an diesem Nachmittag auch Spaziergängern und Wanderern offen, mit Kaffee und Kuchen.",
+          "quelle": {
+            "name": "Stadt Lohr a. Main",
+            "url": "https://www.lohr.de/veranstaltungen/neujahrschiessen-im-schuetzenhaus-des-sv-lohr"
+          },
+          "ernst": false,
+          "region": "unterfranken",
+          "ort": "Lohr a. Main",
+          "tipp": {
+            "datum": "2027-01-01"
+          }
+        },
+        {
+          "titel": "Abschied vom alten Hallenbad Dachau: Neues Bad öffnet am 25. Januar",
+          "worum": "Das bisherige Hallenbad und die Sauna in Dachau schließen nach dem 10. Januar 2027 für den öffentlichen Badebetrieb. Vom 11. bis 24. Januar zieht das Bäderteam um und testet im Probebetrieb Kasse und Technik; am Montag, 25. Januar 2027, öffnet das neue Hallenbad. Schul- und Vereinsschwimmen läuft weiter.",
+          "quelle": {
+            "name": "Stadt Dachau",
+            "url": "https://www.dachau.de/aktuelles/abschied-vom-bisherigen-hallenbad-und-der-sauna/"
+          },
+          "ernst": false,
+          "region": "oberbayern",
+          "ort": "Dachau"
+        }
+      ],
+      "fehler": []
     }
   },
   "befehle_gesetzt": true,
