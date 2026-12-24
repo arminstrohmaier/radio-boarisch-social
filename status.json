@@ -1879,7 +1879,7 @@
       }
     },
     "2026-12-24-reparatur-cafe-abensberg": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "a47e8666e9",
       "hash": "0b2997e72d07d06b46b9e342c2ba380c22e5460b",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-24-reparatur-cafe-abensberg.json",
@@ -1891,7 +1891,11 @@
       "bild_ki": {
         "aufbau": "detail",
         "farbwelt": "Warm wood, white walls, muted blue tools, a touch of copper"
-      }
+      },
+      "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · kultur · niederbayern · Aufbau detail",
+      "gesendet": "2026-12-24T11:38:38+00:00",
+      "tg_foto": 365,
+      "tg_msg": 366
     }
   },
   "themen": {
