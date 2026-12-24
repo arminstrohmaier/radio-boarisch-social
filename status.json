@@ -4878,7 +4878,7 @@
       "entwurf": "2026-12-23-seniorenfasching-tirschenreuth"
     },
     "2026-12-24-themen": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "19c9eefa2e",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-24-themen.json",
       "importiert": "2026-12-24T09:11:27+00:00",
@@ -4952,7 +4952,9 @@
           "ort": "Dachau"
         }
       ],
-      "fehler": []
+      "fehler": [],
+      "gesendet": "2026-12-24T09:11:29+00:00",
+      "tg_msg": 359
     }
   },
   "befehle_gesetzt": true,
