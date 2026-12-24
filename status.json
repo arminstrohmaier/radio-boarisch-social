@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760265,
+  "telegram_offset": 972760266,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -5108,6 +5108,13 @@
       "zeit": "2026-11-17T15:04:37+00:00",
       "status": "erledigt",
       "themen": "2026-11-17-themen-2"
+    },
+    {
+      "art": "hinweis",
+      "id": "56d3ec1589",
+      "text": "Mach einen frohe Weihnachten Post",
+      "zeit": "2026-12-24T18:22:08+00:00",
+      "status": "offen"
     }
   ]
 }
