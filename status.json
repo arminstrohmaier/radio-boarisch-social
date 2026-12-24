@@ -1932,7 +1932,13 @@
       "gesendet": "2026-12-24T19:39:07+00:00",
       "tg_foto": 371,
       "tg_msg": 372,
-      "entschieden": "2026-12-24T19:40:24+00:00"
+      "entschieden": "2026-12-24T19:40:24+00:00",
+      "kanaele": {
+        "instagram": {
+          "status": "laeuft",
+          "versuche": 1
+        }
+      }
     }
   },
   "themen": {
