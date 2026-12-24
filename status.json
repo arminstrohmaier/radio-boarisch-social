@@ -1913,6 +1913,21 @@
           "zeit": "2026-12-24T11:39:23+00:00"
         }
       }
+    },
+    "2026-12-24-frohe-weihnachten": {
+      "status": "neu",
+      "key": "351606e7f4",
+      "hash": "3c177ff8c5950c6c946bee9b97d737ac6bbc03cb",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-24-frohe-weihnachten.json",
+      "importiert": "2026-12-24T19:39:00+00:00",
+      "bild": "07_text-oben.jpg",
+      "thema": "Weihnachtsgruß von Radio Boarisch an alle Hörerinnen und Hörer",
+      "hinweise": [],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "weite",
+        "farbwelt": "Deep blue, snow white, warm amber window light, dark green spruce"
+      }
     }
   },
   "themen": {
@@ -5114,7 +5129,8 @@
       "id": "56d3ec1589",
       "text": "Mach einen frohe Weihnachten Post",
       "zeit": "2026-12-24T18:22:08+00:00",
-      "status": "offen"
+      "status": "erledigt",
+      "entwurf": "2026-12-24-frohe-weihnachten"
     }
   ]
 }
