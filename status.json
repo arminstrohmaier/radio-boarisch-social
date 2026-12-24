@@ -1877,6 +1877,21 @@
           "zeit": "2026-12-24T10:44:19+00:00"
         }
       }
+    },
+    "2026-12-24-reparatur-cafe-abensberg": {
+      "status": "neu",
+      "key": "a47e8666e9",
+      "hash": "0b2997e72d07d06b46b9e342c2ba380c22e5460b",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-24-reparatur-cafe-abensberg.json",
+      "importiert": "2026-12-24T11:38:31+00:00",
+      "bild": "09_text-oben.jpg",
+      "thema": "Reparatur-Café im Kulturzentrum Aventinum Abensberg am 10. Januar 2027",
+      "hinweise": [],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "detail",
+        "farbwelt": "Warm wood, white walls, muted blue tools, a touch of copper"
+      }
     }
   },
   "themen": {
@@ -4914,7 +4929,7 @@
       "entwurf": "2026-12-23-seniorenfasching-tirschenreuth"
     },
     "2026-12-24-themen": {
-      "status": "gewaehlt",
+      "status": "erledigt",
       "key": "19c9eefa2e",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-24-themen.json",
       "importiert": "2026-12-24T09:11:27+00:00",
@@ -4992,7 +5007,8 @@
       "gesendet": "2026-12-24T09:11:29+00:00",
       "tg_msg": 359,
       "gewaehlt": 3,
-      "entschieden": "2026-12-24T10:43:40+00:00"
+      "entschieden": "2026-12-24T10:43:40+00:00",
+      "entwurf": "2026-12-24-reparatur-cafe-abensberg"
     }
   },
   "befehle_gesetzt": true,
