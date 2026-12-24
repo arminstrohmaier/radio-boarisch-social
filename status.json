@@ -1843,7 +1843,7 @@
       }
     },
     "2026-12-24-wochenend-tipps": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "855ce140e0",
       "hash": "0f91a6b37355fb1e30676f01b219aa4b50261a94",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-24-wochenend-tipps.json",
@@ -1855,7 +1855,11 @@
       "bild_ki": {
         "aufbau": "weite",
         "farbwelt": "Crisp white, pale blue sky, dark green spruce, warm brown wood"
-      }
+      },
+      "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · veranstaltung · bayern · Aufbau weite",
+      "gesendet": "2026-12-24T10:24:42+00:00",
+      "tg_foto": 360,
+      "tg_msg": 361
     }
   },
   "themen": {
