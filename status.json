@@ -1860,7 +1860,13 @@
       "gesendet": "2026-12-24T10:24:42+00:00",
       "tg_foto": 360,
       "tg_msg": 361,
-      "entschieden": "2026-12-24T10:43:50+00:00"
+      "entschieden": "2026-12-24T10:43:50+00:00",
+      "kanaele": {
+        "instagram": {
+          "status": "laeuft",
+          "versuche": 1
+        }
+      }
     }
   },
   "themen": {
