@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-24-reparatur-cafe-abensberg",
+  "thema": "Reparatur-Café im Kulturzentrum Aventinum Abensberg am 10. Januar 2027",
+  "ernst": false,
+  "thema_ref": "2026-12-24-themen#3",
+  "hook": "🔧 Da Toaster spinnt, da Reißverschluss klemmt? Ned wegschmeißn – in Abensberg wird repariert!",
+  "text": "🛠️ Im Reparatur-Café helfa Ehrenamtliche gegen a Spende bei allem, wos ma alloa trogn ko – vom Radl bis zur Kaffeemaschin.\n🧵 Dazua gibt's Näharbeitn, Messer- und Scherenschleifn und Fahrradreparaturn. Selber mithelfa is ausdrücklich erwünscht!\n☕ Fair-Trade-Kaffee und selbabackana Kuacha gibt's a.\n\n📅 Wann: Sonntag, 10. Januar 2027, 14 bis 17 Uhr\n📍 Wo: Kulturzentrum Aventinum, Osterriedergasse 6, Abensberg (1. Stock, mit Aufzug)\n🎟️ Eintritt: frei, Reparatur gegen Spende – Anmeldung vorher unter 09443 1645",
+  "aufforderung": "👉 Wos liegt bei eich dahoam scho ewig rum und gheat repariert? Schreibt's es in de Kommentare!",
+  "bildtext": "Reparatur-Café im Aventinum · Sonntag, 10. Januar",
+  "bild": "09_text-oben.jpg",
+  "bild_ki": {
+    "art": "kultur",
+    "region": "niederbayern",
+    "menschen": "wenige",
+    "aufbau": "detail",
+    "lage": "oben",
+    "motiv": "Close view of two pairs of hands repairing an old toaster on a wooden workbench, a small screwdriver and a multimeter beside it, one person seen from the side, looking down at the work.",
+    "umgebung": "A bright community room in an old Lower Bavarian town building with whitewashed walls and wooden beams.",
+    "heute": "A modern soldering station and a closed laptop on the side table.",
+    "licht": "Soft daylight from a tall window mixed with a warm desk lamp.",
+    "farbwelt": "Warm wood, white walls, muted blue tools, a touch of copper"
+  },
+  "quelle": {
+    "name": "Stadt Abensberg",
+    "url": "https://www.abensberg.de/kalender/reparatur-cafe-veranstaltung-14369"
+  },
+  "hashtags": ["Abensberg", "Niederbayern", "Hallertau", "ReparaturCafe", "ReparierenStattWegwerfen", "Ehrenamt", "Nachhaltigkeit"],
+  "erwaehnungen": [
+    {"name": "Stadt Abensberg", "instagram": "stadtabensberg", "facebook": "abensberg.de1", "beleg": "https://www.abensberg.de/kalender/reparatur-cafe-veranstaltung-14369"}
+  ],
+  "recherche": "Gewähltes Thema 3 der Vorschläge vom 24.12.2026 (Veranstaltungstipp). Primärquelle: Veranstaltungskalender der Stadt Abensberg, gelesen am 24.12.2026: So 10.1.2027, 14–17 Uhr, Kulturzentrum Aventinum, Osterriedergasse 6, 1. Stock mit Aufzug; jeden 2. Sonntag im Monat; Reparatur gegen Spende, alles was eine Person allein tragen kann; Näharbeiten (keine Änderungsschneiderei), Messer-/Scherenschleifen, Fahrradreparaturen; Anmeldung erforderlich unter 09443 1645 (die zusätzlich genannte private E-Mail-Adresse einer Ehrenamtlichen wird bewusst nicht genannt); Fair-Trade-Kaffee und Kuchen. Quellenregister: Behörde, Standard. Verlinkung: Die Seite der Stadt verlinkt instagram.com/stadtabensberg und facebook.com/abensberg.de1. Bild: Pool 09 (nicht unter den letzten drei: 17, 16, 14); KI-Vorschlag Hände bei der Reparatur, Aufbau detail (vorher weite)."
+}
