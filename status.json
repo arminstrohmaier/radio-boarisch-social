@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760266,
+  "telegram_offset": 972760267,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -1915,7 +1915,7 @@
       }
     },
     "2026-12-24-frohe-weihnachten": {
-      "status": "gesendet",
+      "status": "freigegeben",
       "key": "351606e7f4",
       "hash": "3c177ff8c5950c6c946bee9b97d737ac6bbc03cb",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-24-frohe-weihnachten.json",
@@ -1931,7 +1931,8 @@
       "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · sender · oberbayern · Aufbau weite",
       "gesendet": "2026-12-24T19:39:07+00:00",
       "tg_foto": 371,
-      "tg_msg": 372
+      "tg_msg": 372,
+      "entschieden": "2026-12-24T19:40:24+00:00"
     }
   },
   "themen": {
