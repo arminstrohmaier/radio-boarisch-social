@@ -1915,7 +1915,7 @@
       }
     },
     "2026-12-24-frohe-weihnachten": {
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "key": "351606e7f4",
       "hash": "3c177ff8c5950c6c946bee9b97d737ac6bbc03cb",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-24-frohe-weihnachten.json",
