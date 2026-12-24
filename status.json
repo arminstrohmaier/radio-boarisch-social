@@ -1843,7 +1843,7 @@
       }
     },
     "2026-12-24-wochenend-tipps": {
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "key": "855ce140e0",
       "hash": "0f91a6b37355fb1e30676f01b219aa4b50261a94",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-24-wochenend-tipps.json",
