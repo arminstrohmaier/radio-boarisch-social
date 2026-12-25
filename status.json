@@ -5066,6 +5066,83 @@
       "gewaehlt": 3,
       "entschieden": "2026-12-24T10:43:40+00:00",
       "entwurf": "2026-12-24-reparatur-cafe-abensberg"
+    },
+    "2026-12-25-themen": {
+      "status": "neu",
+      "key": "fc90befa32",
+      "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-25-themen.json",
+      "importiert": "2026-12-25T09:11:54+00:00",
+      "themen": [
+        {
+          "titel": "Lichternacht im „kraterbad“ Nördlingen: Baden bei Licht und Musik",
+          "worum": "Das Hallenbad „kraterbad“ in Nördlingen lädt am Freitag, 8. Januar 2027, ab 17 Uhr zur Lichternacht: dezente Lichteffekte und Musik im Bad, um 19 Uhr gemeinsame Wassergymnastik, danach fruchtige alkoholfreie Cocktails.",
+          "quelle": {
+            "name": "Stadt Nördlingen",
+            "url": "https://www.noerdlingen.de/news?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=8941&cHash=28eef6748758d9fb9c78101abb402919"
+          },
+          "ernst": false,
+          "region": "schwaben",
+          "ort": "Nördlingen",
+          "tipp": {
+            "datum": "2027-01-08"
+          }
+        },
+        {
+          "titel": "„Farben des Schnees“: Letzte Führung durch die Winterbilder-Ausstellung in Erding",
+          "worum": "Zum Abschluss der Ausstellung „Farben des Schnees – Gemälde aus Erdinger Kunstsammlungen“ führt die Museumsleitung am Sonntag, 10. Januar 2027, um 16 Uhr ein letztes Mal durch die Schau im Künstlerhaus am Stahlmuseum: Gemälde, Grafiken, ein Hinterglasbild und Zeichnungen, die zeigen, dass Schnee nie einfach weiß ist. Rund 45 Minuten, 4 Euro.",
+          "quelle": {
+            "name": "Stadt Erding",
+            "url": "https://www.erding.de/veranstaltungen-detail/letzte-fuehrung-durch-schnee-ausstellung"
+          },
+          "ernst": false,
+          "region": "oberbayern",
+          "ort": "Erding",
+          "tipp": {
+            "datum": "2027-01-10"
+          }
+        },
+        {
+          "titel": "„Die gute Nachbarschaft“: Gerhard Ribka und Michael Hirschfeld in der Galerie Cordonhaus Cham",
+          "worum": "Die Städtische Galerie im Cordonhaus in Cham zeigt Arbeiten von Gerhard Ribka und Michael Hirschfeld, die Träume und Erinnerungen in Bild, Text, Papier und Farbe in einen Dialog bringen. Geöffnet auch zwischen den Jahren, meist 14 bis 17 Uhr, bis Sonntag, 17. Januar 2027.",
+          "quelle": {
+            "name": "Stadt Cham",
+            "url": "https://www.cham.de/detail?ausstellung-die-gute-nachbarschaft-gerhard-ribka-michael-hirschfeld-16409&lang=de"
+          },
+          "ernst": false,
+          "region": "oberpfalz",
+          "ort": "Cham",
+          "tipp": {
+            "datum": "2026-12-26",
+            "bis": "2027-01-17"
+          }
+        },
+        {
+          "titel": "A-cappella-Konzert der Deggendorfer Kantorei in der Grabkirche – Eintritt frei",
+          "worum": "Die Deggendorfer Kantorei unter Carsten Wiedemann-Hohl singt am Sonntag, 3. Januar 2027, um 17 Uhr in der Grabkirche Deggendorf Chormusik a cappella, die den Bogen vom Advent bis Heilig Drei König spannt. Der Eintritt ist frei.",
+          "quelle": {
+            "name": "Stadt Deggendorf",
+            "url": "https://www.deggendorf.de/veranstaltungen/event/weihnachtskonzert-der-deggendorfer-kantorei-januar-2027"
+          },
+          "ernst": false,
+          "region": "niederbayern",
+          "ort": "Deggendorf",
+          "tipp": {
+            "datum": "2027-01-03"
+          }
+        },
+        {
+          "titel": "Hofer Kultfigur im Museum: Kostenlose Sonntagsführung zum Wärschtlamo",
+          "worum": "Das Museum Bayerisches Vogtland in Hof widmet seine Sonntagsführung am 7. Februar 2027 um 14 Uhr dem Hofer Wärschtlamo – dem Verkäufer von Wienerla und Siedern, der seit Generationen zum Stadtbild gehört: Geschichte, Tradition und Bedeutung für die Stadt. Die Führung ist kostenlos.",
+          "quelle": {
+            "name": "Stadt Hof",
+            "url": "https://www.hof.de/news/kostenlose-sonntagsfuehrung-waerschtlamo"
+          },
+          "ernst": false,
+          "region": "oberfranken",
+          "ort": "Hof"
+        }
+      ],
+      "fehler": []
     }
   },
   "befehle_gesetzt": true,
