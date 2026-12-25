@@ -5068,7 +5068,7 @@
       "entwurf": "2026-12-24-reparatur-cafe-abensberg"
     },
     "2026-12-25-themen": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "fc90befa32",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-25-themen.json",
       "importiert": "2026-12-25T09:11:54+00:00",
@@ -5142,7 +5142,9 @@
           "ort": "Hof"
         }
       ],
-      "fehler": []
+      "fehler": [],
+      "gesendet": "2026-12-25T09:11:56+00:00",
+      "tg_msg": 375
     }
   },
   "befehle_gesetzt": true,
