@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760267,
+  "telegram_offset": 972760268,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -5068,7 +5068,7 @@
       "entwurf": "2026-12-24-reparatur-cafe-abensberg"
     },
     "2026-12-25-themen": {
-      "status": "gesendet",
+      "status": "gewaehlt",
       "key": "fc90befa32",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-25-themen.json",
       "importiert": "2026-12-25T09:11:54+00:00",
@@ -5144,7 +5144,9 @@
       ],
       "fehler": [],
       "gesendet": "2026-12-25T09:11:56+00:00",
-      "tg_msg": 375
+      "tg_msg": 375,
+      "gewaehlt": 4,
+      "entschieden": "2026-12-25T09:45:21+00:00"
     }
   },
   "befehle_gesetzt": true,
