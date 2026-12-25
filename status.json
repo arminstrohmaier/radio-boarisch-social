@@ -1951,7 +1951,7 @@
       }
     },
     "2026-12-25-kantorei-deggendorf": {
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "key": "76a452dfa1",
       "hash": "fd7ddf4f748a499dffd21d00675d5e4dfb50575e",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-25-kantorei-deggendorf.json",
