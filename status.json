@@ -1949,6 +1949,21 @@
           "zeit": "2026-12-24T19:40:57+00:00"
         }
       }
+    },
+    "2026-12-25-kantorei-deggendorf": {
+      "status": "neu",
+      "key": "76a452dfa1",
+      "hash": "fd7ddf4f748a499dffd21d00675d5e4dfb50575e",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-25-kantorei-deggendorf.json",
+      "importiert": "2026-12-25T10:38:23+00:00",
+      "bild": "03_text-oben.jpg",
+      "thema": "A-cappella-Konzert der Deggendorfer Kantorei am 3. Januar 2027 in der Grabkirche",
+      "hinweise": [],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "untersicht",
+        "farbwelt": "White, soft gold, dark wood, deep navy clothing"
+      }
     }
   },
   "themen": {
@@ -5068,7 +5083,7 @@
       "entwurf": "2026-12-24-reparatur-cafe-abensberg"
     },
     "2026-12-25-themen": {
-      "status": "gewaehlt",
+      "status": "erledigt",
       "key": "fc90befa32",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-25-themen.json",
       "importiert": "2026-12-25T09:11:54+00:00",
@@ -5146,7 +5161,8 @@
       "gesendet": "2026-12-25T09:11:56+00:00",
       "tg_msg": 375,
       "gewaehlt": 4,
-      "entschieden": "2026-12-25T09:45:21+00:00"
+      "entschieden": "2026-12-25T09:45:21+00:00",
+      "entwurf": "2026-12-25-kantorei-deggendorf"
     }
   },
   "befehle_gesetzt": true,

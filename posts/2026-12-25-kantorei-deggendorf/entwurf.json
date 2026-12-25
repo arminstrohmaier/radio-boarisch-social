@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-25-kantorei-deggendorf",
+  "thema": "A-cappella-Konzert der Deggendorfer Kantorei am 3. Januar 2027 in der Grabkirche",
+  "ernst": false,
+  "thema_ref": "2026-12-25-themen#4",
+  "hook": "🎶 No amoi innehalten nach de Feiertag: De Deggendorfer Kantorei singt in da Grabkirch!",
+  "text": "🕊️ Ganz ohne Instrumente, nur mit Stimmen: Chormusik a cappella, de an Bogn spannt vom Advent über Weihnachten bis Heilig Drei König.\n🎼 Musikalische Leitung: Carsten Wiedemann-Hohl.\n\n📅 Wann: Sonntag, 3. Januar 2027, 17 Uhr\n📍 Wo: Grabkirche Deggendorf\n🎟️ Eintritt: frei",
+  "aufforderung": "👉 Wer geht mit? Markiert's eire Chorfreind!",
+  "bildtext": "Deggendorfer Kantorei singt in der Grabkirche · 3. Januar",
+  "bild": "03_text-oben.jpg",
+  "bild_ki": {
+    "art": "musik",
+    "region": "niederbayern",
+    "menschen": "wenige",
+    "aufbau": "untersicht",
+    "lage": "oben",
+    "motiv": "A small choir in dark clothes standing in rows in front of a baroque altar, seen from behind and slightly below from the nave, singers facing the altar, a conductor's raised hands visible in profile.",
+    "umgebung": "The bright interior of a baroque church in a Lower Bavarian town on the Danube, white walls, gilded stucco and tall arched windows, wooden pews in the foreground.",
+    "heute": "A few small modern spotlights on slim stands at the side of the choir.",
+    "licht": "Soft winter late-afternoon light from the high windows mixed with warm interior lighting.",
+    "farbwelt": "White, soft gold, dark wood, deep navy clothing"
+  },
+  "quelle": {
+    "name": "Stadt Deggendorf",
+    "url": "https://www.deggendorf.de/veranstaltungen/event/weihnachtskonzert-der-deggendorfer-kantorei-januar-2027"
+  },
+  "hashtags": [
+    "Deggendorf",
+    "Niederbayern",
+    "Chormusik",
+    "ACappella",
+    "Kantorei",
+    "Konzert",
+    "Grabkirche"
+  ],
+  "erwaehnungen": [],
+  "recherche": "Gewähltes Thema 4 der Vorschläge vom 25.12.2026 (Veranstaltungstipp, einziges Weihnachtsthema des Vorschlags). Primärquelle: Veranstaltungskalender der Stadt Deggendorf, gelesen am 25.12.2026: Weihnachtskonzert der Deggendorfer Kantorei, So 3.1.2027, 17 Uhr, Grabkirche Deggendorf; Leitung Carsten Wiedemann-Hohl; Chormusik a cappella vom Advent bis Heilig Drei König; Eintritt frei. Quellenregister: Behörde, Standard. Erwähnungen: Die Veranstaltungsseite verlinkt kein Instagram- oder Facebook-Konto (nur Teilen-Button), daher keine. Bild: Pool 03 (nicht unter den letzten drei: 07, 09, 17); KI-Vorschlag Chor von hinten in barocker Kirche, Aufbau untersicht (vorher weite)."
+}
