@@ -1987,7 +1987,7 @@
       }
     },
     "2026-12-26-festung-rosenberg-kronach": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "ec33c8a00f",
       "hash": "be778737b41d5a9779c6bf7fd4bca94e3c27559f",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-26-festung-rosenberg-kronach.json",
@@ -1999,7 +1999,11 @@
       "bild_ki": {
         "aufbau": "diagonale",
         "farbwelt": "Warm sandstone, snow white, red roofs, pale winter blue"
-      }
+      },
+      "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · kultur · oberfranken · Aufbau diagonale",
+      "gesendet": "2026-12-26T11:38:40+00:00",
+      "tg_foto": 383,
+      "tg_msg": 384
     }
   },
   "themen": {
