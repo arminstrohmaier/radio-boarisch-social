@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760269,
+  "telegram_offset": 972760270,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -5186,7 +5186,7 @@
       "entwurf": "2026-12-25-kantorei-deggendorf"
     },
     "2026-12-26-themen": {
-      "status": "gesendet",
+      "status": "gewaehlt",
       "key": "6cc562b6c5",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-26-themen.json",
       "importiert": "2026-12-26T09:11:05+00:00",
@@ -5267,7 +5267,9 @@
       ],
       "fehler": [],
       "gesendet": "2026-12-26T09:11:06+00:00",
-      "tg_msg": 381
+      "tg_msg": 381,
+      "gewaehlt": 4,
+      "entschieden": "2026-12-26T11:05:04+00:00"
     }
   },
   "befehle_gesetzt": true,
