@@ -1985,6 +1985,21 @@
           "zeit": "2026-12-25T11:51:15+00:00"
         }
       }
+    },
+    "2026-12-26-festung-rosenberg-kronach": {
+      "status": "neu",
+      "key": "ec33c8a00f",
+      "hash": "be778737b41d5a9779c6bf7fd4bca94e3c27559f",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-26-festung-rosenberg-kronach.json",
+      "importiert": "2026-12-26T11:38:33+00:00",
+      "bild": "01_text-unten.jpg",
+      "thema": "Winterführungen über die Festung Rosenberg in Kronach",
+      "hinweise": [],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "diagonale",
+        "farbwelt": "Warm sandstone, snow white, red roofs, pale winter blue"
+      }
     }
   },
   "themen": {
@@ -5186,7 +5201,7 @@
       "entwurf": "2026-12-25-kantorei-deggendorf"
     },
     "2026-12-26-themen": {
-      "status": "gewaehlt",
+      "status": "erledigt",
       "key": "6cc562b6c5",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-26-themen.json",
       "importiert": "2026-12-26T09:11:05+00:00",
@@ -5269,7 +5284,8 @@
       "gesendet": "2026-12-26T09:11:06+00:00",
       "tg_msg": 381,
       "gewaehlt": 4,
-      "entschieden": "2026-12-26T11:05:04+00:00"
+      "entschieden": "2026-12-26T11:05:04+00:00",
+      "entwurf": "2026-12-26-festung-rosenberg-kronach"
     }
   },
   "befehle_gesetzt": true,
