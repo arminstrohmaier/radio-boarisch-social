@@ -2004,7 +2004,13 @@
       "gesendet": "2026-12-26T11:38:40+00:00",
       "tg_foto": 383,
       "tg_msg": 384,
-      "entschieden": "2026-12-26T13:13:44+00:00"
+      "entschieden": "2026-12-26T13:13:44+00:00",
+      "kanaele": {
+        "instagram": {
+          "status": "laeuft",
+          "versuche": 1
+        }
+      }
     }
   },
   "themen": {
