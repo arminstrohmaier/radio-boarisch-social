@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760270,
+  "telegram_offset": 972760271,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -1987,7 +1987,7 @@
       }
     },
     "2026-12-26-festung-rosenberg-kronach": {
-      "status": "gesendet",
+      "status": "freigegeben",
       "key": "ec33c8a00f",
       "hash": "be778737b41d5a9779c6bf7fd4bca94e3c27559f",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-26-festung-rosenberg-kronach.json",
@@ -2003,7 +2003,8 @@
       "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · kultur · oberfranken · Aufbau diagonale",
       "gesendet": "2026-12-26T11:38:40+00:00",
       "tg_foto": 383,
-      "tg_msg": 384
+      "tg_msg": 384,
+      "entschieden": "2026-12-26T13:13:44+00:00"
     }
   },
   "themen": {
