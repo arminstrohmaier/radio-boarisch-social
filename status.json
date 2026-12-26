@@ -1987,7 +1987,7 @@
       }
     },
     "2026-12-26-festung-rosenberg-kronach": {
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "key": "ec33c8a00f",
       "hash": "be778737b41d5a9779c6bf7fd4bca94e3c27559f",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-26-festung-rosenberg-kronach.json",
