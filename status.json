@@ -5184,6 +5184,88 @@
       "gewaehlt": 4,
       "entschieden": "2026-12-25T09:45:21+00:00",
       "entwurf": "2026-12-25-kantorei-deggendorf"
+    },
+    "2026-12-26-themen": {
+      "status": "neu",
+      "key": "6cc562b6c5",
+      "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-26-themen.json",
+      "importiert": "2026-12-26T09:11:05+00:00",
+      "themen": [
+        {
+          "titel": "Neujahrsempfang von Ulm und Neu-Ulm im Edwin-Scharff-Haus – alle sind eingeladen",
+          "worum": "Am Neujahrstag, Freitag, 1. Januar 2027, laden die Städte Neu-Ulm und Ulm ab 15 Uhr alle Bürgerinnen und Bürger zum gemeinsamen Neujahrsempfang ins Edwin-Scharff-Haus in Neu-Ulm ein – eine Tradition seit 1985, im Wechsel auf beiden Seiten der Donau. Die Stadtkapelle Neu-Ulm spielt, verliehen wird der Preis für Wertschätzung und Zivilcourage. Eintritt frei, keine Anmeldung.",
+          "quelle": {
+            "name": "Stadt Neu-Ulm",
+            "url": "https://www.neu-ulm.de/aktuelles/aktuell-detail/article/neujahrsempfang-der-staedte-neu-ulm-und-ulm"
+          },
+          "ernst": false,
+          "region": "schwaben",
+          "ort": "Neu-Ulm",
+          "tipp": {
+            "datum": "2027-01-01"
+          }
+        },
+        {
+          "titel": "Spitzweg für einen Euro: Jugend-Samstag im Museum Georg Schäfer Schweinfurt",
+          "worum": "Jeden Samstag zahlen Jugendliche von 14 bis 18 Jahren im Museum Georg Schäfer in Schweinfurt nur 1 Euro Eintritt – für deutsche Malerei von der Romantik bis zum Impressionismus mit Menzel, Liebermann, Corinth, Caspar David Friedrichs „Abend an der Ostsee“ und der weltweit größten Spitzweg-Sammlung samt „Bücherwurm“.",
+          "quelle": {
+            "name": "Stadt Schweinfurt",
+            "url": "https://www.schweinfurt.de/kultur-freizeit/events?ev%5Bid%5D=259633"
+          },
+          "ernst": false,
+          "region": "unterfranken",
+          "ort": "Schweinfurt",
+          "tipp": {
+            "datum": "2027-01-02",
+            "bis": "2027-01-16"
+          }
+        },
+        {
+          "titel": "Kinderfasching der Babonia in der Josef-Stanglmeier-Halle Abensberg",
+          "worum": "Die Faschingsgesellschaft Babonia lädt am Samstag, 16. Januar 2027, um 14 Uhr zum Kinderfasching in die Josef-Stanglmeier-Halle in Abensberg, Münchener Straße 16. Einlass ab 13 Uhr.",
+          "quelle": {
+            "name": "Stadt Abensberg",
+            "url": "https://www.abensberg.de/kalender/kinderfasching-babonia-veranstaltung-17570"
+          },
+          "ernst": false,
+          "region": "niederbayern",
+          "ort": "Abensberg",
+          "tipp": {
+            "datum": "2027-01-16"
+          }
+        },
+        {
+          "titel": "Nie eingenommen: Winterführung über die Festung Rosenberg in Kronach",
+          "worum": "Auch im Winter führt der Tourismusbetrieb Kronach dienstags bis sonntags um 12.30 Uhr rund 75 Minuten über die Festung Rosenberg – vom frühbarocken Haupttor über Wälle und Bastionen bis zum mittelalterlichen Bergfried, mit Blick auf die Dreiflüssestadt. Erwachsene 11 Euro, Schüler 6 Euro, Familien 23 Euro; festes Schuhwerk empfohlen.",
+          "quelle": {
+            "name": "Stadt Kronach",
+            "url": "https://www.kronach.de/tourismus-kultur/veranstaltungen/index.html?ev%5Bid%5D=15818"
+          },
+          "ernst": false,
+          "region": "oberfranken",
+          "ort": "Kronach",
+          "tipp": {
+            "datum": "2026-12-29",
+            "bis": "2027-01-16"
+          }
+        },
+        {
+          "titel": "„7000 Jahre gratis“: Freier Eintritt im Internationalen Keramik-Museum Weiden",
+          "worum": "Zwischen Weihnachten und Silvester lädt der Freundeskreis „Die Keramischen“ zum eintrittsfreien Besuch im Internationalen Keramik-Museum in Weiden ein – noch am Dienstag, 29., und Mittwoch, 30. Dezember 2026, jeweils von 11 bis 17 Uhr.",
+          "quelle": {
+            "name": "Stadt Weiden in der Oberpfalz",
+            "url": "https://www.weiden.de/kultur/veranstaltungen/veranstaltungskalender/details/7000-jahre-gratis-eintrittsfreie-tage-2026-2"
+          },
+          "ernst": false,
+          "region": "oberpfalz",
+          "ort": "Weiden in der Oberpfalz",
+          "tipp": {
+            "datum": "2026-12-29",
+            "bis": "2026-12-30"
+          }
+        }
+      ],
+      "fehler": []
     }
   },
   "befehle_gesetzt": true,
