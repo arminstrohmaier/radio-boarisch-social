@@ -2040,7 +2040,13 @@
       "gesendet": "2026-12-27T10:38:24+00:00",
       "tg_foto": 389,
       "tg_msg": 390,
-      "entschieden": "2026-12-27T10:41:57+00:00"
+      "entschieden": "2026-12-27T10:41:57+00:00",
+      "kanaele": {
+        "instagram": {
+          "status": "laeuft",
+          "versuche": 1
+        }
+      }
     }
   },
   "themen": {
