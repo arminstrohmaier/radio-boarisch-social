@@ -2076,6 +2076,21 @@
       "gesendet": "2026-12-27T16:38:51+00:00",
       "tg_foto": 395,
       "tg_msg": 396
+    },
+    "2026-12-27-hosenknopf-2": {
+      "status": "neu",
+      "key": "1d3a277646",
+      "hash": "8a74fcb48c04f12900ddf09de904edd998012d3d",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-27-hosenknopf-2.json",
+      "importiert": "2026-12-27T19:38:59+00:00",
+      "bild": "08_text-unten.jpg",
+      "thema": "Augenzwinkernder Post nach den Feiertagen: Weihnachten überlebt, der Hosenknopf nicht",
+      "hinweise": [],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "zentral",
+        "farbwelt": "Honey yellow, sage green, rust orange, soft grey"
+      }
     }
   },
   "themen": {
@@ -5532,7 +5547,8 @@
       "id": "4c9a8c1a97",
       "text": "Mach das Bild noch al. Humoristischer. Mit einem zwinkern",
       "zeit": "2026-12-27T18:18:27+00:00",
-      "status": "offen"
+      "status": "erledigt",
+      "entwurf": "2026-12-27-hosenknopf-2"
     }
   ]
 }
