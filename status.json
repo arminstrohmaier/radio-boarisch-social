@@ -2021,6 +2021,21 @@
           "zeit": "2026-12-26T13:14:13+00:00"
         }
       }
+    },
+    "2026-12-27-live-stage-weiden": {
+      "status": "neu",
+      "key": "edb9e863ff",
+      "hash": "3579737f8c77e6af18903917f421d566a029d081",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-27-live-stage-weiden.json",
+      "importiert": "2026-12-27T10:38:18+00:00",
+      "bild": "04_text-mitte.jpg",
+      "thema": "Live Stage mit The Downlookers am 2. Januar 2027 im Parapluie Weiden",
+      "hinweise": [],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "mittel",
+        "farbwelt": "Amber, deep blue, brick red, black"
+      }
     }
   },
   "themen": {
@@ -5309,7 +5324,7 @@
       "entwurf": "2026-12-26-festung-rosenberg-kronach"
     },
     "2026-12-27-themen": {
-      "status": "gewaehlt",
+      "status": "erledigt",
       "key": "fb1bf0262d",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-27-themen.json",
       "importiert": "2026-12-27T09:10:56+00:00",
@@ -5375,7 +5390,8 @@
       "gesendet": "2026-12-27T09:10:58+00:00",
       "tg_msg": 387,
       "gewaehlt": 4,
-      "entschieden": "2026-12-27T10:33:01+00:00"
+      "entschieden": "2026-12-27T10:33:01+00:00",
+      "entwurf": "2026-12-27-live-stage-weiden"
     }
   },
   "befehle_gesetzt": true,
