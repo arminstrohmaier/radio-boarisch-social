@@ -2059,7 +2059,7 @@
       }
     },
     "2026-12-27-hosenknopf": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "8ee2646c9c",
       "hash": "26e3ab4907af5a15e0b547b1bfdcac96ff62827f",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-27-hosenknopf.json",
@@ -2071,7 +2071,11 @@
       "bild_ki": {
         "aufbau": "detail",
         "farbwelt": "Warm wood brown, cream, muted forest green, a touch of red"
-      }
+      },
+      "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · sender · oberbayern · Aufbau detail",
+      "gesendet": "2026-12-27T16:38:51+00:00",
+      "tg_foto": 395,
+      "tg_msg": 396
     }
   },
   "themen": {
