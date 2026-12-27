@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760272,
+  "telegram_offset": 972760273,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -2023,7 +2023,7 @@
       }
     },
     "2026-12-27-live-stage-weiden": {
-      "status": "gesendet",
+      "status": "freigegeben",
       "key": "edb9e863ff",
       "hash": "3579737f8c77e6af18903917f421d566a029d081",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-27-live-stage-weiden.json",
@@ -2039,7 +2039,8 @@
       "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · musik · oberpfalz · Aufbau mittel",
       "gesendet": "2026-12-27T10:38:24+00:00",
       "tg_foto": 389,
-      "tg_msg": 390
+      "tg_msg": 390,
+      "entschieden": "2026-12-27T10:41:57+00:00"
     }
   },
   "themen": {
