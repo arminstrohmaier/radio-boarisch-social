@@ -2023,7 +2023,7 @@
       }
     },
     "2026-12-27-live-stage-weiden": {
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "key": "edb9e863ff",
       "hash": "3579737f8c77e6af18903917f421d566a029d081",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-27-live-stage-weiden.json",
