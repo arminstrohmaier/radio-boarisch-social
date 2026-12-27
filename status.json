@@ -2057,6 +2057,21 @@
           "zeit": "2026-12-27T10:42:18+00:00"
         }
       }
+    },
+    "2026-12-27-hosenknopf": {
+      "status": "neu",
+      "key": "8ee2646c9c",
+      "hash": "26e3ab4907af5a15e0b547b1bfdcac96ff62827f",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-27-hosenknopf.json",
+      "importiert": "2026-12-27T16:38:44+00:00",
+      "bild": "06_text-rechts.jpg",
+      "thema": "Augenzwinkernder Post nach den Feiertagen: Weihnachten überlebt, der Hosenknopf nicht",
+      "hinweise": [],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "detail",
+        "farbwelt": "Warm wood brown, cream, muted forest green, a touch of red"
+      }
     }
   },
   "themen": {
@@ -5505,7 +5520,8 @@
       "id": "c10a958bb4",
       "text": "Pov: du hast Weihnachten überlebt, aber dein Hosenknopf nicht 😂",
       "zeit": "2026-12-27T16:02:44+00:00",
-      "status": "offen"
+      "status": "erledigt",
+      "entwurf": "2026-12-27-hosenknopf"
     }
   ]
 }
