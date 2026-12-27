@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-27-themen",
+ "themen": [
+  {
+   "titel": "Tritonus Brass aus Regensburg: Neujahrskonzert in der Josefskirche Weiden – Eintritt frei",
+   "worum": "Am Sonntag, 3. Januar 2027, um 16 Uhr spielt das Blechbläserensemble Tritonus Brass aus Regensburg in der Josefskirche Weiden ein Neujahrskonzert mit Werken von Bach, Hammerschmidt, Bruckner, Chris Hazel und Percy Grainger. Der Eintritt ist frei, um eine Spende wird gebeten.",
+   "quelle": {"name": "Stadt Weiden in der Oberpfalz", "url": "https://www.weiden.de/kultur/veranstaltungen/veranstaltungskalender/details/mit-festlichen-klaengen-ins-neue-jahr"},
+   "ernst": false,
+   "region": "oberpfalz",
+   "ort": "Weiden in der Oberpfalz",
+   "tipp": {"datum": "2027-01-03"}
+  },
+  {
+   "titel": "Was macht der Wald im Winter? Neue Jahreszeiten-Führung des Forstamts Landsberg",
+   "worum": "Das Forstamt der Stadt Landsberg am Lech startet eine neue Reihe mit Waldführungen für Erwachsene: Am Dienstag, 29. Dezember, um 13 Uhr geht es ab dem Parkplatz Lechpark Pössinger Au rund zwei Stunden lang um Überlebensstrategien von Tieren und Pflanzen im Winter, Holzeinschlag, Wild und Jagd. 13 Euro, Anmeldung über das Online-Formular der Stadt.",
+   "quelle": {"name": "Stadt Landsberg am Lech", "url": "https://www.landsberg.de/rathaus/aktuelles/pressemitteilungen/forstamt-der-stadt-landsberg-waldfuehrung-fuer-erwachsene-im-winter/"},
+   "ernst": false,
+   "region": "oberbayern",
+   "ort": "Landsberg am Lech",
+   "tipp": {"datum": "2026-12-29"}
+  },
+  {
+   "titel": "Faschingsauftakt in Abensberg: Inthronisationsball der Babonia",
+   "worum": "Die Faschingsgesellschaft Babonia Abensberg feiert am Samstag, 2. Januar 2027, ab 19 Uhr ihren Inthronisationsball in der Josef-Stanglmeier-Halle, Münchener Straße 16 – der Auftakt in die Faschingssaison.",
+   "quelle": {"name": "Stadt Abensberg", "url": "https://www.abensberg.de/kalender/inthronisationsball-der-babonia-veranstaltung-17139"},
+   "ernst": false,
+   "region": "niederbayern",
+   "ort": "Abensberg",
+   "tipp": {"datum": "2027-01-02"}
+  },
+  {
+   "titel": "The Downlookers bei der Live Stage im Parapluie Weiden: Rock und Blues zum Jahresstart",
+   "worum": "Die Weidener Band The Downlookers spielt am Samstag, 2. Januar 2027, um 19 Uhr (Einlass 17.30 Uhr) bei der Live Stage im Parapluie Songs von den Rolling Stones, den Beatles, CCR, Wolfgang Ambros, Seer und anderen. Eintritt frei, um eine Hutspende wird gebeten.",
+   "quelle": {"name": "Stadt Weiden in der Oberpfalz", "url": "https://www.weiden.de/kultur/veranstaltungen/veranstaltungskalender/details/live-stage"},
+   "ernst": false,
+   "region": "oberpfalz",
+   "ort": "Weiden in der Oberpfalz",
+   "tipp": {"datum": "2027-01-02"}
+  }
+ ]
+}
