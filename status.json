@@ -2078,7 +2078,7 @@
       "tg_msg": 396
     },
     "2026-12-27-hosenknopf-2": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "1d3a277646",
       "hash": "8a74fcb48c04f12900ddf09de904edd998012d3d",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-27-hosenknopf-2.json",
@@ -2090,7 +2090,11 @@
       "bild_ki": {
         "aufbau": "zentral",
         "farbwelt": "Honey yellow, sage green, rust orange, soft grey"
-      }
+      },
+      "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · sender · oberbayern · Aufbau zentral",
+      "gesendet": "2026-12-27T19:39:06+00:00",
+      "tg_foto": 399,
+      "tg_msg": 400
     }
   },
   "themen": {
