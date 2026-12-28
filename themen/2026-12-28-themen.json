@@ -1,0 +1,49 @@
+{
+ "id": "2026-12-28-themen",
+ "themen": [
+  {
+   "titel": "„Let the Bright Seraphim“: Barocke Trompetenklänge in der Thomaskirche Altensittenbach",
+   "worum": "Am Dienstag, 5. Januar 2027, um 19 Uhr spielen Xaver Maria Himpsl (Trompete, Unterbiberger Hofmusik), Elisabeth Daiker (Sopran) und Andreas Wimmer (Orgel) in der Thomaskirche Altensittenbach bei Hersbruck Werke von Händel, Bach, Telemann und Galuppi, dazu Überraschungen aus Film, Musical und brasilianischem Choro. Karten zu 12 Euro nur an der Abendkasse.",
+   "quelle": {"name": "Stadt Hersbruck", "url": "https://www.hersbruck.de/tourismus/veranstaltungen/veranstaltungen/veranstaltung/konzert-let-the-bright-seraphim/2027-01-05?cHash=7ce0fac71c2a0b5cbe297563306ccf8a"},
+   "ernst": false,
+   "region": "mittelfranken",
+   "ort": "Hersbruck",
+   "tipp": {"datum": "2027-01-05"}
+  },
+  {
+   "titel": "Neujahrs-Runde an der Isar: Gemeinsame Wanderung der Caritas in Landau",
+   "worum": "Der Kreis-Caritasverband Landau a. d. Isar lädt Erwachsene am Samstag, 9. Januar 2027, von 14 bis 16 Uhr zu einer Neujahrs-Runde an der Isar ein; Treffpunkt ist der Volksfestplatz an der Harburger Straße. Danach geht es zum Kaffeetrinken. Mitbringen: gute Schuhe und Taschengeld.",
+   "quelle": {"name": "Stadt Landau a. d. Isar", "url": "https://www.landau-isar.de/bankettprofi/wanderung-neujahrs-runde-an-der-isar/"},
+   "ernst": false,
+   "region": "niederbayern",
+   "ort": "Landau a. d. Isar",
+   "tipp": {"datum": "2027-01-09"}
+  },
+  {
+   "titel": "Preisträger spielen auf: Neujahrskonzert der Musikschule Wertingen im Schloss",
+   "worum": "Beim Neujahrskonzert der Musikschule Wertingen am Sonntag, 17. Januar 2027, um 17 Uhr im Festsaal von Schloss und Rathaus Wertingen tragen erfolgreiche Teilnehmerinnen und Teilnehmer des „Wertinger Musikpreises“ Ausschnitte aus ihrem Wettbewerbsprogramm vor – Klassik, Romantik und moderne Stücke, gespielt von Musikerinnen und Musikern aller Altersgruppen. Eintritt frei.",
+   "quelle": {"name": "Stadt Wertingen", "url": "https://www.wertingen.de/events/musikschule-wertingen-neujahrskonzert-3/"},
+   "ernst": false,
+   "region": "schwaben",
+   "ort": "Wertingen",
+   "tipp": {"datum": "2027-01-17"}
+  },
+  {
+   "titel": "Fränkischer Brauch zum Dreikönigstag: „Stärke antrinken“ beim ASV Pegnitz",
+   "worum": "Am Dreikönigstag, Mittwoch, 6. Januar 2027, lädt der ASV Pegnitz ab 10 Uhr ins ASV-Sportheim an der Stadionstraße 6 zum „Stärke antrinken“ ein. Eintritt frei.",
+   "quelle": {"name": "Stadt Pegnitz", "url": "https://www.pegnitz.de/aktuelles/veranstaltungskalender/2027/staerke-antrinken.html"},
+   "ernst": false,
+   "region": "oberfranken",
+   "ort": "Pegnitz",
+   "tipp": {"datum": "2027-01-06"}
+  },
+  {
+   "titel": "„Ísland abstrakt“: Fotoausstellung im Stadthaus Hersbruck als Hommage an einen isländischen Dichter",
+   "worum": "Im Stadthaus Hersbruck zeigt der in Unterachtel geborene Fotograf Richard Nürnberger bis 12. März 2027 abstrakte Island-Fotografien als Hommage an den Schriftsteller Þórbergur Þórðarson, ergänzt um Zitate aus dessen Buch „Die Steine sprechen“. Geöffnet Montag bis Donnerstag 8 bis 18 Uhr, Freitag 8 bis 15 Uhr.",
+   "quelle": {"name": "Stadt Hersbruck", "url": "https://www.hersbruck.de/tourismus/veranstaltungen/veranstaltungen/veranstaltung/ausstellung-im-stadthaus-island-abstrakt-eine-hommage"},
+   "ernst": false,
+   "region": "mittelfranken",
+   "ort": "Hersbruck"
+  }
+ ]
+}
