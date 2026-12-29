@@ -5453,7 +5453,7 @@
       "entwurf": "2026-12-27-live-stage-weiden"
     },
     "2026-12-28-themen": {
-      "status": "gesendet",
+      "status": "ersetzt",
       "key": "5167f23f45",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-28-themen.json",
       "importiert": "2026-12-28T09:12:37+00:00",
@@ -5528,10 +5528,12 @@
       ],
       "fehler": [],
       "gesendet": "2026-12-28T09:12:39+00:00",
-      "tg_msg": 401
+      "tg_msg": 401,
+      "entschieden": "2026-12-29T09:12:36+00:00",
+      "ersetzt_durch": "2026-12-29-themen"
     },
     "2026-12-29-themen": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "7074fa3b88",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-29-themen.json",
       "importiert": "2026-12-29T09:12:35+00:00",
@@ -5607,7 +5609,9 @@
           }
         }
       ],
-      "fehler": []
+      "fehler": [],
+      "gesendet": "2026-12-29T09:12:37+00:00",
+      "tg_msg": 402
     }
   },
   "befehle_gesetzt": true,
