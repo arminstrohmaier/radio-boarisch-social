@@ -5529,6 +5529,85 @@
       "fehler": [],
       "gesendet": "2026-12-28T09:12:39+00:00",
       "tg_msg": 401
+    },
+    "2026-12-29-themen": {
+      "status": "neu",
+      "key": "7074fa3b88",
+      "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-29-themen.json",
+      "importiert": "2026-12-29T09:12:35+00:00",
+      "themen": [
+        {
+          "titel": "41. Vilshofener Neujahrskonzert: Kammerphilharmonie, Jazzband-Jubiläum und eine Hymne zum Stadtjubiläum",
+          "worum": "Am Freitag, 1. Januar 2027, um 20 Uhr (Einlass ab 19 Uhr) spielt die Ungarische Kammerphilharmonie unter Antal Barnás mit den Solisten Katerina Beranova und Claus Durstewitz im Gymnasium Vilshofen, Prof.-Scharrer-Straße 19. Die Jeremias Flickschuster Jazzband feiert ihr 60-jähriges Bestehen, und der Unterstufenchor des Gymnasiums singt die eigens zum Stadtjubiläum „1250 Jahre Vilshofen“ komponierte „Hymne an Vilshofen“. Eintritt 20 bis 40 Euro.",
+          "quelle": {
+            "name": "Stadt Vilshofen an der Donau",
+            "url": "https://www.vilshofen.de/freizeit-geniessen/was-ist-los-in-vilshofen/veranstaltungskalender/veranstaltung/41-vilshofener-neujahrskonzert"
+          },
+          "ernst": false,
+          "region": "niederbayern",
+          "ort": "Vilshofen an der Donau",
+          "tipp": {
+            "datum": "2027-01-01"
+          }
+        },
+        {
+          "titel": "Neujahrskonzert der Stadtkapelle Freilassing in der Berufsschule",
+          "worum": "Die Stadtkapelle Freilassing lädt am Samstag, 2. Januar 2027, um 20 Uhr zu ihrem Neujahrskonzert in die Berufsschule Freilassing ein.",
+          "quelle": {
+            "name": "Stadt Freilassing",
+            "url": "https://www.freilassing.de/veranstaltung/neujahrskonzert-stadtkapelle-freilassing/"
+          },
+          "ernst": false,
+          "region": "oberbayern",
+          "ort": "Freilassing",
+          "tipp": {
+            "datum": "2027-01-02"
+          }
+        },
+        {
+          "titel": "Märchenerzählerin und Flügel zu vier Händen: Familienkonzert „Nussknacker und Mausekönig“ in Aichach",
+          "worum": "Am Sonntag, 3. Januar 2027, von 16 bis 17 Uhr erzählt Karla Andrä in der Grundschule Nord in Aichach E. T. A. Hoffmanns Märchen, dazu spielen Stephanie Knauer und Sabine Süß vierhändig Musik von Carl Reinecke und Tschaikowsky. Anlass ist auch Hoffmanns 250. Geburtstag am 24. Januar. Karten 20 Euro, Kinder bis 14 Jahre frei; Vorverkauf in der Stadt-Info am Stadtplatz 37.",
+          "quelle": {
+            "name": "Stadt Aichach",
+            "url": "https://www.aichach.de/Startseite/Familienkonzert-Nussknacker-und-Mausek%C3%B6nig.php?object=tx,2653.7&ModID=11&FID=2653.3292.1&NavID=2653.1"
+          },
+          "ernst": false,
+          "region": "schwaben",
+          "ort": "Aichach",
+          "tipp": {
+            "datum": "2027-01-03"
+          }
+        },
+        {
+          "titel": "Kostenloses Seniorenkino in der Alten Kirche Pleinting",
+          "worum": "Die Stadt Vilshofen an der Donau und die Pfarr-Caritas Vilshofen zeigen am Montag, 4. Januar 2027, von 14.30 bis 16 Uhr in der Alten Kirche Pleinting (Hauptstraße 34) einen Film für Seniorinnen und Senioren. Eintritt frei.",
+          "quelle": {
+            "name": "Stadt Vilshofen an der Donau",
+            "url": "https://www.vilshofen.de/freizeit-geniessen/was-ist-los-in-vilshofen/veranstaltungskalender/veranstaltung/seniorenkino-alte-kirche"
+          },
+          "ernst": false,
+          "region": "niederbayern",
+          "ort": "Vilshofen an der Donau",
+          "tipp": {
+            "datum": "2027-01-04"
+          }
+        },
+        {
+          "titel": "Neujahrskonzert mit der Stadtkapelle Kulmbach in der Frankenhalle Naila",
+          "worum": "Am Donnerstag, 7. Januar 2027, um 19.30 Uhr spielt die Stadtkapelle Kulmbach unter Dirigent Thomas Besand in der Frankenhalle Naila; Solisten sind Elke Höhn, Wolfgang Diehm und Werner Kurzhals, die Moderation übernimmt Simon Moritz. Karten im Vorverkauf in der Tourist-Information Naila für 7 Euro (Schüler und Studenten 3,50 Euro), an der Abendkasse 9 bzw. 4,50 Euro.",
+          "quelle": {
+            "name": "Stadt Naila",
+            "url": "https://www.naila.de/detail/id=675ae7c73fcbef0c4a05a385"
+          },
+          "ernst": false,
+          "region": "oberfranken",
+          "ort": "Naila",
+          "tipp": {
+            "datum": "2027-01-07"
+          }
+        }
+      ],
+      "fehler": []
     }
   },
   "befehle_gesetzt": true,
