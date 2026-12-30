@@ -2097,7 +2097,7 @@
       "tg_msg": 400
     },
     "2026-12-30-rauhnacht-burglengenfeld": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "1956f68ab3",
       "hash": "b8ddad129a3988f5fc262097201115e2defbda8c",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-30-rauhnacht-burglengenfeld.json",
@@ -2109,7 +2109,11 @@
       "bild_ki": {
         "aufbau": "gegenlicht",
         "farbwelt": "Deep indigo, lantern gold, stone grey, soft black"
-      }
+      },
+      "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · brauchtum · oberpfalz · Aufbau gegenlicht",
+      "gesendet": "2026-12-30T11:39:04+00:00",
+      "tg_foto": 405,
+      "tg_msg": 406
     }
   },
   "themen": {
