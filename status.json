@@ -2097,7 +2097,7 @@
       "tg_msg": 400
     },
     "2026-12-30-rauhnacht-burglengenfeld": {
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "key": "1956f68ab3",
       "hash": "b8ddad129a3988f5fc262097201115e2defbda8c",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-30-rauhnacht-burglengenfeld.json",
