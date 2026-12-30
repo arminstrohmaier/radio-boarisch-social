@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-30-themen",
+ "themen": [
+  {
+   "titel": "„Rauhnächte in der Oberpfalz“: Erlebnisführung mit Schauspielszenen in Burglengenfeld",
+   "worum": "Am Dienstag, 5. Januar 2027, um 18 Uhr startet am Portal der Vituskirche in Burglengenfeld die Erlebnisführung „Rauhnächte in der Oberpfalz“: alte Geschichten über Rauhnachtbräuche und Gestalten wie die „Bluadige Luzier“ oder die „druckat Drud“, erzählt und in Schauspielszenen dargestellt. Teilnahme 12 Euro, Anmeldung über die vhs im Landkreis Schwandorf (09471 30 22 333); nicht für Kinder unter 14 Jahren.",
+   "quelle": {"name": "Stadt Burglengenfeld", "url": "https://www.burglengenfeld.de/freizeit-tourismus/kunst-und-kultur/veranstaltungen/veranstaltung/stadtfuehrung-rauhnachtfuehrung-1-1/2027-01-05?cHash=7ce0fac71c2a0b5cbe297563306ccf8a"},
+   "ernst": false,
+   "region": "oberpfalz",
+   "ort": "Burglengenfeld",
+   "tipp": {"datum": "2027-01-05"}
+  },
+  {
+   "titel": "Phantastische Kunst aus zehn Ländern: Biennale im Alten Rathaus Viechtach, Sonderöffnung bei freiem Eintritt",
+   "worum": "Im Alten Rathaus Viechtach (Stadtplatz 1) zeigt die internationale Künstlergruppe Libellule bis 4. April 2027 ihre Kollektion „Bouquet“ zum 20-jährigen Bestehen – die 9. Biennale der Phantastischen Kunst. Geöffnet zu den Zeiten der Tourist-Info; Eintritt 2,60 Euro, für Viechtacher und Urlaubsgäste der Region frei. Bei der Sonderöffnung am Samstag, 16. Januar 2027, von 14 bis 16 Uhr ist der Eintritt für alle frei.",
+   "quelle": {"name": "Viechtacher Land", "url": "https://www.viechtacher-land.de/veranstaltungen/mehr/ausstellung-libelulle-20-jahre-bouquet-9-biennale-der-phantastischen-kunst-am-30-12-2026"},
+   "ernst": false,
+   "region": "niederbayern",
+   "ort": "Viechtach",
+   "tipp": {"datum": "2027-01-16"}
+  },
+  {
+   "titel": "Spinnrad statt Smartphone: Die Hersbrucker Spinnstube im Deutschen Hirtenmuseum",
+   "worum": "Am Sonntag, 3. Januar 2027, von 11 bis 16 Uhr lebt im Deutschen Hirtenmuseum Hersbruck (Eisenhüttlein 7) ein alter Winterbrauch wieder auf: In der Spinnstube spinnen Frauen mit Handspindel und Spinnrad aus gewaschener Rohwolle Garn und erzählen dabei Anekdoten – so wie sich früher Mädchen und unverheiratete Frauen bis Lichtmess in Spinn-, Licht- oder Rockenstuben trafen.",
+   "quelle": {"name": "Stadt Hersbruck", "url": "https://www.hersbruck.de/tourismus/veranstaltungen/veranstaltungen/veranstaltung/die-hersbrucker-spinnstube-1-15/2027-01-03?cHash=92525a1c137458c5d002e904d949983a"},
+   "ernst": false,
+   "region": "mittelfranken",
+   "ort": "Hersbruck",
+   "tipp": {"datum": "2027-01-03"}
+  },
+  {
+   "titel": "„Resonanzen“: Malerei, Druckgrafik und Objekte der Münchener Secession in Pfarrkirchen – letzte Tage",
+   "worum": "Im Hans-Reiffenstuel-Haus in Pfarrkirchen (St.-Rémy-Platz 1) ist die Ausstellung „Resonanzen – Malerei, Druckgrafik, Objekte“ der Münchener Secession noch bis Mittwoch, 6. Januar 2027, zu sehen; geöffnet Donnerstag bis Sonntag und an Feiertagen von 15 bis 18 Uhr. Eintritt frei.",
+   "quelle": {"name": "Stadt Pfarrkirchen", "url": "https://www.pfarrkirchen.de/aktuelles/veranstaltungen/resonanzen-malerei-druckgrafik-objekte_918"},
+   "ernst": false,
+   "region": "niederbayern",
+   "ort": "Pfarrkirchen",
+   "tipp": {"datum": "2027-01-01", "bis": "2027-01-06"}
+  }
+ ]
+}
