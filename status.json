@@ -2095,6 +2095,21 @@
       "gesendet": "2026-12-27T19:39:06+00:00",
       "tg_foto": 399,
       "tg_msg": 400
+    },
+    "2026-12-30-rauhnacht-burglengenfeld": {
+      "status": "neu",
+      "key": "1956f68ab3",
+      "hash": "b8ddad129a3988f5fc262097201115e2defbda8c",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-30-rauhnacht-burglengenfeld.json",
+      "importiert": "2026-12-30T11:38:51+00:00",
+      "bild": "02_text-links.jpg",
+      "thema": "Erlebnisführung „Rauhnächte in der Oberpfalz“ am 5. Januar 2027 in Burglengenfeld",
+      "hinweise": [],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "gegenlicht",
+        "farbwelt": "Deep indigo, lantern gold, stone grey, soft black"
+      }
     }
   },
   "themen": {
@@ -5616,7 +5631,7 @@
       "ersetzt_durch": "2026-12-30-themen"
     },
     "2026-12-30-themen": {
-      "status": "gewaehlt",
+      "status": "erledigt",
       "key": "c60309831f",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-30-themen.json",
       "importiert": "2026-12-30T09:11:31+00:00",
@@ -5683,7 +5698,8 @@
       "gesendet": "2026-12-30T09:11:33+00:00",
       "tg_msg": 403,
       "gewaehlt": 1,
-      "entschieden": "2026-12-30T10:47:03+00:00"
+      "entschieden": "2026-12-30T10:47:03+00:00",
+      "entwurf": "2026-12-30-rauhnacht-burglengenfeld"
     }
   },
   "befehle_gesetzt": true,
