@@ -5721,6 +5721,72 @@
       "gewaehlt": 1,
       "entschieden": "2026-12-30T10:47:03+00:00",
       "entwurf": "2026-12-30-rauhnacht-burglengenfeld"
+    },
+    "2026-12-31-themen": {
+      "status": "neu",
+      "key": "1d5c625007",
+      "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-31-themen.json",
+      "importiert": "2026-12-31T09:13:57+00:00",
+      "themen": [
+        {
+          "titel": "„Drei Facetten – eine Leidenschaft“: Dreikönigskonzert mit Blasorchester, Tenor und Tanz in Königsbrunn",
+          "worum": "Am Dreikönigstag, Mittwoch, 6. Januar 2027, um 18 Uhr spielt das Blasorchester Königsbrunn unter Wasyl Zakopets in der Willi-Oppenländer-Halle (Karwendelstraße 14); dazu singt der Augsburger Tenor Benedikt Linus Bader, und die Tänzerinnen und Tänzer des TSC Dancepoint Königsbrunn tanzen – von Tango und Walzer über Italo-Pop bis zu klassischen Konzertwerken. Karten zu 25, 22 und 19 Euro im Kulturbüro (Marktplatz 9), in der Stadtbücherei und über Reservix.",
+          "quelle": {
+            "name": "Stadt Königsbrunn",
+            "url": "https://www.koenigsbrunn.de/veranstaltungen/veranstaltung/dreikoenigskonzert-2027/2027-01-06?cHash=1e7f0d75f42ec912c1e2a8b4fa62a96a"
+          },
+          "ernst": false,
+          "region": "schwaben",
+          "ort": "Königsbrunn",
+          "tipp": {
+            "datum": "2027-01-06"
+          }
+        },
+        {
+          "titel": "Mit der Laterne durch die Altstadt: Nachtwächterführung „Lichter, Schatten und Legenden“ in Dachau",
+          "worum": "Am Mittwoch, 6. Januar 2027, um 20 Uhr führt der Dachauer Nachtwächter auf seinem Rundgang „im Jahr 1790“ im Laternenschein durch die Altstadt – mit Geschichten, Legenden und Schicksalen vergangener Zeiten und Winkeln, die tagsüber oft unbeachtet bleiben. Geeignet für Erwachsene und Kinder ab 12 Jahren; Buchung über dachauer-stadtgefluester.de.",
+          "quelle": {
+            "name": "Stadt Dachau",
+            "url": "https://www.dachau.de/veranstaltungen/nachtwaechterfuehrung-lichter-schatten-und-legenden-mit-dem-dachauer-nachtwaechter-unterwegs-2027-01-06/"
+          },
+          "ernst": false,
+          "region": "oberbayern",
+          "ort": "Dachau",
+          "tipp": {
+            "datum": "2027-01-06"
+          }
+        },
+        {
+          "titel": "Filzhut und Strohborte: Sonntagsführung im Deutschen Hutmuseum Lindenberg",
+          "worum": "Am Sonntag, 3. Januar 2027, um 15 Uhr führt das Deutsche Hutmuseum in Lindenberg im Allgäu (Museumsplatz 1) durch die Geschichte der Hutstadt: wie ein Filzhut und ein Hut aus Strohborten entstehen und durch 300 Jahre Hutmode. Drei bis 20 Teilnehmende; Anmeldung beim Museum unter 08381 92843-20 oder online.",
+          "quelle": {
+            "name": "Kultur und Tourismus Lindenberg",
+            "url": "https://lindenberg.tramino.de/kultur-freizeit/veranstaltungen/details/2319454.html"
+          },
+          "ernst": false,
+          "region": "schwaben",
+          "ort": "Lindenberg im Allgäu",
+          "tipp": {
+            "datum": "2027-01-03"
+          }
+        },
+        {
+          "titel": "Letzte Tage für „Playtime“: Das Spiel in der Kunst – mit kostenlosem Mitmachmuseum in Schweinfurt",
+          "worum": "Nur noch bis 10. Januar 2027 zeigt das Museum Georg Schäfer in Schweinfurt (Brückenstraße 20) über 70 Werke des 19. Jahrhunderts zum Thema Spiel – von Purzelbaum, Kegeln und Dorfkirchweih bis zu Spielsucht und Kinderarbeit. Eintritt 10 Euro, ermäßigt 8 Euro. Kostenlos ist das Mitmachmuseum in vier Räumen im ersten Stock: historisches Spielzeug entdecken, Spiele aus verschiedenen Jahrzehnten ausprobieren, Knalltüten, Papierflieger oder Hampelmänner basteln.",
+          "quelle": {
+            "name": "Stadt Schweinfurt",
+            "url": "https://www.schweinfurt.de/kultur-freizeit/events?ev%5Bid%5D=261777"
+          },
+          "ernst": false,
+          "region": "unterfranken",
+          "ort": "Schweinfurt",
+          "tipp": {
+            "datum": "2027-01-02",
+            "bis": "2027-01-10"
+          }
+        }
+      ],
+      "fehler": []
     }
   },
   "befehle_gesetzt": true,
