@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760277,
+  "telegram_offset": 972760278,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -2133,7 +2133,7 @@
       }
     },
     "2026-12-31-wochenend-tipps": {
-      "status": "gesendet",
+      "status": "freigegeben",
       "key": "0ba167863f",
       "hash": "b71352bae3435f97f38f004712cf3ebb83dceb52",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-31-wochenend-tipps.json",
@@ -2149,7 +2149,8 @@
       "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · veranstaltung · bayern · Aufbau weite",
       "gesendet": "2026-12-31T10:24:57+00:00",
       "tg_foto": 410,
-      "tg_msg": 411
+      "tg_msg": 411,
+      "entschieden": "2026-12-31T10:25:34+00:00"
     }
   },
   "themen": {
