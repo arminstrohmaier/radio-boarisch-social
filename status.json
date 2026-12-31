@@ -2131,6 +2131,21 @@
           "zeit": "2026-12-30T12:28:24+00:00"
         }
       }
+    },
+    "2026-12-31-wochenend-tipps": {
+      "status": "neu",
+      "key": "0ba167863f",
+      "hash": "b71352bae3435f97f38f004712cf3ebb83dceb52",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2026-12-31-wochenend-tipps.json",
+      "importiert": "2026-12-31T10:24:50+00:00",
+      "bild": "05_text-oben.jpg",
+      "thema": "Wochenend-Tipps für Bayern, 1. bis 3. Januar 2027",
+      "hinweise": [],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "weite",
+        "farbwelt": "Twilight blue, warm window yellow, pastel facade pink, snow white"
+      }
     }
   },
   "themen": {
