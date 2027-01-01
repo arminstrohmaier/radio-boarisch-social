@@ -5825,6 +5825,73 @@
       "fehler": [],
       "gesendet": "2026-12-31T09:13:59+00:00",
       "tg_msg": 409
+    },
+    "2027-01-01-themen": {
+      "status": "neu",
+      "key": "60edfcbc4c",
+      "herkunft": "claude/fervent-knuth-cflq9j:themen/2027-01-01-themen.json",
+      "importiert": "2027-01-01T09:11:41+00:00",
+      "themen": [
+        {
+          "titel": "Tierfiguren aus Ton: Kinder-Künstlerführung mit Lothar Blitz im Handwerksmuseum Deggendorf",
+          "worum": "Am Sonntag, 10. Januar 2027, ab 13.30 Uhr führt der Künstler Lothar Blitz im Handwerksmuseum Deggendorf (Maria-Ward-Platz 1) Kinder durch seine Ausstellung „Lyrische Signaturen in Keramik“; danach modellieren die Teilnehmenden unter seiner Anleitung eine eigene Tierfigur aus Ton, die später gebrannt wird. 10 Euro; Anmeldung unter 0991 2960-5299 oder museen@deggendorf.de.",
+          "quelle": {
+            "name": "Stadt Deggendorf",
+            "url": "https://www.deggendorf.de/veranstaltungen/event/kinder-kuenstlerfuehrung-und-modellieren-mit-lothar-blitz-januar-2027"
+          },
+          "ernst": false,
+          "region": "niederbayern",
+          "ort": "Deggendorf",
+          "tipp": {
+            "datum": "2027-01-10"
+          }
+        },
+        {
+          "titel": "50 Jahre Fasching in Königsbrunn: Ausstellung zum Jubiläum des CCK Fantasia",
+          "worum": "Zum 50-jährigen Bestehen des Faschingsvereins CCK Fantasia zeigt das Kulturbüro Königsbrunn im Bürgerservicezentrum (Marktstraße 3a) Erinnerungsstücke, historische Fotografien und Kostüme aus fünf Jahrzehnten Vereinsgeschichte. Vernissage am Mittwoch, 13. Januar 2027, um 19 Uhr; die Ausstellung läuft vom 14. Januar bis 9. Februar 2027. Eintritt frei.",
+          "quelle": {
+            "name": "Stadt Königsbrunn",
+            "url": "https://www.koenigsbrunn.de/veranstaltungen/veranstaltung/vernissage-zur-ausstellung-50-jahre-cck-fantasia/2027-01-13?cHash=db4188a4c718833ef27208ec81e6c654"
+          },
+          "ernst": false,
+          "region": "schwaben",
+          "ort": "Königsbrunn",
+          "tipp": {
+            "datum": "2027-01-13",
+            "bis": "2027-02-09"
+          }
+        },
+        {
+          "titel": "Die eigene Wahrnehmung erforschen: Führung durch die neue Jahresausstellung „SINNE“ im Bezirksmuseum Dachau",
+          "worum": "Das Bezirksmuseum Dachau lädt am Mittwoch, 6. Januar 2027, um 14 Uhr zu einer Führung durch seine neue Jahresausstellung „SINNE – Zur Kulturgeschichte unserer Wahrnehmung“ mit interaktiven Stationen und Objekten rund um die Welt der Sinne. Führung 4 Euro zuzüglich Eintritt; Anmeldung unter 08131 5675-13 oder verwaltung@dachauer-galerien-museen.de.",
+          "quelle": {
+            "name": "Stadt Dachau",
+            "url": "https://www.dachau.de/veranstaltungen/fuehrung-durch-die-ausstellung-sinne-zur-kulturgeschichte-unserer-wahrnehmung-2027-01-06/"
+          },
+          "ernst": false,
+          "region": "oberbayern",
+          "ort": "Dachau",
+          "tipp": {
+            "datum": "2027-01-06"
+          }
+        },
+        {
+          "titel": "Kolpingbühne Oberviechtach spielt „Kampf der Mächte“ im Emil-Kemmer-Haus",
+          "worum": "Die Theatergruppe der Kolpingfamilie Oberviechtach zeigt ihr Stück „Kampf der Mächte“ im Emil-Kemmer-Haus, unter anderem am Sonntag, 3. Januar 2027, um 16 Uhr und am Montag, 4. Januar 2027, um 19 Uhr. Kontakt laut Stadt: Theatergruppe der Kolpingfamilie, 09671 91589.",
+          "quelle": {
+            "name": "Stadt Oberviechtach",
+            "url": "https://www.oberviechtach.de/index.php?object=tx,3638.82.1&ModID=11&FID=3638.17377.1"
+          },
+          "ernst": false,
+          "region": "oberpfalz",
+          "ort": "Oberviechtach",
+          "tipp": {
+            "datum": "2027-01-03",
+            "bis": "2027-01-04"
+          }
+        }
+      ],
+      "fehler": []
     }
   },
   "befehle_gesetzt": true,
