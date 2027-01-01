@@ -5759,7 +5759,7 @@
       "entwurf": "2026-12-30-rauhnacht-burglengenfeld"
     },
     "2026-12-31-themen": {
-      "status": "gesendet",
+      "status": "ersetzt",
       "key": "1d5c625007",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2026-12-31-themen.json",
       "importiert": "2026-12-31T09:13:57+00:00",
@@ -5824,10 +5824,12 @@
       ],
       "fehler": [],
       "gesendet": "2026-12-31T09:13:59+00:00",
-      "tg_msg": 409
+      "tg_msg": 409,
+      "entschieden": "2027-01-01T09:11:43+00:00",
+      "ersetzt_durch": "2027-01-01-themen"
     },
     "2027-01-01-themen": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "60edfcbc4c",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2027-01-01-themen.json",
       "importiert": "2027-01-01T09:11:41+00:00",
@@ -5891,7 +5893,9 @@
           }
         }
       ],
-      "fehler": []
+      "fehler": [],
+      "gesendet": "2027-01-01T09:11:44+00:00",
+      "tg_msg": 414
     }
   },
   "befehle_gesetzt": true,
