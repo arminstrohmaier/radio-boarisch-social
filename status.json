@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760279,
+  "telegram_offset": 972760280,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -5899,7 +5899,7 @@
       "entschieden": "2027-01-01T19:19:59+00:00"
     },
     "2027-01-02-themen": {
-      "status": "gesendet",
+      "status": "gewaehlt",
       "key": "0c549b9c7d",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2027-01-02-themen.json",
       "importiert": "2027-01-02T09:12:26+00:00",
@@ -5964,7 +5964,9 @@
       ],
       "fehler": [],
       "gesendet": "2027-01-02T09:12:28+00:00",
-      "tg_msg": 416
+      "tg_msg": 416,
+      "gewaehlt": 1,
+      "entschieden": "2027-01-02T13:36:07+00:00"
     }
   },
   "befehle_gesetzt": true,
