@@ -5899,7 +5899,7 @@
       "entschieden": "2027-01-01T19:19:59+00:00"
     },
     "2027-01-02-themen": {
-      "status": "neu",
+      "status": "gesendet",
       "key": "0c549b9c7d",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2027-01-02-themen.json",
       "importiert": "2027-01-02T09:12:26+00:00",
@@ -5962,7 +5962,9 @@
           }
         }
       ],
-      "fehler": []
+      "fehler": [],
+      "gesendet": "2027-01-02T09:12:28+00:00",
+      "tg_msg": 416
     }
   },
   "befehle_gesetzt": true,
