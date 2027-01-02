@@ -2186,7 +2186,13 @@
       "gesendet": "2027-01-02T13:38:55+00:00",
       "tg_foto": 418,
       "tg_msg": 419,
-      "entschieden": "2027-01-02T16:05:59+00:00"
+      "entschieden": "2027-01-02T16:05:59+00:00",
+      "kanaele": {
+        "instagram": {
+          "status": "laeuft",
+          "versuche": 1
+        }
+      }
     }
   },
   "themen": {
