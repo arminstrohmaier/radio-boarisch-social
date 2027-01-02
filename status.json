@@ -2189,8 +2189,11 @@
       "entschieden": "2027-01-02T16:05:59+00:00",
       "kanaele": {
         "instagram": {
-          "status": "laeuft",
-          "versuche": 1
+          "status": "ok",
+          "versuche": 1,
+          "id": "18023246360968218",
+          "link": "https://www.instagram.com/p/DhsxElIpOXv/",
+          "zeit": "2027-01-02T16:06:14+00:00"
         }
       }
     }
