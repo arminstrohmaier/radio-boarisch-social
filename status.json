@@ -2169,7 +2169,7 @@
       }
     },
     "2027-01-02-bergfeuer-pottenstein": {
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "key": "e4ebb77082",
       "hash": "bb5b5f8456238969f89b0ce4ffdcda414e08d6cb",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2027-01-02-bergfeuer-pottenstein.json",
