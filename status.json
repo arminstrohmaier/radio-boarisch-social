@@ -2167,6 +2167,21 @@
           "zeit": "2026-12-31T10:25:58+00:00"
         }
       }
+    },
+    "2027-01-02-bergfeuer-pottenstein": {
+      "status": "neu",
+      "key": "e4ebb77082",
+      "hash": "bb5b5f8456238969f89b0ce4ffdcda414e08d6cb",
+      "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2027-01-02-bergfeuer-pottenstein.json",
+      "importiert": "2027-01-02T13:38:48+00:00",
+      "bild": "10_text-mitte.jpg",
+      "thema": "Bergfeuer und Lichterprozession zum Dreikönigstag am 6. Januar 2027 in Pottenstein",
+      "hinweise": [],
+      "fehler": [],
+      "bild_ki": {
+        "aufbau": "untersicht",
+        "farbwelt": "Deep blue, ember orange, pale limestone grey, dark pine green"
+      }
     }
   },
   "themen": {
@@ -5899,7 +5914,7 @@
       "entschieden": "2027-01-01T19:19:59+00:00"
     },
     "2027-01-02-themen": {
-      "status": "gewaehlt",
+      "status": "erledigt",
       "key": "0c549b9c7d",
       "herkunft": "claude/fervent-knuth-cflq9j:themen/2027-01-02-themen.json",
       "importiert": "2027-01-02T09:12:26+00:00",
@@ -5966,7 +5981,8 @@
       "gesendet": "2027-01-02T09:12:28+00:00",
       "tg_msg": 416,
       "gewaehlt": 1,
-      "entschieden": "2027-01-02T13:36:07+00:00"
+      "entschieden": "2027-01-02T13:36:07+00:00",
+      "entwurf": "2027-01-02-bergfeuer-pottenstein"
     }
   },
   "befehle_gesetzt": true,
