@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 972760280,
+  "telegram_offset": 972760281,
   "posts": {
     "2026-11-10-test-121220": {
       "status": "test_ok",
@@ -2169,7 +2169,7 @@
       }
     },
     "2027-01-02-bergfeuer-pottenstein": {
-      "status": "gesendet",
+      "status": "freigegeben",
       "key": "e4ebb77082",
       "hash": "bb5b5f8456238969f89b0ce4ffdcda414e08d6cb",
       "herkunft": "claude/fervent-knuth-cflq9j:entwuerfe/2027-01-02-bergfeuer-pottenstein.json",
@@ -2185,7 +2185,8 @@
       "bildherkunft": "Bild: eigenes KI-Bild (lucid-origin) · brauchtum · oberfranken · Aufbau untersicht",
       "gesendet": "2027-01-02T13:38:55+00:00",
       "tg_foto": 418,
-      "tg_msg": 419
+      "tg_msg": 419,
+      "entschieden": "2027-01-02T16:05:59+00:00"
     }
   },
   "themen": {
